@@ -1,0 +1,104 @@
+{
+  "no": 44,
+  "date": "2026-11-29",
+  "weekday": "Sunday",
+  "lead": {
+    "topic": "Landscape population genomics and climate-associated genetic variation",
+    "headline": "Himalayan birch populations face unequal climate risks",
+    "deck": "A landscape genomic analysis suggests that eastern stands may face greater genetic mismatches with future climates than western stands.",
+    "authors": "Sharma V, Gadri HS, Chowdhary MA, Roy S, Bhardwaj P",
+    "journal": "Heredity",
+    "pubdate": "27 Nov 2026",
+    "doi": "10.1038/s41437-026-00904-y",
+    "url": "https://doi.org/10.1038/s41437-026-00904-y",
+    "paragraphs": [
+      "A species can span a mountain range without every population having the same capacity to persist as temperatures change. Sharma and colleagues investigated this problem in Himalayan birch (<em>Betula utilis</em>), a tree found near the upper limit of forest growth. They combined landscape genomics, the study of genetic variation across environmental gradients, with models of where suitable habitats occur. The populations showed modest genetic differentiation, and the researchers identified genomic regions associated with climate variables. Such associations identify candidate variants for local adaptation rather than proving that those variants directly increase survival or reproduction.",
+      "The team then estimated how far the genetic composition associated with future climates could depart from that observed today, a quantity known as genomic offset. Their projections indicated greater risk of maladaptation for eastern populations and relatively lower risk for western populations. By 2100, the relationship between predicted habitat suitability and genomic offset weakened. A map of apparently suitable habitat may therefore miss important differences in the genetic requirements for persistence. The analysis points toward conservation plans that distinguish individual populations rather than treating the entire species as a uniform resource."
+    ],
+    "push": "Grow seedlings from multiple populations in common gardens spanning the predicted climate gradients. Measure survival, growth and reproductive performance, then test whether genomic offset predicts actual fitness losses. If the forecasts hold, test whether crossing or moving individuals between populations could improve resilience without eroding locally adapted genetic variation."
+  },
+  "people": [
+    {
+      "role": "First author",
+      "name": "Vikas Sharma",
+      "bio": "Sharma identifies himself as a doctoral researcher in the Molecular Genetics Laboratory at the Central University of Punjab. His research focuses on wild plant populations, especially Himalayan ecosystems, using population genomics to investigate local adaptation and environmental responses. His earlier work examined gene expression during seasonal leaf senescence in Himalayan birch.",
+      "links": [
+        {
+          "label": "Research profile",
+          "url": "https://www.researchgate.net/profile/Vikas-Sharma-178"
+        },
+        {
+          "label": "Earlier birch research",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41305864/"
+        }
+      ]
+    },
+    {
+      "role": "Last author",
+      "name": "Pankaj Bhardwaj",
+      "bio": "Bhardwaj is an associate professor of botany at the Central University of Punjab. He earned his doctorate at the CSIR Institute of Himalayan Bioresource Technology. His research investigates climate adaptation in plants inhabiting extreme environments, including projects on genetic diversity and conservation in threatened Himalayan trees.",
+      "links": [
+        {
+          "label": "University research profile",
+          "url": "https://cup.irins.org/profile/59734"
+        }
+      ]
+    }
+  ],
+  "slot2": {
+    "kind": "BEYOND",
+    "headline": "Stiff tissue helps write a signal onto embryonic DNA packaging",
+    "cite": "Saraiva JE et al., <em>Nature Cell Biology</em>, 26 Nov 2026. <a href=\"https://doi.org/10.1038/s41556-026-02117-1\">Paper</a>.",
+    "body": "Embryonic neural crest cells must move through surrounding tissues to contribute to structures throughout the body. Saraiva and colleagues found that stiffening of neighboring tissue helps trigger their movement in frog embryos. The mechanical change promotes entry of the enzyme Tgm2 into the nucleus, where it attaches serotonin to histones, the proteins around which DNA is wrapped. Preventing this modification impaired cell migration, even though neural crest identity was preserved. Sequencing results suggest that the modification helps establish a chromatin environment favorable to migration. The finding connects tissue mechanics to changes in the regulation of gene activity.",
+    "url": "https://doi.org/10.1038/s41556-026-02117-1",
+    "doi": "10.1038/s41556-026-02117-1"
+  },
+  "slot3": {
+    "kind": "SCIENCE",
+    "headline": "Magnetic nanoparticles give ordinary fluorescent molecules a twist",
+    "cite": "Huang ZY et al., <em>Nature Chemistry</em>, 27 Nov 2026. <a href=\"https://doi.org/10.1038/s41557-026-02283-7\">Paper</a>.",
+    "body": "Circularly polarized light has an electric field that rotates as the light travels. Producing it with organic molecules often requires specially designed structures with intrinsic handedness. Huang and colleagues instead attached ordinary fluorescent molecules to magnetic iron oxide nanoparticles. At room temperature, the hybrids produced circularly polarized emission that could be adjusted with an external magnetic field. Spectroscopic measurements support a mechanism in which electron spin polarization is transferred from the magnetic material to nearby molecules. This suggests a route to tunable optical materials that does not require designing a new handed molecule for every application.",
+    "url": "https://doi.org/10.1038/s41557-026-02283-7",
+    "doi": "10.1038/s41557-026-02283-7"
+  },
+  "tomorrow": "Beyond EEB and Beyond biology",
+  "producer": "ChatGPT",
+  "source_audit": [
+    {
+      "url": "https://www.nature.com/articles/s41437-026-00904-y",
+      "title": "Genetic frontiers of Himalayan treeline: how climate shapes evolutionary potential in alpine species, Betula utilis",
+      "used_for": "lead",
+      "evidence": "Publisher-indexed abstract, figure descriptions, author order, DOI and online date of 27 November verified. Abstract and figure descriptions support landscape genomics, climatic associations, projected eastern vulnerability and the weakening offset-suitability relationship. Full text was inaccessible; no unverified sample sizes or effect sizes are reported."
+    },
+    {
+      "url": "https://www.researchgate.net/profile/Vikas-Sharma-178",
+      "title": "Vikas Sharma research profile",
+      "used_for": "person_1",
+      "evidence": "Public professional profile indexed with PhD student role, laboratory, university and research interests; affiliation and coauthors match the publisher. Direct profile retrieval was unavailable."
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41305864/",
+      "title": "Transcriptome analysis unveils the intricate dynamics of senescence responses in Himalayan treeline species, Betula utilis",
+      "used_for": "person_1",
+      "evidence": "PubMed verifies first authorship, institutional affiliation and prior research on seasonal senescence."
+    },
+    {
+      "url": "https://cup.irins.org/profile/59734",
+      "title": "Dr Pankaj Bhardwaj, Central University of Punjab",
+      "used_for": "person_2",
+      "evidence": "University research profile confirms associate professor since 2023, doctoral institution, plant climate adaptation expertise and Himalayan tree conservation projects."
+    },
+    {
+      "url": "https://www.nature.com/articles/s41556-026-02117-1",
+      "title": "Tissue stiffening induces histone serotonylation and primes migratory cell states in vivo",
+      "used_for": "slot2",
+      "evidence": "Publisher-indexed article abstract, results, discussion, authors and 26 November online publication date verified. Experiments in Xenopus and perturbations of histone modification and tissue mechanics support the description."
+    },
+    {
+      "url": "https://www.nature.com/articles/s41557-026-02283-7",
+      "title": "Magnetic proximity effect in nanoparticle-molecule hybrids enables room-temperature circularly polarized luminescence",
+      "used_for": "slot3",
+      "evidence": "Publisher abstract, figures and 27 November publication date verified. Iron oxide nanoparticle hybrids, magnetic field dependence and spin-transfer evidence confirmed; full text subscription restricted."
+    }
+  ]
+}
