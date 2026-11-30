@@ -1,0 +1,112 @@
+{
+  "no": 45,
+  "date": "2026-11-30",
+  "weekday": "Monday",
+  "lead": {
+    "topic": "Phylogenetic comparative methods: ancestral ecological interaction networks",
+    "headline": "Mutualistic networks retain their architecture as species diversify",
+    "deck": "A phylogenetic model suggests that groups of plants and their mutualistic partners can maintain recognizable patterns of association for millions of years.",
+    "authors": "Perez-Lamarque B, Andréoletti J, Morillon B, Pion-Piola O, Lambert A, Morlon H",
+    "journal": "Nature Ecology & Evolution",
+    "pubdate": "27 Nov 2026",
+    "doi": "10.1038/s41559-026-03235-7",
+    "url": "https://doi.org/10.1038/s41559-026-03235-7",
+    "paragraphs": [
+      "An evolutionary tree can help reconstruct what an extinct organism looked like. Reconstructing its ecological relationships is harder, because a relationship depends on the properties of two species rather than just one. Perez-Lamarque and colleagues introduce a method called ELEFANT that estimates past networks of mutualism, interactions in which both partners benefit. The model uses present-day interaction records and evolutionary trees to infer hidden characteristics of species that influence their choice of partners. As these characteristics change along branches, the model can estimate how the network itself changed.",
+      "The authors applied this approach to plants interacting with root-associated fungi, pollinating bats and seed-dispersing birds. At broad geographical scales, their reconstructions suggest that networks retained groups of species that interact preferentially with one another despite the appearance and disappearance of individual species. Newly diversified species often inherited much of their predecessors' ecological tendency to associate with particular kinds of partners. This is a useful distinction between species turnover and turnover in the organization of an ecosystem. The specific organisms may be replaced without completely rearranging the ecological web. Importantly, the ancestral networks are statistical reconstructions rather than directly observed historical interactions."
+    ],
+    "push": "Can the method distinguish gradual changes in partner choice from abrupt reorganization during ecological crises? Simulate networks undergoing mass extinction, immigration or rapid changes in floral traits, then compare inferred histories against the known ones. That would test how reliably the method detects genuine departures from long-term structural stability."
+  },
+  "people": [
+    {
+      "role": "First author",
+      "name": "Benoît Perez-Lamarque",
+      "bio": "A maître de conférences in biology at the University of Toulouse, Perez-Lamarque combines ecological data with evolutionary models to study species interactions, particularly microbial communities and plant-fungal partnerships. He completed his doctorate with Hélène Morlon, Marc-André Selosse and Florent Martos in Paris, followed by postdoctoral research at IBENS.",
+      "links": [
+        {
+          "label": "Personal research page and CV",
+          "url": "https://www.normalesup.org/~bperezlamarq/"
+        },
+        {
+          "label": "CRBE profile",
+          "url": "https://crbe.cnrs.fr/en/annuaire/perez-lamarque/"
+        }
+      ]
+    },
+    {
+      "role": "Last author",
+      "name": "Hélène Morlon",
+      "bio": "Morlon is a CNRS research director leading the biodiversity modeling group at the Institut de Biologie de l'École Normale Supérieure in Paris. Trained in mathematics and environmental science, she undertook postdoctoral research with Jessica Green, Joshua Plotkin and Matthew Potts. Her group develops mathematical methods for inferring diversification and ecological history.",
+      "links": [
+        {
+          "label": "ENS interview",
+          "url": "https://www.ens.psl.eu/actualites/ne-peut-comprendre-le-monde-qui-nous-entoure-que-comme-un-tout"
+        },
+        {
+          "label": "Research group",
+          "url": "https://www.phyloeco.bio.ens.psl.eu/"
+        }
+      ]
+    }
+  ],
+  "slot2": {
+    "kind": "BEYOND",
+    "headline": "RNA surveillance has gates without membranes",
+    "cite": "Zhang et al., <em>Nature Cell Biology</em>, 2026. <a href=\"https://doi.org/10.1038/s41556-026-02148-8\">Paper</a>",
+    "url": "https://doi.org/10.1038/s41556-026-02148-8",
+    "body": "Cells can separate chemical reactions without wrapping them in membranes. In the germline of <em>Caenorhabditis elegans</em>, Zhang and colleagues found two kinds of molecular assemblies with different rules for RNA entry. P granules admit many RNAs and help identify targets, whereas neighboring Mutator foci restrict access and amplify gene silencing signals. Changing the electrical charge of part of MUT-16, a protein that helps organize the second compartment, interfered with exclusion, allowed inappropriate silencing and reduced fertility. The work shows how physical properties of molecular assemblies can help keep a regulatory process specific."
+  },
+  "slot3": {
+    "kind": "SCIENCE",
+    "headline": "Quantum crystals can have fluid-like coherence",
+    "cite": "Morin et al., <em>Nature Physics</em>, 2026. <a href=\"https://doi.org/10.1038/s41567-026-03522-x\">Paper</a>",
+    "url": "https://doi.org/10.1038/s41567-026-03522-x",
+    "body": "A supersolid combines the ordered arrangement of a crystal with the collective quantum behavior characteristic of a superfluid. Morin and colleagues report evidence for this unusual combination in excitons, bound pairs of electrons and positively charged holes. They confined interacting excitons to a patterned array and observed ordered states extending across roughly 100 sites. Optical interference measurements and numerical calculations supported the interpretation that the particles maintained quantum coherence over long distances even while forming an ordered structure. This provides a controlled way to study how strong interactions can produce apparently incompatible forms of order."
+  },
+  "tomorrow": "Classic and Beyond biology",
+  "producer": "ChatGPT",
+  "source_audit": [
+    {
+      "url": "https://www.nature.com/articles/s41559-026-03235-7",
+      "title": "Structural stability of mutualistic networks over large geographic and macroevolutionary scales",
+      "used_for": "lead",
+      "evidence": "Publisher indexed abstract, author affiliations, contributions and citation metadata confirm six authors in order, DOI, November 27 online publication, latent-trait inference method, three mutualisms and inferred modular persistence. Full text and DOI redirect were inaccessible; claims limited to accessible abstract and metadata."
+    },
+    {
+      "url": "https://www.normalesup.org/~bperezlamarq/",
+      "title": "Benoît Perez-Lamarque",
+      "used_for": "person_1",
+      "evidence": "Public CV verifies Toulouse appointment from 2024, doctoral co-advisors, IBENS postdoctoral appointment and research focus."
+    },
+    {
+      "url": "https://crbe.cnrs.fr/en/annuaire/perez-lamarque/",
+      "title": "PEREZ-LAMARQUE Benoît",
+      "used_for": "person_1",
+      "evidence": "Institutional directory confirms Toulouse role and research on species interactions."
+    },
+    {
+      "url": "https://www.ens.psl.eu/actualites/ne-peut-comprendre-le-monde-qui-nous-entoure-que-comme-un-tout",
+      "title": "On ne peut comprendre le monde qui nous entoure que comme un tout",
+      "used_for": "person_2",
+      "evidence": "ENS interview verifies CNRS research director role, team leadership, mathematics and environmental science training, and postdoctoral mentors."
+    },
+    {
+      "url": "https://www.phyloeco.bio.ens.psl.eu/",
+      "title": "Hélène Morlon research group",
+      "used_for": "person_2",
+      "evidence": "Current lab page verifies IBENS base and modeling research on diversification and ecology."
+    },
+    {
+      "url": "https://www.nature.com/articles/s41556-026-02148-8",
+      "title": "Membraneless barriers compartmentalize RNA surveillance",
+      "used_for": "slot2",
+      "evidence": "Publisher abstract, main text and results verify November 27 publication, author names, distinct RNA accessibility, MUT-16 charge dependence, silencing and fertility phenotypes."
+    },
+    {
+      "url": "https://www.nature.com/articles/s41567-026-03522-x",
+      "title": "Supersolid crystals of dipolar excitons in a lattice",
+      "used_for": "slot3",
+      "evidence": "Publisher indexed abstract, extended-data descriptions and citation metadata verify November 25 publication, fractional lattice occupancies, approximately 100 sites, optical coherence measurements and numerical support. Direct article open blocked by publisher login redirect; no claim of measured macroscopic frictionless flow."
+    }
+  ]
+}
