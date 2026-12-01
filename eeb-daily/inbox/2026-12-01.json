@@ -1,0 +1,120 @@
+{
+  "no": 46,
+  "date": "2026-12-01",
+  "weekday": "Tuesday",
+  "lead": {
+    "topic": "Genome biology and comparative genomics: evolution of replication origin recognition",
+    "headline": "Yeasts evolved different ways to recognize replication origins",
+    "deck": "The machinery that prepares chromosomes for duplication can recognize very different DNA sequences in different species.",
+    "authors": "Bauer J, Zali N, Chouhan OP, El Demerdash O, Loell K, Tuttle M, Kinney JB, Joshua-Tor L, Stillman B",
+    "journal": "Nature Communications",
+    "pubdate": "30 Nov 2026",
+    "doi": "10.1038/s41467-026-80203-6",
+    "url": "https://doi.org/10.1038/s41467-026-80203-6",
+    "paragraphs": [
+      "Before a cell divides, it must copy every chromosome. Rather than beginning at one end and working toward the other, eukaryotic cells initiate DNA synthesis at many sites called replication origins. Budding yeast <em>Saccharomyces cerevisiae</em> has been a powerful model for understanding this process: a group of proteins called the origin recognition complex (ORC) recognizes particular DNA sequences and recruits other proteins to prepare the site for replication. But many other eukaryotes lack the parts of ORC that make recognition so sequence-specific in this yeast. How do they find their starting points?",
+      "Bauer, Zali and colleagues investigated the distantly related yeast <em>Yarrowia lipolytica</em>. They found substantial variation among its replication origin sequences. Structural comparisons showed that Cdc6, another protein involved in preparing DNA for replication, participates with ORC in recognizing these origins. Even within this species, the contacts between the proteins and DNA differ across origins. The team also compared the yeast structures with a human ORC and CDC6 complex. The evolutionary lesson is that a conserved cellular task does not necessarily require a conserved set of molecular recognition rules. The familiar baker's yeast solution is only one example."
+    ],
+    "push": "How rapidly do replication origins turn over across closely related yeasts? Mapping origins and testing their activity in multiple species could reveal whether changes in DNA recognition precede or follow changes in the proteins that bind them. Such comparisons could also test whether variation in genome organization predicts changes in origin specificity."
+  },
+  "people": [
+    {
+      "role": "First author",
+      "name": "Jack Bauer",
+      "bio": "Bauer is a doctoral student in molecular and cellular pharmacology at Stony Brook University, working with Leemor Joshua-Tor at Cold Spring Harbor Laboratory. His graduate research combines molecular structures with biochemical measurements to understand replication origin licensing in <em>Yarrowia</em>. He shares first authorship of this paper with Narges Zali.",
+      "links": [
+        {
+          "label": "Graduate program profile",
+          "url": "https://www.stonybrook.edu/commcms/mcp/students/current_students.php"
+        }
+      ]
+    },
+    {
+      "role": "Last author",
+      "name": "Bruce Stillman",
+      "bio": "Stillman is president and chief executive officer of Cold Spring Harbor Laboratory and holds the Oliver R. Grace professorship. He earned his doctorate at Australian National University and joined the laboratory as a postdoctoral fellow in 1979. His research has helped establish how eukaryotic chromosomes initiate replication and are faithfully inherited.",
+      "links": [
+        {
+          "label": "Faculty profile",
+          "url": "https://facultyprofiles.cshl.edu/bruce.stillman"
+        },
+        {
+          "label": "Research overview",
+          "url": "https://www.cshl.edu/research/faculty-staff/bruce-stillman/"
+        }
+      ]
+    }
+  ],
+  "slot2": {
+    "kind": "CLASSIC",
+    "headline": "Restraint in animal contests can evolve through individual selection",
+    "cite": "Maynard Smith J and Price GR, <em>Nature</em>, 1973. <a href=\"https://doi.org/10.1038/246015a0\">Original paper</a>.",
+    "body": "Why do animals competing for mates or territory so often stop short of severely injuring one another? An influential explanation once invoked the benefit of restraint to the species. John Maynard Smith and George Price instead used game theory and computer simulations to ask whether restraint could benefit the contestants themselves. Because the payoff of a tactic depends on the tactics used by opponents, relentless aggression need not be the best strategy. Their work helped establish the concept of an evolutionarily stable strategy, one that resists invasion by alternatives, and inspired decades of research on frequency-dependent selection.",
+    "url": "https://doi.org/10.1038/246015a0"
+  },
+  "slot3": {
+    "kind": "SCIENCE",
+    "headline": "Tiny swimmers respond to crowds without chemical signals",
+    "cite": "Tavera-Vázquez A et al., <em>Nature Communications</em>, 30 Nov 2026. <a href=\"https://doi.org/10.1038/s41467-026-79516-3\">Paper</a>.",
+    "body": "A group of tiny artificial swimmers can change its behavior as neighbors accumulate, without genes, receptors or a nervous system. The researchers suspended light-powered particles in a liquid crystal, a fluid whose molecules tend to align. Changing that alignment altered whether particles traveled persistently or wandered. At higher densities, interactions between the swimmers altered their movement and produced clusters. Experiments and mathematical models support a physical counterpart to bacterial quorum sensing, the ability to respond to local population density. The result, published on November 30, suggests a route toward materials that reorganize themselves using intrinsic physical interactions rather than programmed controllers.",
+    "url": "https://doi.org/10.1038/s41467-026-79516-3"
+  },
+  "tomorrow": "Beyond EEB and Beyond biology",
+  "producer": "ChatGPT",
+  "source_audit": [
+    {
+      "url": "https://www.nature.com/articles/s41467-026-80203-6",
+      "title": "Evolution of origin sequence and recognition for licensing of eukaryotic DNA replication",
+      "used_for": "lead",
+      "evidence": "Publisher abstract, date, DOI, author order and equal first authorship checked. Early peer-reviewed article; final full text was not available in the retrieved page."
+    },
+    {
+      "url": "https://repository.cshl.edu/id/eprint/42108/",
+      "title": "Evolution of Origin Sequence and Recognition for Licensing of Eukaryotic DNA Replication",
+      "used_for": "lead",
+      "evidence": "Earlier March 10, 2026 preprint and its text corroborate the structural and comparative findings; the final citation and author order come from the publisher."
+    },
+    {
+      "url": "https://www.stonybrook.edu/commcms/mcp/students/current_students.php",
+      "title": "Current students | Molecular and Cellular Pharmacology Graduate Program",
+      "used_for": "person_1",
+      "evidence": "Doctoral program listing identifies Bauer, advisor Leemor Joshua-Tor, and research on origin licensing, structural biology and biochemistry."
+    },
+    {
+      "url": "https://facultyprofiles.cshl.edu/bruce.stillman",
+      "title": "Bruce Stillman | About | Cold Spring Harbor Laboratory",
+      "used_for": "person_2",
+      "evidence": "Institutional profile verifies position, degree institution and postdoctoral appointment date."
+    },
+    {
+      "url": "https://www.cshl.edu/research/faculty-staff/bruce-stillman/",
+      "title": "Bruce Stillman",
+      "used_for": "person_2",
+      "evidence": "Indexed institutional research profile describes replication and chromosome segregation work."
+    },
+    {
+      "url": "https://www.nature.com/articles/246015a0",
+      "title": "The Logic of Animal Conflict",
+      "used_for": "slot2",
+      "evidence": "Publisher indexed abstract confirms author names, 2 November 1973 date, DOI, individual-selection interpretation, game theory and simulation; direct full-text access unavailable."
+    },
+    {
+      "url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/jez.b.21377",
+      "title": "Birth of the first ESS: George Price, John Maynard Smith, and the discovery of the lost Antlers paper",
+      "used_for": "slot2",
+      "evidence": "Historical review abstract confirms the classic's role in establishing evolutionary stable strategies."
+    },
+    {
+      "url": "https://www.nature.com/articles/s41467-026-79516-3",
+      "title": "Quorum-sensing-like dynamics of light-activated colloids in nematic liquid crystals",
+      "used_for": "slot3",
+      "evidence": "Indexed publisher abstract and metadata confirm 30 November 2026 publication, DOI, movement modes, crowding-dependent behavior and clustering; direct article access unavailable."
+    },
+    {
+      "url": "https://arxiv.org/abs/2507.10866",
+      "title": "Quorum sensing of light-activated colloids in nematic liquid crystals",
+      "used_for": "slot3",
+      "evidence": "Author preprint dated 14 July 2025 confirms experiments, theory, simulations and crowding-dependent motion; recent date refers to peer-reviewed journal publication."
+    }
+  ]
+}
