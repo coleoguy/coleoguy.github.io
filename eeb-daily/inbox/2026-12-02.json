@@ -1,0 +1,122 @@
+{
+  "no": 47,
+  "date": "2026-12-02",
+  "weekday": "Wednesday",
+  "lead": {
+    "topic": "Sex chromosome evolution: haploid gene expression and potential meiotic drive",
+    "headline": "X-bearing and Y-bearing spermatids express different genes",
+    "deck": "Primate testis transcriptomes connect differences between developing sperm to signatures of past selection on the X chromosome.",
+    "authors": "Riera M, Winge SB, Dalgaard MD, Rouselle M, Soraggi S, Murat F, Mbengue N, Hvilsom C, Kaessmann H, Munch K, Almstrup K, Schierup MH",
+    "journal": "Genome Biology and Evolution",
+    "pubdate": "1 Dec 2026",
+    "doi": "10.1093/gbe/evag288",
+    "url": "https://doi.org/10.1093/gbe/evag288",
+    "paragraphs": [
+      "Developing sperm inherit either an X or a Y chromosome after meiosis, but their gene products need not remain separate. Bridges between developing cells allow RNA and proteins to pass from one cell to another, potentially masking the consequences of their different chromosome complements. Riera and colleagues used RNA measurements from individual testis nuclei in humans, chimpanzees, bonobos and macaques, together with whole-cell measurements in humans, to ask how thoroughly that sharing erases differences. They distinguished immature sperm cells carrying the X from those carrying the Y and found differences in gene expression. Some strongly expressed genes appeared to have transcripts that were not extensively shared between human cells.",
+      "Why might this matter for evolution? The genes with these cell-level expression differences occur disproportionately in segments of the human X previously implicated in selective sweeps, episodes in which favored genetic variants rise rapidly in frequency. The authors propose that some X-linked alleles could gain a transmission advantage by altering the performance of sperm carrying them, a form of genetic conflict called meiotic drive. Other chromosomes could then evolve suppressors. The overlap with selection signatures makes this hypothesis compelling, but differential expression alone does not demonstrate biased inheritance or establish that conflict caused the sweeps."
+    ],
+    "push": "Can differences in RNA abundance predict actual transmission distortion? Compare expression and offspring sex ratios across naturally segregating X haplotypes in a tractable mammalian model, while measuring fertility and accounting for population structure. A genotype that shifts transmission without changing total fertility would be especially informative about the separation between individual fitness and chromosome-level advantage."
+  },
+  "people": [
+    {
+      "role": "First author",
+      "name": "Meritxell Riera",
+      "bio": "Riera completed her doctorate at Aarhus University's Bioinformatics Research Centre in 2023 and worked there as a postdoctoral researcher from 2024 to January 2026. Her graduate research with Mikkel Heide Schierup included gene expression in great ape testes. She has also contributed to comparative studies of primate Y chromosomes.",
+      "links": [
+        {
+          "label": "Aarhus training record",
+          "url": "https://birc.au.dk/personnel/former-birc-people"
+        },
+        {
+          "label": "Thesis record",
+          "url": "https://www.birc.au.dk/~cstorm/birc-msc/birc-msc.html"
+        },
+        {
+          "label": "Primate Y chromosome research",
+          "url": "https://pure.au.dk/portal/en/publications/eighty-million-years-of-rapid-evolution-of-the-primate-y-chromoso/"
+        }
+      ]
+    },
+    {
+      "role": "Last author",
+      "name": "Mikkel Heide Schierup",
+      "bio": "Schierup is a professor at Aarhus University in its Bioinformatics and Computational Biology section. His group develops population genetic and computational methods for interpreting genome sequences, with particular interests in primate evolution and the genetic basis of human disease. His recent work includes comparative analyses of genetic diversity across primates.",
+      "links": [
+        {
+          "label": "University profile",
+          "url": "https://pure.au.dk/portal/en/persons/mheide%40birc.au.dk/"
+        },
+        {
+          "label": "Research group",
+          "url": "https://iseq.au.dk/principal-investigators-research-groups/professor-mikkel-h-schierup"
+        }
+      ]
+    }
+  ],
+  "slot2": {
+    "kind": "BEYOND",
+    "headline": "Cell communication maps extend from neighbors to gene regulation",
+    "cite": "Zhen et al., <em>Nature Cell Biology</em>, <a href=\"https://doi.org/10.1038/s41556-026-02127-z\">30 Nov 2026</a>",
+    "body": "A cell receiving a molecular signal may respond by changing gene expression and sending another signal onward. Detecting the entire chain is difficult when researchers measure RNA alone. MultiChat integrates RNA abundance, measurements of accessible chromatin and spatial information into a computational model that connects predicted signals between cells to potential changes in gene regulation inside them. The team demonstrates the approach on several datasets, including human heart tissue after myocardial infarction, and infers cascades involving intermediate cells. For researchers studying tissue organization, these predictions help prioritize candidate interactions for experiments; they do not themselves prove that the cells exchange the predicted signals.",
+    "url": "https://doi.org/10.1038/s41556-026-02127-z"
+  },
+  "slot3": {
+    "kind": "SCIENCE",
+    "headline": "A simpler copper oxide framework superconducts with either charge carrier",
+    "cite": "Wang et al., <em>Nature</em>, <a href=\"https://doi.org/10.1038/s41586-026-11486-4\">1 Dec 2026</a>",
+    "body": "Copper oxide superconductors typically include extra layers that supply charge carriers, complicating comparisons between materials. Wang and colleagues report superconducting thin films with the simpler infinite-layer structure using either electron doping or hole doping, the introduction of mobile vacancies in electronic states. Structural and spectroscopic measurements support the preservation of the underlying copper oxide framework in both cases. In one hole-doped material, electrical resistance begins dropping above 40 kelvin and reaches zero at 24 kelvin. This is not room-temperature superconductivity, but a new experimental platform for investigating how different charge carriers produce superconductivity in closely related structures.",
+    "url": "https://doi.org/10.1038/s41586-026-11486-4"
+  },
+  "tomorrow": "Beyond EEB and Beyond biology",
+  "producer": "ChatGPT",
+  "source_audit": [
+    {
+      "url": "https://academic.oup.com/gbe/advance-article/doi/10.1093/gbe/evag288/9147706",
+      "title": "Transcriptomic differences in X- and Y-carrying gametes are associated with regions under positive selection on the human X chromosome",
+      "used_for": "lead",
+      "evidence": "Opened Oxford Academic accepted manuscript landing page; checked full author order, DOI, online date (1 Dec; proxy index reported 30 Nov), abstract, organisms, differential expression, selection enrichment and proposed drive mechanism. Full manuscript PDF not accessible; summary restricted to abstract-supported results."
+    },
+    {
+      "url": "https://birc.au.dk/personnel/former-birc-people",
+      "title": "Former BiRC People",
+      "used_for": "person_1",
+      "evidence": "Opened institutional record; doctoral graduation March 2023 and postdoc January 2024 to January 2026. Subsequent position unverified and not stated."
+    },
+    {
+      "url": "https://www.birc.au.dk/~cstorm/birc-msc/birc-msc.html",
+      "title": "MSc students - Bioinformatics Research Center (BiRC)",
+      "used_for": "person_1",
+      "evidence": "Graduate qualification project title, date and supervisor confirmed in university thesis listing."
+    },
+    {
+      "url": "https://pure.au.dk/portal/en/publications/eighty-million-years-of-rapid-evolution-of-the-primate-y-chromoso/",
+      "title": "Eighty million years of rapid evolution of the primate Y chromosome",
+      "used_for": "person_1",
+      "evidence": "University research record confirms coauthorship."
+    },
+    {
+      "url": "https://pure.au.dk/portal/en/persons/mheide%40birc.au.dk/",
+      "title": "Mikkel Heide Schierup",
+      "used_for": "person_2",
+      "evidence": "University profile confirms professorship, affiliation and recent primate diversity publications."
+    },
+    {
+      "url": "https://iseq.au.dk/principal-investigators-research-groups/professor-mikkel-h-schierup",
+      "title": "Professor Mikkel H. Schierup",
+      "used_for": "person_2",
+      "evidence": "Opened group profile and verified research interests."
+    },
+    {
+      "url": "https://www.nature.com/articles/s41556-026-02127-z",
+      "title": "MultiChat infers spatially resolved cell–cell communication from multiomics data",
+      "used_for": "slot2",
+      "evidence": "Publisher indexed abstract, figure descriptions and citation verified date, DOI and method. Direct opening redirected to inaccessible login; no full-text-dependent claims."
+    },
+    {
+      "url": "https://www.nature.com/articles/s41586-026-11486-4",
+      "title": "Hole- and electron-doped infinite-layer cuprate superconductors",
+      "used_for": "slot3",
+      "evidence": "Publisher indexed accepted article abstract and citation verify online date, DOI, thin-film results and transition temperatures. Direct opening redirected to inaccessible login; summary limited to abstract."
+    }
+  ]
+}
