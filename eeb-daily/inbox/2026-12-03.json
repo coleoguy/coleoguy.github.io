@@ -1,0 +1,112 @@
+{
+  "no": 48,
+  "date": "2026-12-03",
+  "weekday": "Thursday",
+  "lead": {
+    "topic": "Phylogenetic and population genetic methods: power of introgression tests",
+    "headline": "Sparse genetic data can hide hybridization",
+    "deck": "Simulations show that common tests of gene flow can withstand some demographic complications but struggle when too few genetic markers are available.",
+    "authors": "De Martino F, Santander C, Salazar C, Pardo-Diaz C, Castañeda MDR, Pereira RJ, Matschiner M, Martin S, Ravinet M, Cerca J",
+    "journal": "Evolution",
+    "pubdate": "1 Dec 2026",
+    "doi": "10.1093/evolut/qpag212",
+    "url": "https://doi.org/10.1093/evolut/qpag212",
+    "paragraphs": [
+      "When related species share genetic variants, they may have inherited them from a common ancestor or exchanged them through hybridization. Distinguishing these possibilities is central to reconstructing evolutionary history. Frasella De Martino and colleagues tested two widely used statistics: the D-statistic, which detects an imbalance in shared derived genetic variants, and the f4-ratio, which estimates the proportion of ancestry transferred. Their simulations followed the ancestry of genetic samples under different population histories, allowing the researchers to compare statistical results with known histories of gene exchange. In the scenarios examined, population bottlenecks alone did not create excess false detections of hybridization.",
+      "The danger instead was overlooking real gene exchange. A population contraction before hybridization could make the signal harder to detect, as could sampling relatively few variable DNA sites. Rapid speciation produced more discordance among gene genealogies without systematically distorting the estimated introgression in these simulations. The authors recommend sampling at least five individuals per species when precision is important. For researchers studying hybrid zones or reconstructing species histories, an insignificant result from a sparse dataset therefore deserves particular caution. The findings concern the simulated conditions, not every possible demographic history."
+    ],
+    "push": "A useful extension would compare these tests under different combinations of ancestral population structure, linkage and repeated episodes of gene flow. Simulating datasets that reproduce the actual marker density and sampling design of an empirical study could also help researchers determine which magnitudes of introgression their analysis is capable of detecting."
+  },
+  "people": [
+    {
+      "role": "First author",
+      "name": "Frasella De Martino",
+      "bio": "De Martino is affiliated with the University of Oslo in this paper. Her master's research there examined the influence of demographic history and sample size on hybridization tests, supervised by José Cerca, Cindy Santander and Mark Ravinet. Her BiGTREE training project included collaborators at Universidad del Rosario and Universidad Icesi in Colombia.",
+      "links": [
+        {
+          "label": "University of Oslo master's examination",
+          "url": "https://www.mn.uio.no/ibv/studier/aktuelt/mastereksamen/var-2025/frasella-paola-de-martino-fonseca"
+        },
+        {
+          "label": "BiGTREE research project",
+          "url": "https://www.bigtree-training.org/students/frasella-de-martino"
+        }
+      ]
+    },
+    {
+      "role": "Last author",
+      "name": "José Cerca",
+      "bio": "Cerca is a researcher and Data-Driven Life Science fellow at the Swedish Museum of Natural History. He completed his doctorate at Oslo's Natural History Museum and held postdoctoral appointments at UC Berkeley, NTNU and the University of Oslo. His group investigates the genomic processes behind biodiversity, with particular interest in island evolution.",
+      "links": [
+        {
+          "label": "Museum research profile",
+          "url": "https://www.nrm.se/engelska/in-english/meet-our-employees/interna-forskare/jose-cerca"
+        },
+        {
+          "label": "SciLifeLab interview",
+          "url": "https://www.scilifelab.se/news/new-ddls-fellow-jose-cerca/"
+        }
+      ]
+    }
+  ],
+  "slot2": {
+    "kind": "BEYOND",
+    "headline": "Membrane fats can cluster away from their receptors",
+    "cite": "Wijesekara et al., <em>Nature Communications</em>, 2 Dec 2026. <a href=\"https://doi.org/10.1038/s41467-026-79669-1\">Paper</a>.",
+    "body": "Membrane proteins are often studied inside nanodiscs, tiny patches of lipid membrane held together by a protein scaffold. Anuradha Wijesekara, Jingjing Ji and colleagues examined how negatively charged lipids affect the human A<sub>2A</sub> adenosine receptor. Their experiments and simulations indicate that lipids can form clusters, leaving fewer available to interact with the receptor than their overall abundance would suggest. Changing the scaffold protein reduced the amount of negatively charged lipid needed to activate the receptor. The finding highlights a subtle complication for experiments that use artificial membranes: knowing their chemical composition is not necessarily enough to know a protein's surroundings.",
+    "url": "https://doi.org/10.1038/s41467-026-79669-1"
+  },
+  "slot3": {
+    "kind": "SCIENCE",
+    "headline": "A shock wave can make pressure fall abruptly",
+    "cite": "Colonna, Medipati and Mercier, <em>Nature</em>, 2 Dec 2026. <a href=\"https://doi.org/10.1038/s41586-026-11310-z\">Paper</a>.",
+    "body": "Ordinary shock waves produce an abrupt rise in gas pressure, whereas expanding gases usually develop a more gradual pressure change. Piero Colonna and colleagues observed the opposite kind of shock in a dense vapor made from a silicone oil. They expanded the hot, pressurized vapor in a specialized tube and recorded a sharp pressure drop traveling faster than sound in the undisturbed vapor. The result confirms a longstanding prediction about unusual fluids whose behavior departs from that of familiar gases. It opens a new experimental window on gas dynamics and may eventually inform the design of industrial turbines and other equipment.",
+    "url": "https://doi.org/10.1038/s41586-026-11310-z"
+  },
+  "tomorrow": "Beyond EEB and History",
+  "producer": "ChatGPT",
+  "source_audit": [
+    {
+      "url": "https://academic.oup.com/evolut/advance-article/doi/10.1093/evolut/qpag212/9163654",
+      "title": "Common hybridization tests are robust to simple bottlenecks and rapid diversification dynamics, but their detection and precision depend on sample size and SNP number",
+      "used_for": "lead",
+      "evidence": "Publisher accepted manuscript landing page checked for author order, DOI, online date, and abstract results. Full manuscript is PDF-only and was not accessible in the retrieved text; no claims beyond abstract and definitions."
+    },
+    {
+      "url": "https://www.mn.uio.no/ibv/studier/aktuelt/mastereksamen/var-2025/frasella-paola-de-martino-fonseca",
+      "title": "Mastereksamen: Frasella Paola de Martino Fonseca",
+      "used_for": "person_1",
+      "evidence": "Indexed university page confirms June 2025 master's examination, topic and three supervisors. Direct open failed; current job title could not be verified."
+    },
+    {
+      "url": "https://www.bigtree-training.org/students/frasella-de-martino",
+      "title": "Frasella Paola de Martino Fonseca: The influence of population dynamics on hybridization tests",
+      "used_for": "person_1",
+      "evidence": "Indexed training program page confirms project and home/host supervisors; direct open failed. Oslo affiliation checked against publisher."
+    },
+    {
+      "url": "https://www.nrm.se/engelska/in-english/meet-our-employees/interna-forskare/jose-cerca",
+      "title": "José Cerca",
+      "used_for": "person_2",
+      "evidence": "Museum staff page confirms researcher and DDLS fellow status and island biodiversity research."
+    },
+    {
+      "url": "https://www.scilifelab.se/news/new-ddls-fellow-jose-cerca/",
+      "title": "New DDLS Fellow: José Cerca",
+      "used_for": "person_2",
+      "evidence": "SciLifeLab interview dated January 30, 2025 confirms doctoral and postdoctoral institutions and research interests."
+    },
+    {
+      "url": "https://www.nature.com/articles/s41467-026-79669-1",
+      "title": "Spatial organization of lipids drives GPCR conformational equilibria",
+      "used_for": "slot2",
+      "evidence": "Indexed publisher page confirms December 2 online date, DOI, equal first authors and abstract findings on lipid clusters and scaffold engineering; full methods unavailable and direct open failed."
+    },
+    {
+      "url": "https://www.nature.com/articles/s41586-026-11310-z",
+      "title": "Generation and measurement of rarefaction shock waves in dense vapours",
+      "used_for": "slot3",
+      "evidence": "Indexed primary publisher text includes December 2 date, author list, DOI, abstract, experimental measurements, repeatability and theoretical interpretation; direct open failed."
+    }
+  ]
+}
