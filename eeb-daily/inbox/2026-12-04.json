@@ -1,0 +1,125 @@
+{
+  "no": 49,
+  "date": "2026-12-04",
+  "weekday": "Friday",
+  "lead": {
+    "topic": "Karyotype evolution and conservation of autosomal recombination landscapes",
+    "headline": "Mammalian recombination hotspots outlast chromosome rearrangements",
+    "deck": "An inferred ancestral map reveals that regions of high and low recombination have different evolutionary fates.",
+    "authors": "Childers IR, Foley NM, Bredemeyer KR, Murphy WJ",
+    "journal": "Journal of Heredity",
+    "pubdate": "2 Dec 2026",
+    "doi": "10.1093/jhered/esag094",
+    "url": "https://doi.org/10.1093/jhered/esag094",
+    "paragraphs": [
+      "When eggs and sperm form, paired chromosomes exchange DNA through meiotic recombination. Some parts of the genome experience these exchanges more frequently than others. The distribution of crossing over along a chromosome is its recombination landscape. Childers and colleagues asked how much of that landscape survives the extensive changes in chromosome organization that have occurred during the diversification of placental mammals. They reconstructed the ancestral chromosome arrangement using chromosome-level genome assemblies, drawing on species whose chromosomes have changed relatively slowly, and inferred the pattern of recombination along ancestral autosomes (non-sex chromosomes).",
+      "The two extremes of the ancestral landscape had different fates. Comparisons across 13 mammalian lineages found that ancestral regions of elevated recombination were retained, whereas ancestral regions of low recombination were not conserved in the same way. The regions that consistently recombined infrequently also showed greater evidence of purifying selection, the removal of harmful variants. Genes associated with basic cell functions were enriched in ancestral regions of low recombination, while regions of high recombination were enriched for regulatory and some immune functions. Chromosome organization and recombination therefore need not evolve in lockstep. The results establish a starting point for asking which aspects of genome function help maintain particular recombination environments."
+    ],
+    "push": "Do chromosome fusions and fissions affect ancestral hotspots and coldspots differently? Compare homologous regions before and after independently evolved rearrangements, accounting for their distance from chromosome ends and centromeres. This would help distinguish the effects of changing chromosome geometry from selection associated with the genes occupying those regions."
+  },
+  "people": [
+    {
+      "role": "First author",
+      "name": "Isabella R. Childers",
+      "bio": "Childers earned her doctorate in genetics at Texas A&M University in 2026 with William Murphy. The program's alumni directory lists her as a postdoctoral research associate in the Shivji lab at Nova Southeastern University. Her doctoral research explored mammalian chromosome organization and the evolution of recombination rates.",
+      "links": [
+        {
+          "label": "Texas A&M alumni directory",
+          "url": "https://genetics.tamu.edu/former-students/"
+        },
+        {
+          "label": "Research project",
+          "url": "https://aggieresearch.tamu.edu/fall-2024-exploring-recombination-rate-evolution-through-placental-mammal-comparative-genomics/"
+        }
+      ]
+    },
+    {
+      "role": "Last author",
+      "name": "William J. Murphy",
+      "bio": "Murphy is a professor of Veterinary Integrative Biosciences at Texas A&M University, with a joint appointment in Biology. He earned his doctorate at the University of Tulsa and pursued postdoctoral comparative genomics research at the National Cancer Institute. His group investigates mammalian diversification, especially genome structure and reproductive isolation in cats.",
+      "links": [
+        {
+          "label": "Faculty profile",
+          "url": "https://artsci.tamu.edu/biology/contact/profiles/william-murphy.html"
+        },
+        {
+          "label": "University scholar profile",
+          "url": "https://scholars.library.tamu.edu/vivo/display/n08093092/Persons/View%20All"
+        }
+      ]
+    }
+  ],
+  "slot2": {
+    "kind": "BEYOND",
+    "headline": "Cells tune into the frequency of a stress signal",
+    "cite": "Worcester, Nejad et al., <em>Nature Communications</em>, 2 Dec 2026. <a href=\"https://doi.org/10.1038/s41467-026-79824-8\">Paper</a>.",
+    "url": "https://doi.org/10.1038/s41467-026-79824-8",
+    "body": "How can one signaling protein produce different responses to different stresses? Human cells use a protein kinase called p38 to relay signals to many downstream targets. Worcester and colleagues found that the activity of this kinase oscillates and that the frequency of those oscillations helps determine which targets respond. Think of pushing a swing at its natural frequency: repeated inputs can amplify a particular response. The researchers measured signaling activity and applied repeated sugar pulses to human cells at different intervals, eliciting distinct patterns of gene expression. Timing, not just the strength of a chemical signal, can carry biological information."
+  },
+  "slot3": {
+    "kind": "HISTORY",
+    "headline": "Rosalind Franklin helped establish structural virology",
+    "cite": "<a href=\"https://www.chuarchivestories.uk/stories/rosalind-franklin-and-her-work-on-virus-structures\">Churchill Archives Centre</a>, exhibition on Franklin's research.",
+    "url": "https://www.chuarchivestories.uk/stories/rosalind-franklin-and-her-work-on-virus-structures",
+    "history_subject": "Rosalind Franklin",
+    "body": "The famous images of DNA represent just one chapter in Rosalind Franklin's scientific career. Her doctoral work concerned the structure of coal, and she refined her expertise in X-ray diffraction during research in Paris. In 1953 she moved from King's College London to J. D. Bernal's laboratory at Birkbeck College, where she investigated the molecular structure of viruses, including tobacco mosaic virus. Her collaboration with Aaron Klug combined experimental skill with mathematical interpretation of diffraction patterns. Franklin also adapted instruments to obtain better measurements of her specimens. She died in 1958, aged 37. Her work on viruses helped lay the groundwork for structural virology, a field that now connects molecular architecture with infection and replication."
+  },
+  "tomorrow": "Classic and Beyond biology",
+  "producer": "ChatGPT",
+  "source_audit": [
+    {
+      "url": "https://academic.oup.com/jhered/advance-article/doi/10.1093/jhered/esag094/9176345",
+      "title": "Comparative Genomics Reveals the Ancestral Recombination Landscape of Placental Mammals",
+      "used_for": "lead",
+      "evidence": "Publisher accepted-manuscript page confirms author order, DOI, publication on 2 December 2026, inferred ancestral map, contrast across 13 lineages, constraint and functional enrichment. Published abstract accessible; full manuscript not retrieved."
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41959276/",
+      "title": "Comparative Genomics Reveals the Ancestral Recombination Landscape of Placental Mammals",
+      "used_for": "lead",
+      "evidence": "Indexed April 2026 bioRxiv predecessor confirms same authors and distinct preprint DOI; not presented as a new preprint. PMC full-text retrieval blocked by browser challenge."
+    },
+    {
+      "url": "https://genetics.tamu.edu/former-students/",
+      "title": "Former Students",
+      "used_for": "person_1",
+      "evidence": "2026 alumni entry confirms PhD, advisor and listed postdoctoral position."
+    },
+    {
+      "url": "https://aggieresearch.tamu.edu/fall-2024-exploring-recombination-rate-evolution-through-placental-mammal-comparative-genomics/",
+      "title": "Fall 2024: Exploring Recombination Rate Evolution Through Placental Mammal Comparative Genomics",
+      "used_for": "person_1",
+      "evidence": "Institutional project description confirms research focus and mentorship."
+    },
+    {
+      "url": "https://artsci.tamu.edu/biology/contact/profiles/william-murphy.html",
+      "title": "William Murphy",
+      "used_for": "person_2",
+      "evidence": "Faculty profile confirms joint appointment, doctoral institution, postdoctoral research and comparative genomic interests."
+    },
+    {
+      "url": "https://scholars.library.tamu.edu/vivo/display/n08093092/Persons/View%20All",
+      "title": "Murphy, William - Texas A&M University Scholar",
+      "used_for": "person_2",
+      "evidence": "University scholar profile confirms professorship in Veterinary Integrative Biosciences and feline evolutionary genomics."
+    },
+    {
+      "url": "https://www.nature.com/articles/s41467-026-79824-8",
+      "title": "Human stress response specificity through biochemical resonance selectivity",
+      "used_for": "slot2",
+      "evidence": "Publisher-indexed article text includes abstract, results, discussion, authors, DOI and publication date. Confirms p38 oscillations, frequency-dependent responses and sugar-pulse experiments; direct page reopening was blocked."
+    },
+    {
+      "url": "https://www.chuarchivestories.uk/stories/rosalind-franklin-and-her-work-on-virus-structures",
+      "title": "Rosalind Franklin and her work on virus structures",
+      "used_for": "slot3",
+      "evidence": "Archival exhibition and contemporary correspondence document training, 1953 move, virus research, collaboration and instrument modifications."
+    },
+    {
+      "url": "https://www.kcl.ac.uk/people/rosalind-franklin",
+      "title": "Rosalind Franklin",
+      "used_for": "slot3",
+      "evidence": "University biography confirms lifespan and foundational contribution to structural virology."
+    }
+  ]
+}
