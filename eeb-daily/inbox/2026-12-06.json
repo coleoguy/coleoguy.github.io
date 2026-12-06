@@ -1,0 +1,132 @@
+{
+  "no": 51,
+  "date": "2026-12-06",
+  "weekday": "Sunday",
+  "lead": {
+    "topic": "Sex chromosome evolution: rare exchange and maintenance of recombination suppression",
+    "headline": "Even suppressed sex chromosomes can exchange DNA",
+    "deck": "A historical exchange between stickleback sex chromosomes offers a way to test why recombination stays rare.",
+    "authors": "Liu Z, Wąchała K, Peischl S, Cheng C, Kirkpatrick M, Peichel CL, Jeffries DL",
+    "journal": "Molecular Biology and Evolution",
+    "pubdate": "4 Dec 2026",
+    "doi": "10.1093/molbev/msag301",
+    "url": "https://doi.org/10.1093/molbev/msag301",
+    "paragraphs": [
+      "When an inversion reverses the orientation of a chromosome segment, it can interfere with crossing over, the exchange of DNA between paired chromosomes during meiosis. On sex chromosomes, this can isolate genes on the Y from their counterparts on the X. Harmful mutations can accumulate as a result. Why, then, does recombination suppression persist? One explanation is that mutations restoring the original chromosome arrangement are rare. Another is that natural selection favors keeping alleles with different fitness effects in males and females associated with the sex-determining gene.",
+      "Liu and colleagues investigated the blackspotted stickleback, <em>Gasterosteus wheatlandi</em>, by reconstructing the sequences of its X and Y chromosomes separately and examining genetic variation among individuals. They inferred multiple stages of recombination suppression associated with inversions. But the chromosomes also retain evidence of a DNA exchange spanning roughly two million base pairs inside an inverted region, probably produced by two crossovers rather than by reversal of the inversion itself. Their simulations explore how the history of such exchanges could help separate explanations for persistent suppression. An apparently sealed region of a chromosome is therefore not necessarily an impermeable evolutionary barrier."
+    ],
+    "push": "If rare exchanges can occur, their survival may depend on what they carry. Compare the frequency and genomic positions of exchanged segments across populations, then test whether segments containing genes with sex-specific fitness effects disappear more often than neutral segments. Include demographic history and variation in the opportunity for crossing over."
+  },
+  "people": [
+    {
+      "role": "First author",
+      "name": "Zuyao Liu",
+      "bio": "Liu trained as a doctoral student and then a postdoctoral fellow in evolutionary ecology at the University of Bern. His dissertation on chromosome fusions and adaptation in threespine sticklebacks received a Volz Award. His publications examine how chromosome structure, including inversions in fourspine sticklebacks, contributes to evolutionary differences among fish.",
+      "links": [
+        {
+          "label": "Bern alumni",
+          "url": "https://www.ee.iee.unibe.ch/about_us/team/index_eng.html"
+        },
+        {
+          "label": "Volz Award",
+          "url": "https://www.iee.unibe.ch/research/index_eng.html"
+        },
+        {
+          "label": "Fourspine stickleback research",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40344089/"
+        }
+      ]
+    },
+    {
+      "role": "Last author",
+      "name": "Daniel Lee Jeffries",
+      "bio": "Jeffries is a bioinformatician in the University of Bern's Division of Evolutionary Ecology. He completed a doctorate at the University of Hull in 2015, studying conservation genetics and hybridization in crucian carp. His subsequent research includes the origins of sex-determining genes in sticklebacks and the evolution of sex chromosomes in frogs.",
+      "links": [
+        {
+          "label": "University profile",
+          "url": "https://www.ee.iee.unibe.ch/about_us/team/persons/dr_jeffries_daniel_lee/index_eng.html"
+        },
+        {
+          "label": "Doctoral thesis",
+          "url": "https://hull-repository.worktribe.com/output/4218031"
+        },
+        {
+          "label": "ORCID publications",
+          "url": "https://orcid.org/0000-0003-1701-3978"
+        }
+      ]
+    }
+  ],
+  "slot2": {
+    "kind": "BEYOND",
+    "headline": "A fluorescent sensor makes membrane tension visible",
+    "cite": "Elleman AV et al., <em>Nature Communications</em>, 4 Dec 2026 (<a href=\"https://doi.org/10.1038/s41467-026-79816-8\">paper</a>).",
+    "body": "Cells experience physical forces, but directly following changes in the tension of their membranes has been difficult. Elleman and colleagues engineered a reporter using TRAAK, a protein that normally responds to mechanical force by opening a potassium channel. Their version does not conduct ions; instead, its movement changes the brightness of an attached fluorescent dye. A second fluorescent protein provides a reference signal so membrane movement can be distinguished from changes in tension. The sensor responds reversibly and can be targeted genetically. It offers a way to investigate how physical forces vary across a living cell.",
+    "url": "https://doi.org/10.1038/s41467-026-79816-8"
+  },
+  "slot3": {
+    "kind": "SCIENCE",
+    "headline": "The galaxy can help push giant planets toward their stars",
+    "cite": "Grishin E, Winter J and Alvarado-Montes JA, <em>Nature Astronomy</em>, 3 Dec 2026 (<a href=\"https://doi.org/10.1038/s41550-026-03012-3\">paper</a>).",
+    "body": "Hot Jupiters orbit their stars in less than ten days, yet some apparently arrive there surprisingly late in life. A dynamical model by Grishin and colleagues suggests that the Milky Way's gravitational field can alter the orbits of widely separated binary stars. In turn, the changing stellar configuration can drive a giant planet into an elongated orbit, allowing tidal dissipation to bring it closer to its host. The simulations produce more hot Jupiters than models of isolated binaries and also eject some planets entirely. Future surveys can test whether this mechanism helps explain the observed ages and abundance of these worlds.",
+    "url": "https://doi.org/10.1038/s41550-026-03012-3"
+  },
+  "tomorrow": "Beyond EEB and Beyond biology",
+  "producer": "ChatGPT",
+  "source_audit": [
+    {
+      "url": "https://academic.oup.com/mbe/advance-article/doi/10.1093/molbev/msag301/9190474",
+      "title": "Recombination on “non-recombining” sex chromosomes: empirical insights from the blackspotted stickleback",
+      "used_for": "lead",
+      "evidence": "Publisher metadata verifies all seven authors in order, DOI, journal and online accepted-manuscript date. Abstract verifies phased X/Y assemblies, population sequencing, inversion-associated losses, approximate 2 Mb exchange, probable double crossover and simulation interpretation. Full manuscript PDF was not retrievable; summary is abstract-based."
+    },
+    {
+      "url": "https://www.ee.iee.unibe.ch/about_us/team/index_eng.html",
+      "title": "Team, University of Bern Division of Evolutionary Ecology",
+      "used_for": "person_1",
+      "evidence": "Alumni listing confirms doctoral and postdoctoral training. Current job title is not established and is omitted."
+    },
+    {
+      "url": "https://www.iee.unibe.ch/research/index_eng.html",
+      "title": "Research, University of Bern Institute of Ecology and Evolution",
+      "used_for": "person_1",
+      "evidence": "Volz Award listing names Liu and his dissertation on chromosome fusions and adaptation."
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40344089/",
+      "title": "The fourspine stickleback (Apeltes quadracus) has an XY sex chromosome system with polymorphic inversions on both X and Y chromosomes",
+      "used_for": "person_1",
+      "evidence": "PubMed confirms first authorship and research topic."
+    },
+    {
+      "url": "https://www.ee.iee.unibe.ch/about_us/team/persons/dr_jeffries_daniel_lee/index_eng.html",
+      "title": "Dr. Daniel Lee Jeffries",
+      "used_for": "person_2",
+      "evidence": "Institutional profile confirms bioinformatician role and Bern affiliation."
+    },
+    {
+      "url": "https://hull-repository.worktribe.com/output/4218031",
+      "title": "Genetic and genomic approaches to the conservation of the threatened crucian carp Carassius carassius (L.) : phylogeography, hybridisation and introgression",
+      "used_for": "person_2",
+      "evidence": "University repository confirms 2015 PhD thesis topic and institution."
+    },
+    {
+      "url": "https://orcid.org/0000-0003-1701-3978",
+      "title": "Daniel Lee Jeffries, ORCID",
+      "used_for": "person_2",
+      "evidence": "Public works list confirms research on sex-determining genes in sticklebacks and sex chromosomes in frogs."
+    },
+    {
+      "url": "https://www.nature.com/articles/s41467-026-79816-8",
+      "title": "Tension TRAAKer: a chemigenetic fluorescent membrane tension reporter",
+      "used_for": "slot2",
+      "evidence": "Publisher indexed article verifies author list, DOI, date, nonconducting TRAAK variant, fluorescent dye and EGFP reference, reversibility and genetic targeting. Accepted research; full article/PDF retrieval failed, so body relies on publisher abstract."
+    },
+    {
+      "url": "https://www.nature.com/articles/s41550-026-03012-3",
+      "title": "Substantial hot Jupiter formation through galactic perturbations of old wide binary stars",
+      "used_for": "slot3",
+      "evidence": "Publisher verifies author list, DOI and 3 December publication, model of wide binaries under galactic tides, late inward migration, enhanced production and ejections; subscription preview only, not full text."
+    }
+  ]
+}
