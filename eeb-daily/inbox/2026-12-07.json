@@ -1,0 +1,112 @@
+{
+  "no": 52,
+  "date": "2026-12-07",
+  "weekday": "Monday",
+  "lead": {
+    "topic": "Population ecology and evolution: life-history buffering of genetic drift in isolated mountain plants",
+    "headline": "Isolated mountain plants retain unexpected genetic diversity",
+    "deck": "A Pyrenean endemic retains genetic variation despite isolation, raising questions about how its reproductive strategy offsets the effects of small populations.",
+    "authors": "Collette N, Pinel S, Salvado P, Martin M, Parera J, Oliver X, Pladevall C, Giménez Pérez G, Forey I, Gibert A, Delorme-Hinoux V, Bertrand JAM",
+    "journal": "Journal of Evolutionary Biology",
+    "pubdate": "4 Dec 2026",
+    "doi": "10.1093/jeb/voag140",
+    "url": "https://doi.org/10.1093/jeb/voag140",
+    "paragraphs": [
+      "Mountain summits can behave like islands, with valleys separating populations of plants that cannot tolerate warmer conditions below. Small, isolated populations are vulnerable to genetic drift, the random changes in allele frequencies that can eliminate variation. Collette and colleagues examined this problem in <em>Xatartia scabra</em>, a plant confined to rocky slopes in the eastern Pyrenees. In their newly published accepted manuscript, genetic data from 125 plants reveal substantial differentiation among summits, but the populations retain moderate genetic diversity and show relatively little inbreeding. Isolation has not erased the variation as completely as one might expect.",
+      "The researchers also modeled the geographical distribution of suitable environmental conditions during past and future climates. Their reconstructions suggest that colder periods permitted connections between populations at lower elevations, whereas subsequent warming fragmented that habitat. Demographic estimates likewise suggest population declines after glaciation. Future climate projections indicate a further reduction in suitable habitat. The authors propose that reproduction through outcrossing, in which individuals mate with other individuals rather than themselves, and monocarpy, flowering once before dying, may contribute to the persistence of genetic diversity. The study provides a reason to investigate how generation length and mating system interact with landscape history, rather than interpreting present isolation alone as a measure of genetic vulnerability."
+    ],
+    "push": "Compare multiple Pyrenean endemics occupying the same summits but differing in mating system and age at reproduction. A demographic model with explicit generation lengths could test whether historical connectivity alone explains present diversity or whether reproductive traits are needed. Parentage data would also help distinguish ongoing pollen movement from retained ancestral variation."
+  },
+  "people": [
+    {
+      "role": "First author",
+      "name": "Noèmie Collette",
+      "bio": "Collette is listed as a doctoral researcher at the Laboratory of Plant Genome and Development (LGDP), Université de Perpignan Via Domitia, France. Her work combines conservation genomics and ecological modeling, with particular attention to the endemic flora of the Pyrenees and the uncertainty involved in projecting species distributions under climate change.",
+      "links": [
+        {
+          "label": "LGDP profile",
+          "url": "https://lgdp.univ-perp.fr/annuaire-v2/colette-noemie"
+        },
+        {
+          "label": "HAL research profile",
+          "url": "https://cv.hal.science/noemie-collette"
+        }
+      ]
+    },
+    {
+      "role": "Last author",
+      "name": "Joris A. M. Bertrand",
+      "bio": "Bertrand is an associate professor at Université de Perpignan Via Domitia and co-leads its GenoMix research team. He investigates the genetic processes underlying adaptation and species divergence, including gene exchange in closely related orchids. His group also applies population genomic approaches to conservation of rare plants in the Pyrenees.",
+      "links": [
+        {
+          "label": "LGDP profile",
+          "url": "https://lgdp.univ-perp.fr/annuaire-v2/bertrand-joris"
+        },
+        {
+          "label": "GenoMix research",
+          "url": "https://lgdp.univ-perp.fr/recherche/genomique-echange-genetique-adaptation-et-evolution"
+        }
+      ]
+    }
+  ],
+  "slot2": {
+    "kind": "BEYOND",
+    "headline": "A lost protein partnership can trigger neurodegeneration",
+    "cite": "Gao et al., <em>Nature Neuroscience</em>, 4 Dec 2026. <a href=\"https://doi.org/10.1038/s41593-026-02516-5\">Paper</a>",
+    "url": "https://doi.org/10.1038/s41593-026-02516-5",
+    "body": "TDP-43 is an RNA-binding protein that forms abnormal deposits in several neurodegenerative diseases. Gao and colleagues found that its association with proteins involved in making new proteins was weakened in tissue from patients and in cells carrying disease-linked variants. They then engineered mice missing the short region of TDP-43 required for these interactions. The animals developed abnormal TDP-43 deposits before progressive neurological deficits, inflammation and neuronal loss. This experiment suggests that disrupting a specific molecular partnership can initiate the disease process in a model organism, rather than simply being a consequence of protein aggregation."
+  },
+  "slot3": {
+    "kind": "SCIENCE",
+    "headline": "An artificial atom can send photons preferentially to either side",
+    "cite": "Jouanny et al., <em>Nature Physics</em>, 3 Dec 2026. <a href=\"https://doi.org/10.1038/s41567-026-03481-3\">Paper</a>",
+    "url": "https://doi.org/10.1038/s41567-026-03481-3",
+    "body": "Physicists constructed a giant artificial atom by attaching a superconducting quantum circuit to a chain of microwave resonators at several positions. Waves from these connections interfere, strengthening interactions at some frequencies and weakening them at others. The resulting coupling was strong enough for several resonant modes to interact simultaneously with the circuit. By making the connections asymmetric, the team could also favor emission of a single microwave photon toward one end or the other. The directionality was imperfect and losses were substantial, but the experiment establishes a way to engineer interactions and routing in quantum hardware."
+  },
+  "tomorrow": "Classic and Beyond biology",
+  "producer": "ChatGPT",
+  "source_audit": [
+    {
+      "url": "https://academic.oup.com/jeb/advance-article/doi/10.1093/jeb/voag140/9190627?searchresult=1",
+      "title": "Life-history traits may buffer genetic erosion under isolation in mountain sky-island systems",
+      "used_for": "lead",
+      "evidence": "Publisher author list, DOI, 4 December 2026 accepted manuscript publication date and abstract checked. Abstract reports sample size, population structure, diversity, inbreeding, environmental reconstructions and proposed life-history explanation. Publisher and preprint full text not retrievable; feature limited to abstract-supported claims. DOI confirmed in publisher metadata."
+    },
+    {
+      "url": "https://lgdp.univ-perp.fr/annuaire-v2/colette-noemie",
+      "title": "COLLETTE Noémie - LGDP",
+      "used_for": "person_1",
+      "evidence": "Institutional profile identifies doctoral status and laboratory affiliation; current directory also lists doctoral status."
+    },
+    {
+      "url": "https://cv.hal.science/noemie-collette",
+      "title": "CV HAL - Noèmie COLLETTE",
+      "used_for": "person_1",
+      "evidence": "Current affiliations, research topics and Ecography publication on climate change and endemic Pyrenean plants checked."
+    },
+    {
+      "url": "https://lgdp.univ-perp.fr/annuaire-v2/bertrand-joris",
+      "title": "BERTRAND Joris - LGDP",
+      "used_for": "person_2",
+      "evidence": "Institutional profile verifies associate professor position and GenoMix affiliation."
+    },
+    {
+      "url": "https://lgdp.univ-perp.fr/recherche/genomique-echange-genetique-adaptation-et-evolution",
+      "title": "Génomique, échanges génétiques, adaptation et évolution - LGDP",
+      "used_for": "person_2",
+      "evidence": "Team page names Bertrand as co-leader and describes gene flow, orchid speciation and Pyrenean plant conservation work."
+    },
+    {
+      "url": "https://www.nature.com/articles/s41593-026-02516-5",
+      "title": "Disrupted interaction between TDP-43 and the translational machinery causes progressive TDP-43 proteinopathy resembling ALS and FTD",
+      "used_for": "slot2",
+      "evidence": "Publisher article, 4 December 2026, abstract and results checked for tissue and cell findings, mouse motif deletion, pathological changes preceding progressive neurological deficits and neuronal damage."
+    },
+    {
+      "url": "https://www.nature.com/articles/s41567-026-03481-3",
+      "title": "Superstrong dynamics and directional emission of a giant atom in a structured bath",
+      "used_for": "slot3",
+      "evidence": "Publisher article dated 3 December 2026; abstract, main text and directionality results checked for multisite transmon coupling, interference, multimode interactions, preferential photon emission and protocol losses."
+    }
+  ]
+}
