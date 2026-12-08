@@ -1,0 +1,114 @@
+{
+  "no": 53,
+  "date": "2026-12-08",
+  "weekday": "Tuesday",
+  "lead": {
+    "topic": "Phylogenetic comparative methods: phenotype-associated molecular adaptation",
+    "headline": "Repeated adaptations leave more than one kind of genetic signature",
+    "deck": "A new statistical test separates selection associated with a shared trait from selection occurring elsewhere on a family tree.",
+    "authors": "Selberg A, Clark N, Nekrutenko A, Chikina M, Kosakovsky Pond SL",
+    "journal": "Molecular Biology and Evolution",
+    "pubdate": "4 Dec 2026",
+    "doi": "10.1093/molbev/msag303",
+    "url": "https://doi.org/10.1093/molbev/msag303",
+    "paragraphs": [
+      "When bats and toothed whales independently evolve echolocation, their genomes need not acquire exactly the same amino acid changes. Different mutations may solve similar functional problems, while unrelated adaptations can also leave signals of selection. Selberg and colleagues introduce BUSTED-PH, a statistical method designed to separate these possibilities. It compares patterns of protein-coding sequence evolution on branches of a phylogeny that have a particular trait with those on branches that lack it. The distinction matters because evidence of positive selection, an excess of amino acid-changing substitutions relative to silent substitutions, does not by itself connect that selection to a particular phenotype.",
+      "The authors assess the method with simulations and established examples before applying it to mammalian traits. Their analysis of 120 mammals identifies 72 candidate genes associated with echolocation, including established hearing-related genes and candidates involved in other physiological functions. A separate analysis of very large mammals identifies 91 candidates, including genes associated with skeletal support and genome maintenance. The broader lesson is that an adaptation can depend on changes throughout the organism, not just in the organ most obviously responsible for the trait. These are statistical associations rather than experimental demonstrations of individual gene function."
+    ],
+    "push": "How sensitive is the test to uncertainty in the reconstructed origins of a trait? Simulate repeated trait gains and losses, then deliberately misclassify a fraction of branches before running BUSTED-PH. Comparing power and false positives across these scenarios could reveal when uncertain ancestral states make a convincing molecular association unreliable."
+  },
+  "people": [
+    {
+      "role": "First author",
+      "name": "Avery Selberg",
+      "bio": "Temple University's biology directory lists Selberg as a doctoral candidate in evolutionary genomics working with Sergei Kosakovsky Pond. Selberg develops statistical approaches that connect variation in observable traits to adaptive changes in DNA and tests whether evidence of positive selection is associated with a particular phenotype.",
+      "links": [
+        {
+          "label": "Temple University profile",
+          "url": "https://cst.temple.edu/directory/avery-selberg"
+        }
+      ]
+    },
+    {
+      "role": "Last author",
+      "name": "Sergei L. Kosakovsky Pond",
+      "bio": "Kosakovsky Pond is a professor of biology at Temple University and a member of its Institute for Genomics and Evolutionary Medicine. His research combines computational biology, molecular epidemiology and the evolution of viral pathogens with development of statistical algorithms and scientific software, including methods for detecting molecular selection in HyPhy.",
+      "links": [
+        {
+          "label": "Professional CV",
+          "url": "https://spond.github.io/CV.js/cv.html"
+        },
+        {
+          "label": "Institute faculty",
+          "url": "https://igem.temple.edu/people/core"
+        }
+      ]
+    }
+  ],
+  "slot2": {
+    "kind": "CLASSIC",
+    "headline": "Measuring selection means disentangling correlated traits",
+    "cite": "Lande and Arnold, <em>Evolution</em> (1983), <a href=\"https://doi.org/10.1111/j.1558-5646.1983.tb00236.x\">original paper</a>",
+    "body": "Suppose larger birds survive better, but large birds also have longer wings. Is survival associated with size itself, wing length, or both? Lande and Arnold showed how multiple regression of relative fitness on measured traits can estimate selection gradients while accounting for correlations among those traits. Linear terms describe directional selection, while quadratic terms can describe curvature in the fitness surface. Crucially, selection within a generation is distinct from the inherited evolutionary response across generations. The framework helped turn field measurements of survival and reproduction into quantitative tests of selection, although regression alone cannot establish causation.",
+    "url": "https://doi.org/10.1111/j.1558-5646.1983.tb00236.x"
+  },
+  "slot3": {
+    "kind": "SCIENCE",
+    "headline": "A rare potassium isotope tests how nuclear particles act together",
+    "cite": "<em>Nature Communications</em> (4 December 2026), <a href=\"https://doi.org/10.1038/s41467-026-79731-y\">research article</a>",
+    "body": "When a neutron transforms into a proton during beta decay, the surrounding nuclear particles can affect the process. A new experiment measures the decay of potassium-54, an isotope with considerably more neutrons than protons. Its daughter nucleus, calcium-54, provides an unusually simple decay pattern dominated by a single transition. Calculations incorporating weak currents involving two nuclear particles reproduce the experimental result. The finding gives physicists a benchmark for modeling weak interactions in neutron-rich matter, where measurements are scarce. Such models matter for understanding how heavy elements form in astrophysical environments.",
+    "url": "https://doi.org/10.1038/s41467-026-79731-y"
+  },
+  "tomorrow": "Beyond EEB and Beyond biology",
+  "producer": "ChatGPT",
+  "source_audit": [
+    {
+      "url": "https://academic.oup.com/mbe/advance-article/doi/10.1093/molbev/msag303/9190852?searchresult=1",
+      "title": "BUSTED-PH: Isolating the genomic signatures of convergent phenotypes",
+      "used_for": "lead",
+      "evidence": "Publisher-indexed accepted manuscript metadata and abstract confirm author order, 4 December publication, DOI, comparative test, mammal sample and candidate counts. Direct page opening failed and full PDF was not accessible; summary restricted to abstract."
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.64898/2026.01.29.702612v1",
+      "title": "BUSTED-PH: Isolating the genomic signatures of convergent phenotypes",
+      "used_for": "lead",
+      "evidence": "Indexed earlier preprint confirms authors and conceptual method; not used as the date of the journal publication."
+    },
+    {
+      "url": "https://cst.temple.edu/directory/avery-selberg",
+      "title": "Avery Selberg | College of Science and Technology",
+      "used_for": "person_1",
+      "evidence": "Institutional directory lists doctoral candidacy, supervisor and research interests."
+    },
+    {
+      "url": "https://spond.github.io/CV.js/cv.html",
+      "title": "Sergei L Kosakovsky Pond, PhD - Curriculum Vitae",
+      "used_for": "person_2",
+      "evidence": "Professional CV lists professor role, Temple affiliation and computational biology, viral evolution and software interests."
+    },
+    {
+      "url": "https://igem.temple.edu/people/core",
+      "title": "Institute for Genomics and Evolutionary Medicine core faculty",
+      "used_for": "person_2",
+      "evidence": "Institute directory confirms full professor."
+    },
+    {
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1558-5646.1983.tb00236.x",
+      "title": "The Measurement of Selection on Correlated Characters",
+      "used_for": "slot2",
+      "evidence": "Publisher metadata confirms authors, November 1983 publication and DOI."
+    },
+    {
+      "url": "https://gwern.net/doc/genetics/selection/natural/1983-lande.pdf",
+      "title": "The Measurement of Selection on Correlated Characters",
+      "used_for": "slot2",
+      "evidence": "Indexed original paper text on page 1218 confirms linear and quadratic multiple regression for selection gradients."
+    },
+    {
+      "url": "https://www.nature.com/articles/s41467-026-79731-y",
+      "title": "Beta decay of potassium-54 reveals the role of two-body currents in neutron-rich nuclei",
+      "used_for": "slot3",
+      "evidence": "Publisher-indexed abstract and date confirm 4 December 2026 publication, measured potassium decay, dominant transition, agreement with calculations and relevance to heavy-element synthesis. Direct opening failed; abstract only."
+    }
+  ]
+}
