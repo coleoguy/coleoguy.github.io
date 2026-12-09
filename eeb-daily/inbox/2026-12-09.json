@@ -1,0 +1,120 @@
+{
+  "no": 54,
+  "date": "2026-12-09",
+  "weekday": "Wednesday",
+  "lead": {
+    "topic": "Sex chromosome evolution: repeat accumulation and genome regulation",
+    "headline": "A snake's W chromosome may disrupt silencing elsewhere in the genome",
+    "deck": "Comparisons across snakes suggest that a repeat-rich female-specific chromosome could affect the regulation of DNA sequences on other chromosomes.",
+    "authors": "Alderman MG, Farleigh K, Perry BW, Schield DR",
+    "journal": "Genome Biology and Evolution",
+    "pubdate": "7 Dec 2026",
+    "doi": "10.1093/gbe/evag301",
+    "url": "https://doi.org/10.1093/gbe/evag301",
+    "paragraphs": [
+      "In many snakes, females carry a Z and a W chromosome, while males carry two Z chromosomes. Once recombination between Z and W is suppressed, selection becomes less effective at removing harmful DNA insertions from much of the W. Alderman and colleagues compared female genome assemblies across caenophidian snakes, the lineage that includes vipers and many other familiar snakes. Roughly half of the genomic sequence was repetitive, and transposable elements, DNA sequences capable of generating new copies of themselves, were especially concentrated on the W. The divergence of those copies points to episodes of proliferation during snake evolution.",
+      "The surprising result concerns activity rather than abundance. Despite the W's large contribution to total repeat content, the authors found no evidence that females carried more copies of potentially active elements than males. Expression patterns nevertheless fit a hypothesis in which the W competes for a limited supply of proteins involved in repeat silencing. Females also showed unexpectedly high expression of Z-linked transposable elements. These observations raise the possibility that the W influences regulation beyond its own boundaries. The data are consistent with competition for silencing machinery, but do not establish that competition causes the expression differences."
+    ],
+    "push": "Test whether female-biased repeat expression increases with W chromosome repeat burden across related species after accounting for shared ancestry. Within species, measure the distribution of silencing-associated chromatin marks and proteins on the W and Z. A causal test would ask whether experimentally changing the availability of silencing factors preferentially restores repression on the Z."
+  },
+  "people": [
+    {
+      "role": "First author",
+      "name": "Megan G. Alderman",
+      "bio": "Alderman is a doctoral candidate in Drew Schield's laboratory at the University of Virginia. She studies the evolution of sex chromosomes and how they contribute to gene regulation and speciation. Her undergraduate research with Sharon Gill at Western Michigan University examined how birds compete for acoustic space.",
+      "links": [
+        {
+          "label": "Schield Lab",
+          "url": "https://schieldlab.org/people/"
+        },
+        {
+          "label": "University of Virginia Society of Fellows",
+          "url": "https://societyoffellows.as.virginia.edu/people/megan-alderman"
+        }
+      ]
+    },
+    {
+      "role": "Last author",
+      "name": "Drew R. Schield",
+      "bio": "Schield is an assistant professor of biology at the University of Virginia. He completed his doctorate at the University of Texas at Arlington in Todd Castoe's laboratory and later held an NSF postdoctoral fellowship with Rebecca Safran at the University of Colorado Boulder. His work links genome organization to adaptation and speciation.",
+      "links": [
+        {
+          "label": "University of Virginia",
+          "url": "https://bio.as.virginia.edu/people/drew-schield"
+        },
+        {
+          "label": "Castoe Lab alumni",
+          "url": "https://www.castoelaboratory.org/people/"
+        }
+      ]
+    }
+  ],
+  "slot2": {
+    "kind": "BEYOND",
+    "headline": "Different cargo adaptors fit the same cellular motor",
+    "cite": "d’Amico EA et al., <em>Nature Structural &amp; Molecular Biology</em>, 7 Dec 2026. <a href=\"https://doi.org/10.1038/s41594-026-01948-8\">Paper</a>",
+    "body": "Dynein is a motor protein that carries cellular material along microtubules. To move particular cargoes, it assembles with a partner called dynactin and a cargo adaptor. Using cryo-electron microscopy, d’Amico and colleagues determined the structures of complexes containing five different adaptors. All five use elongated protein coils that can connect two dynein dimers to dynactin. They engage similar regions of the machinery, but differ in the precise contacts and interruptions in those coils. The study reveals a common structural solution with room for variation, potentially allowing cells to tune transport for different cargoes.",
+    "url": "https://doi.org/10.1038/s41594-026-01948-8",
+    "doi": "10.1038/s41594-026-01948-8"
+  },
+  "slot3": {
+    "kind": "SCIENCE",
+    "headline": "A vibrating beam approaches the quantum noise boundary",
+    "cite": "Lane BB, Chen J et al., <em>Nature Physics</em>, 7 Dec 2026. <a href=\"https://doi.org/10.1038/s41567-026-03537-4\">Paper</a>",
+    "body": "Even a quantum oscillator in its lowest energy state has fluctuations. Squeezing redistributes uncertainty between complementary variables, reducing one at the expense of the other. Lane, Chen and colleagues used optical measurements and statistical filtering to prepare a squeezed state of a 50-nanogram gallium arsenide cantilever. The smallest uncertainty was 1.07 times the zero-point value, a thousandfold improvement over earlier demonstrations of this particular protocol. The experiment remains on the classical side of the quantum boundary. It nonetheless brings measurement-based preparation of quantum squeezed mechanical states closer to reality, with potential applications in precision sensing.",
+    "url": "https://doi.org/10.1038/s41567-026-03537-4",
+    "doi": "10.1038/s41567-026-03537-4"
+  },
+  "tomorrow": "Beyond EEB and Beyond biology",
+  "producer": "ChatGPT",
+  "source_audit": [
+    {
+      "url": "https://academic.oup.com/gbe/advance-article/doi/10.1093/gbe/evag301/9194221",
+      "title": "Proliferation of transposable elements on caenophidian snake sex chromosomes and potential impacts on genome dysregulation",
+      "used_for": "lead",
+      "evidence": "Publisher accepted-manuscript page and abstract checked for author order, DOI, online date, approximate repeat content, copy-number result, expression results and proposed heterochromatin sink interpretation. Full manuscript PDF was not accessible in the retrieved page; summary is abstract-based."
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43145963/",
+      "title": "Proliferation of transposable elements on caenophidian snake sex chromosomes and potential impacts on genome dysregulation",
+      "used_for": "lead",
+      "evidence": "PubMed indexed metadata independently confirms author order, DOI and online publication date."
+    },
+    {
+      "url": "https://schieldlab.org/people/",
+      "title": "People | Schield Lab",
+      "used_for": "person_1",
+      "evidence": "Lab profile confirms doctoral candidacy, research interests, and undergraduate research with Sharon Gill."
+    },
+    {
+      "url": "https://societyoffellows.as.virginia.edu/people/megan-alderman",
+      "title": "Megan Alderman | Society of Fellows",
+      "used_for": "person_1",
+      "evidence": "Institutional profile confirms graduate role and evolutionary genomics research."
+    },
+    {
+      "url": "https://bio.as.virginia.edu/people/drew-schield",
+      "title": "Drew Schield | Department of Biology",
+      "used_for": "person_2",
+      "evidence": "University profile confirms assistant professor appointment, doctoral institution, postdoctoral fellowship and research program."
+    },
+    {
+      "url": "https://www.castoelaboratory.org/people/",
+      "title": "People | The Castoe Lab",
+      "used_for": "person_2",
+      "evidence": "Alumni listing confirms doctoral training in Castoe's lab and postdoctoral fellowship in Rebecca Safran's lab."
+    },
+    {
+      "url": "https://www.nature.com/articles/s41594-026-01948-8",
+      "title": "Structural basis of dynein interaction with diverse activating adaptors",
+      "used_for": "slot2",
+      "evidence": "Publisher indexed abstract, main text, discussion and citation metadata confirm five cryo-EM structures, shared architecture, variable contacts and 7 Dec online publication; direct open failed but indexed publisher text was retrieved."
+    },
+    {
+      "url": "https://www.nature.com/articles/s41567-026-03537-4",
+      "title": "Conditional squeezing of a mechanical oscillator approaching the quantum regime",
+      "used_for": "slot3",
+      "evidence": "Publisher abstract and citation checked for date, cantilever mass and material, uncertainty relative to zero-point value, three-order improvement and explicit statement that quantum squeezing was not achieved. Main text subscription restricted."
+    }
+  ]
+}
