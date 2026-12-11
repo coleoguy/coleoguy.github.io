@@ -1,0 +1,125 @@
+{
+  "no": 56,
+  "date": "2026-12-11",
+  "weekday": "Friday",
+  "lead": {
+    "topic": "Epistasis and genetic architecture: gene duplication and metabolic dependencies",
+    "headline": "Horses turn a toxic metabolic byproduct into usable energy",
+    "deck": "A duplicated enzyme and a complementary mitochondrial pathway reveal how genetic background can turn a cellular cost into a physiological advantage.",
+    "authors": "Taylor KE, Eis JJ, Dbouk NH, Dalvi PA, Chen X, Antonellis A, Yang TS, Ortved KF, Castiglione GM",
+    "journal": "Nature Communications",
+    "pubdate": "8 Dec 2026",
+    "doi": "10.1038/s41467-026-79627-x",
+    "url": "https://doi.org/10.1038/s41467-026-79627-x",
+    "paragraphs": [
+      "Hydrogen sulfide can inhibit mitochondrial respiration, yet mitochondria also possess machinery for extracting energy from sulfur compounds. Taylor and colleagues found that horses and donkeys carry duplicated copies of <em>Cars1</em>, a gene whose ancestral protein attaches cysteine to transfer RNA during protein synthesis and also produces reactive sulfur compounds. In horses, an RNA assembled from both copies preserves the protein synthesis function, while a shorter protein, CARS1-b, specializes in sulfur chemistry. Reducing expression of the specialized copy in cultured horse cells cut maximal mitochondrial respiration by nearly half while improving cell survival.",
+      "The benefit depends on another enzyme, SQOR, which transfers electrons from sulfide into the respiratory chain. Horse cells have unusually high levels of this enzyme. Experiments in human cells showed that the combination of the two proteins can enhance respiration, but that a newly evolved tail on CARS1-b helps prevent mitochondrial dysfunction. The specialized transcript also increases under oxygen shortage. Tissue measurements point toward a role for the system in the blood vessels supplying organs stressed during exercise. The work illustrates a central principle of epistasis: the physiological consequences of a genetic change depend on other genes. It does not yet establish how much this pathway contributes to running performance in living horses."
+    ],
+    "push": "Reconstruct ancestral versions of CARS1 and compare them across a gradient of SQOR expression under oxygen limitation. Could elevated SQOR have evolved first, permitting a subsequent duplication, or was a partially specialized duplicate beneficial before SQOR increased? Measuring respiration and survival together would help distinguish these alternative evolutionary trajectories."
+  },
+  "people": [
+    {
+      "role": "First author",
+      "name": "Kaitlin E. Taylor",
+      "bio": "Taylor is a doctoral student in the Castiglione lab at Vanderbilt University and a fellow in its computational evolution and disease training program. She studied neuroscience at High Point University and subsequently worked in cancer research at Boston Children's Hospital. Her current research compares metabolic adaptations in horses and birds.",
+      "links": [
+        {
+          "label": "Vanderbilt training profile",
+          "url": "https://www.vanderbilt.edu/evolution/person/kaitlin-taylor/"
+        },
+        {
+          "label": "Lab biography",
+          "url": "https://castiglionelab.com/our-team"
+        }
+      ]
+    },
+    {
+      "role": "Last author",
+      "name": "Gianni M. Castiglione",
+      "bio": "Castiglione is an assistant professor of biological sciences and ophthalmology at Vanderbilt University. He completed his doctorate at the University of Toronto with Belinda Chang and postdoctoral research with Elia Duh at Johns Hopkins. His lab uses comparative genomics and biochemical experiments to understand adaptations with implications for human disease.",
+      "links": [
+        {
+          "label": "Faculty profile",
+          "url": "https://as.vanderbilt.edu/biological-sciences/bio/gianni-castiglione/"
+        },
+        {
+          "label": "Lab biography",
+          "url": "https://castiglionelab.com/our-team"
+        }
+      ]
+    }
+  ],
+  "slot2": {
+    "kind": "BEYOND",
+    "headline": "The proteins at a synapse depend on its address",
+    "cite": "Dascenco et al., <em>Nature Communications</em> (2026), <a href=\"https://doi.org/10.1038/s41467-026-79927-2\">paper</a>",
+    "body": "A neuron receives signals at many points along its branching extensions, called dendrites. Dascenco and colleagues engineered molecular probes that attach a chemical label to proteins near selected scaffolding proteins at excitatory synapses. In mouse hippocampal neurons, the approach distinguished the protein composition of connections close to and far from the cell body. In a mouse model of Alzheimer's disease, early changes involved signaling proteins, with later changes associated with protein synthesis and reduced levels of components involved in excitatory transmission. The technique offers a way to examine how particular classes of connections change rather than averaging across all synapses.",
+    "url": "https://doi.org/10.1038/s41467-026-79927-2"
+  },
+  "slot3": {
+    "kind": "HISTORY",
+    "headline": "Muller made mutation an experimental variable",
+    "cite": "Kevin Gleason, <em>Embryo Project Encyclopedia</em> (2017), <a href=\"https://embryo.asu.edu/pages/hermann-joseph-mullers-study-x-rays-mutagen-1926-1927\">historical account</a>",
+    "body": "In the 1920s, geneticists could follow mutations through crosses, but producing them reliably was a different problem. At the University of Texas in Austin, Hermann Joseph Muller exposed fruit flies to X-rays and tracked inherited changes using genetic markers. His experiments in 1926 and 1927 showed that radiation increased the occurrence of mutations in descendants. The finding made it possible to manipulate the supply of genetic variation experimentally, rather than waiting for spontaneous changes. It also demonstrated a potential hazard of radiation exposure for future generations. Muller received the Nobel Prize in Physiology or Medicine in 1946, and later became an advocate for radiation safety. His work helped establish radiation genetics as a discipline.",
+    "history_subject": "Hermann Joseph Muller",
+    "url": "https://embryo.asu.edu/pages/hermann-joseph-mullers-study-x-rays-mutagen-1926-1927"
+  },
+  "tomorrow": "Classic and Beyond biology",
+  "producer": "ChatGPT",
+  "source_audit": [
+    {
+      "url": "https://www.nature.com/articles/s41467-026-79627-x",
+      "title": "Enhanced sulfide metabolism fuels bioenergetic extremes in horses",
+      "used_for": "lead",
+      "evidence": "Publisher article text: 8 December 2026, DOI, author order endpoints, Results and Discussion on duplication, fusion transcript, CARS1-b knockdown, SQOR, oxygen response, cellular experiments and physiological limitations."
+    },
+    {
+      "url": "https://castiglionelab.com/publications",
+      "title": "Publications",
+      "used_for": "lead",
+      "evidence": "Lab publication list corroborates full author order for accepted manuscript."
+    },
+    {
+      "url": "https://www.vanderbilt.edu/evolution/person/kaitlin-taylor/",
+      "title": "Kaitlin Taylor",
+      "used_for": "person_1",
+      "evidence": "Vanderbilt training profile confirms lab, fellowship and comparative metabolic research."
+    },
+    {
+      "url": "https://castiglionelab.com/our-team",
+      "title": "Our Team",
+      "used_for": "person_1",
+      "evidence": "Lab page confirms doctoral role, undergraduate training and prior cancer research."
+    },
+    {
+      "url": "https://as.vanderbilt.edu/biological-sciences/bio/gianni-castiglione/",
+      "title": "Gianni Castiglione, Ph.D.",
+      "used_for": "person_2",
+      "evidence": "Faculty profile confirms appointments, training institutions and research program."
+    },
+    {
+      "url": "https://castiglionelab.com/our-team",
+      "title": "Our Team",
+      "used_for": "person_2",
+      "evidence": "Lab biography confirms doctoral and postdoctoral mentors."
+    },
+    {
+      "url": "https://www.nature.com/articles/s41467-026-79927-2",
+      "title": "Intrabody-guided synapse proteomics defines pyramidal neuron input architecture and remodeling in disease",
+      "used_for": "slot2",
+      "evidence": "Publisher abstract and metadata, 10 December 2026, DOI, method, mouse CA1 findings and temporal changes in disease model. Accepted article abstract accessible; full article text not accessible."
+    },
+    {
+      "url": "https://embryo.asu.edu/pages/hermann-joseph-mullers-study-x-rays-mutagen-1926-1927",
+      "title": "Hermann Joseph Muller's Study of X-rays as a Mutagen, (1926-1927)",
+      "used_for": "slot3",
+      "evidence": "Historical account confirms dates, Austin experiments, crossing and genetic markers, inherited mutations and Nobel award."
+    },
+    {
+      "url": "https://collections.libraries.indiana.edu/muller/",
+      "title": "Hermann J Muller: IU Nobelist",
+      "used_for": "slot3",
+      "evidence": "Indiana University archival exhibit confirms life dates, radiation mutation discovery, Nobel Prize and radiation safety advocacy."
+    }
+  ]
+}
