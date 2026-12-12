@@ -1,0 +1,104 @@
+{
+  "no": 57,
+  "date": "2026-12-12",
+  "weekday": "Saturday",
+  "lead": {
+    "topic": "Genome biology and comparative genomics: mitochondrial DNA acquisition in parasitic plants",
+    "headline": "Parasitic plants rebuild their mitochondrial genomes",
+    "deck": "Close relatives in the Rafflesiaceae differ enormously in mitochondrial DNA content and organization.",
+    "authors": "Ceriotti LF, Gatica-Soria LM, Tulle W, Yu R, Tian B, Zhu R, Lu Z, Yang Y, Zhou R, Sanchez-Puerta MV",
+    "journal": "Genome Biology and Evolution",
+    "pubdate": "9 Dec 2026",
+    "doi": "10.1093/gbe/evag300",
+    "url": "https://doi.org/10.1093/gbe/evag300",
+    "paragraphs": [
+      "A parasitic plant can inherit DNA from something other than its parents. Horizontal gene transfer is the movement of genetic material between lineages without ordinary reproduction. Ceriotti and colleagues compared mitochondrial genomes from the three living genera of Rafflesiaceae, a family of flowering plants that depend entirely on hosts for nutrition, together with their vine hosts in the genus <em>Tetrastigma</em>. The mitochondrial DNA of <em>Sapria himalayana</em> spans 824 kilobases, whereas that of <em>Rhizanthes lowii</em> spans just 282 kilobases. Their mitochondrial genomes are organized into dozens of circular chromosomes rather than a single conserved arrangement.",
+      "The contrast extends beyond total DNA content. The authors report that the genera lack conserved chromosome organization and associate this flexibility with ancestral loss of two genes, RECX and ODB1, involved in controlling recombination. Their comparisons also reveal striking differences in the incorporation of DNA from hosts. This makes genome size an incomplete description of evolution: two lineages can acquire, rearrange and retain DNA in very different ways despite sharing a parasitic lifestyle. Mitochondria offer a particularly useful system for separating changes in genome architecture from the continuing metabolic requirements of the cell."
+    ],
+    "push": "Does losing recombination control make incoming DNA easier to retain, or does it simply allow more rearrangements after transfer occurs? Compare the distribution of host-derived sequences and rearrangement junctions across independent parasitic plant lineages with and without intact RECX and ODB1. This would help distinguish mechanisms that the comparative association alone cannot resolve."
+  },
+  "people": [
+    {
+      "role": "First author",
+      "name": "Luis Federico Ceriotti",
+      "bio": "Ceriotti is a postdoctoral scholar at the Okinawa Institute of Science and Technology. He earned his doctorate at Universidad Nacional de Cuyo in Argentina, studying organelle genome evolution in parasitic plants. His current research extends these questions to microbial eukaryotes, including green algae and relatives of apicomplexans.",
+      "links": [
+        {
+          "label": "OIST research group",
+          "url": "https://www.oist.jp/research/research-units/ecbsu/members"
+        }
+      ]
+    },
+    {
+      "role": "Last author",
+      "name": "María Virginia Sánchez Puerta",
+      "bio": "Sánchez Puerta is a principal researcher at CONICET's agricultural biology institute in Mendoza, Argentina. She earned her doctorate in cell biology and molecular genetics at the University of Maryland. Her research combines sequencing, evolutionary analysis and plant cell culture to investigate chloroplast and mitochondrial genomes, including recombination and foreign DNA acquisition.",
+      "links": [
+        {
+          "label": "CONICET profile",
+          "url": "https://bicyt.conicet.gov.ar/fichas/p/en/maria-virginia-sanchez-puerta"
+        }
+      ]
+    }
+  ],
+  "slot2": {
+    "kind": "CLASSIC",
+    "headline": "Predators can change when guppies mature",
+    "cite": "Reznick, Bryga and Endler, <a href=\"https://doi.org/10.1038/346357a0\"><em>Nature</em> (1990)</a>",
+    "url": "https://doi.org/10.1038/346357a0",
+    "body": "Life history theory predicts that the ages at which animals die should influence when they reproduce. Reznick, Bryga and Endler tested this idea in natural guppy populations rather than relying exclusively on comparisons between existing populations or laboratory experiments. Their long-term field experiment supported the prediction that changing the age distribution of mortality changes the evolution of maturation and reproductive investment. Its enduring lesson is methodological: deliberately changing an ecological condition can turn a correlation into a test of evolutionary causation. Later guppy experiments quantified how quickly these life history traits could evolve in nature."
+  },
+  "slot3": {
+    "kind": "SCIENCE",
+    "headline": "Giant bubbles carve up the Milky Way",
+    "cite": "Wang et al., <a href=\"https://doi.org/10.1038/s41586-026-11364-z\"><em>Nature</em> (9 Dec 2026)</a>",
+    "url": "https://doi.org/10.1038/s41586-026-11364-z",
+    "body": "Massive stars return energy to the gas surrounding them through winds and explosions. Wang and colleagues used a three-dimensional map of interstellar dust to identify 30 enormous cavities that open out of the Galactic disk. Their analysis offers a new interpretation of the Radcliffe Wave, a long, undulating structure of gas near the Sun. Rather than a single oscillating structure, the authors interpret it as the combined appearance of several cavities opening in alternating directions. The result highlights how the stars themselves can sculpt the material from which future generations of stars may form."
+  },
+  "tomorrow": "Beyond EEB and Beyond biology",
+  "producer": "ChatGPT",
+  "source_audit": [
+    {
+      "url": "https://0-academic-oup-com.legcat.gov.ns.ca/gbe/advance-article/doi/10.1093/gbe/evag300/9204131",
+      "title": "Extensive mitogenome divergence across the Rafflesiaceae in size and impact of horizontal gene transfer",
+      "used_for": "lead",
+      "evidence": "Indexed publisher accepted-manuscript abstract and author list verified publication date, DOI, taxa, genome sizes, circular organization and proposed association with RECX and ODB1 loss. Direct full text unavailable."
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.64898/2026.07.16.738911v1",
+      "title": "Extensive mitogenome divergence across the Rafflesiaceae in size and impact of horizontal gene transfer",
+      "used_for": "lead",
+      "evidence": "July 17 preprint abstract corroborates broad differences in host-derived DNA; version-specific chromosome counts for foreign tracts not used."
+    },
+    {
+      "url": "https://www.oist.jp/research/research-units/ecbsu/members",
+      "title": "Members | Okinawa Institute of Science and Technology",
+      "used_for": "person_1",
+      "evidence": "Verified name, postdoctoral position, doctorate and research focus."
+    },
+    {
+      "url": "https://bicyt.conicet.gov.ar/fichas/p/en/maria-virginia-sanchez-puerta",
+      "title": "MARIA VIRGINIA SANCHEZ PUERTA - CONICET",
+      "used_for": "person_2",
+      "evidence": "Verified principal researcher role, institution, doctorate and research program."
+    },
+    {
+      "url": "https://www.nature.com/articles/346357a0",
+      "title": "Experimentally induced life-history evolution in a natural population",
+      "used_for": "slot2",
+      "evidence": "Publisher abstract verified authors, year, DOI, long-term field experiment and life-history prediction; full text unavailable."
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9072971/",
+      "title": "Evaluation of the Rate of Evolution in Natural Populations of Guppies (Poecilia reticulata)",
+      "used_for": "slot2",
+      "evidence": "Abstract verified subsequent estimation of evolutionary rates for age and size at maturity."
+    },
+    {
+      "url": "https://www.nature.com/articles/s41586-026-11364-z",
+      "title": "Superbubble breakout shapes the Milky Way and the Radcliffe Wave",
+      "used_for": "slot3",
+      "evidence": "Indexed publisher abstract and extended-data captions verified 9 December publication, DOI, 3D dust map, census of 30 superbubbles and Radcliffe Wave interpretation; full article body not accessible."
+    }
+  ]
+}
