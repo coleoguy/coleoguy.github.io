@@ -1,0 +1,110 @@
+{
+  "no": 58,
+  "date": "2026-12-13",
+  "weekday": "Sunday",
+  "lead": {
+    "topic": "Sensory ecology and adaptation: life history and the evolution of frog vision",
+    "headline": "Life on land reshapes the evolution of frog vision",
+    "deck": "A comparison of 113 frog species links the evolution of light-processing genes to habitat and the presence or absence of a larval stage.",
+    "authors": "Perez TJM, Bell RC, Lavoie C, Fujita MK, Gower DJ, Streicher JW, Thomas KN, Schott RK",
+    "journal": "Journal of Heredity",
+    "pubdate": "9 Dec 2026",
+    "doi": "10.1093/jhered/esag095",
+    "url": "https://doi.org/10.1093/jhered/esag095",
+    "paragraphs": [
+      "Seeing requires more than the proteins that absorb light. Once an opsin captures a photon, a series of molecular reactions converts that event into an electrical signal. This process, called phototransduction, is itself a target of evolution. Perez and colleagues examined this machinery across jawed vertebrates, then assembled a comparison using genome and eye gene-expression data from 113 frog species. One striking finding was how much of the ancestral toolkit frogs have retained: the authors recovered 38 of the 39 genes they examined, unlike the more extensive losses seen in mammals and snakes.",
+      "Frogs also offer an unusual natural experiment because many species encounter radically different visual environments during development, while others bypass the tadpole stage altogether. Among the ecological characteristics investigated, direct development and aquatic or semiaquatic adult lifestyles were particularly strongly associated with changes in the intensity of selection on phototransduction genes. The researchers found evidence of adaptive sequence evolution as well as weaker selective constraint. The results point to the importance of transitions between water and land for the evolution of vision, not just changes in whether animals are active by day or night. The associations do not establish exactly how the molecular differences alter visual performance."
+    ],
+    "push": "Measure the kinetics of phototransduction in closely related frogs that differ in developmental mode or adult habitat. Then test whether candidate amino acid substitutions alter response speed or recovery under realistic underwater and terrestrial lighting. Replicated ecological transitions would help separate adaptation to light from other changes accompanying the loss of tadpoles."
+  },
+  "people": [
+    {
+      "role": "First author",
+      "name": "Taegan J. M. Perez",
+      "bio": "Perez is listed as a doctoral candidate in Ryan Schott's laboratory at York University, where her work examines amphibian visual evolution in relation to behavior, ecology and development. She earned her master's degree in ecology and evolutionary biology at the University of Toronto and previously investigated freshwater fish diversity in Costa Rica.",
+      "links": [
+        {
+          "label": "Schott Lab members",
+          "url": "https://www.yorku.ca/science/schott/members/"
+        }
+      ]
+    },
+    {
+      "role": "Last author",
+      "name": "Ryan K. Schott",
+      "bio": "Schott is an assistant professor of biology at York University and a member of its Centre for Vision Research. He earned his doctorate at the University of Toronto in 2018. His laboratory combines molecular evolution, genomic comparisons and experiments to investigate how vertebrate eyes adapt to different environments, including subterranean habitats.",
+      "links": [
+        {
+          "label": "Faculty profile",
+          "url": "https://www.yorku.ca/science/profiles/faculty/ryan-schott/"
+        },
+        {
+          "label": "Schott Lab members",
+          "url": "https://www.yorku.ca/science/schott/members/"
+        }
+      ]
+    }
+  ],
+  "slot2": {
+    "kind": "BEYOND",
+    "headline": "A protein can catalyze reactions without a fixed fold",
+    "cite": "Lyalina et al., <em>Nature Communications</em> (2026). <a href=\"https://doi.org/10.1038/s41467-026-80304-2\">Read the paper</a>.",
+    "body": "Enzymes are usually pictured as precisely folded structures whose active sites bring reactants together. Lyalina and colleagues report an exception in CKAP2, a protein associated with the cellular skeleton. A flexible region of 284 amino acids can accelerate both the assembly and disassembly of microtubules, the long polymers that help organize cells. The region promotes addition of tubulin, the microtubule building block, without binding tubulin directly. The authors propose a mechanism involving the fleeting intermediate state of the reaction. This expands the range of functions possible for proteins lacking a single stable shape and raises new questions about how catalytic activity evolves.",
+    "url": "https://doi.org/10.1038/s41467-026-80304-2",
+    "doi": "10.1038/s41467-026-80304-2"
+  },
+  "slot3": {
+    "kind": "SCIENCE",
+    "headline": "A microscope entangles an electron with a photon",
+    "cite": "Henke et al., <em>Nature Physics</em> (2026). <a href=\"https://doi.org/10.1038/s41567-026-03508-9\">Read the paper</a>.",
+    "body": "A team in Göttingen used an electron microscope to produce quantum entanglement between a free electron and a photon emitted during its interaction with a tiny metal-coated prism. The electron was prepared to follow a coherent superposition of two trajectories, each associated with a different polarization of the emitted light. By recording electron and photon measurements together, the researchers reconstructed their joint quantum state and found evidence for entanglement exceeding seven standard deviations under a standard mathematical test. The result opens a route to manipulating light and free electrons as a combined quantum system. Improved quantum microscopy is a potential application, not yet a demonstrated outcome.",
+    "url": "https://doi.org/10.1038/s41567-026-03508-9",
+    "doi": "10.1038/s41567-026-03508-9"
+  },
+  "tomorrow": "Beyond EEB and Beyond biology",
+  "producer": "ChatGPT",
+  "source_audit": [
+    {
+      "url": "https://0-academic-oup-com.legcat.gov.ns.ca/jhered/advance-article/doi/10.1093/jhered/esag095/9204737",
+      "title": "Evolutionary shifts in aquatic and terrestrial habitat usage and developmental modes in frogs provide new insights into the vertebrate phototransduction cascade",
+      "used_for": "lead",
+      "evidence": "Publisher accepted-manuscript landing page via public library proxy: confirmed full author order, 9 December online date, DOI, sample of 113 species, retention of 38 of 39 genes, habitat and developmental associations. Abstract and metadata only; manuscript PDF not accessible."
+    },
+    {
+      "url": "https://academic.oup.com/jhered",
+      "title": "Journal of Heredity",
+      "used_for": "lead",
+      "evidence": "Publisher latest-articles index independently confirms title, DOI and first and last authors."
+    },
+    {
+      "url": "https://www.yorku.ca/science/schott/members/",
+      "title": "Members | Schott Lab: Evolution and Development of Vertebrate Visual Systems",
+      "used_for": "person_1",
+      "evidence": "Lab lists doctoral candidacy since 2022, Toronto MSc, amphibian visual evolution and earlier Costa Rican freshwater fish work."
+    },
+    {
+      "url": "https://www.yorku.ca/science/profiles/faculty/ryan-schott/",
+      "title": "Ryan Schott - Faculty of Science Profiles",
+      "used_for": "person_2",
+      "evidence": "Faculty profile confirms assistant professorship, Centre for Vision Research and research approaches and themes."
+    },
+    {
+      "url": "https://www.yorku.ca/science/schott/members/",
+      "title": "Members | Schott Lab: Evolution and Development of Vertebrate Visual Systems",
+      "used_for": "person_2",
+      "evidence": "Lab biography confirms 2018 Toronto doctorate and research methods."
+    },
+    {
+      "url": "https://www.nature.com/articles/s41467-026-80304-2",
+      "title": "Catalytic Function of an Intrinsically Disordered Protein",
+      "used_for": "slot2",
+      "evidence": "Publisher indexed accepted article abstract and metadata confirm 11 December publication, DOI, CKAP2 domain length, bidirectional microtubule catalysis and proposed mechanism. Abstract only; direct reopen failed."
+    },
+    {
+      "url": "https://www.nature.com/articles/s41567-026-03508-9",
+      "title": "Observation of quantum entanglement between free electrons and photons",
+      "used_for": "slot3",
+      "evidence": "Publisher indexed full article, methods and results confirm 9 December publication, DOI, two electron paths, polarization, prism and statistical entanglement test. Direct reopen failed but substantive article text was retrieved in search."
+    }
+  ]
+}
