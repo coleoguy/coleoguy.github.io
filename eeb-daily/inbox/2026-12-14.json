@@ -1,0 +1,124 @@
+{
+  "no": 59,
+  "date": "2026-12-14",
+  "weekday": "Monday",
+  "lead": {
+    "topic": "Phylogenetic methods: protein structure and deep-time tree inference",
+    "headline": "Protein folds do not automatically make better evolutionary trees",
+    "deck": "A benchmark of animal relationships finds that amino acid sequences remain competitive with three-dimensional protein information.",
+    "authors": "Serra Silva A, Telford MJ",
+    "journal": "Genome Biology and Evolution",
+    "pubdate": "11 Dec 2026",
+    "doi": "10.1093/gbe/evag306",
+    "url": "https://doi.org/10.1093/gbe/evag306",
+    "paragraphs": [
+      "When two proteins have diverged for hundreds of millions of years, their shapes may still resemble one another even when their amino acid sequences look very different. This makes structural information an attractive candidate for reconstructing ancient evolutionary relationships. Ana Serra Silva and Max Telford tested that idea with a broad sample of animals, focusing on single-copy orthologs, genes inherited from a shared ancestral gene without additional copies in the sampled species. They compared trees constructed from amino acid sequences, structural information and combinations of the two, using several strategies for assembling evidence across genes.",
+      "The surprise was that ordinary sequence data recovered established animal relationships more faithfully than most of the approaches incorporating structure. Both kinds of data suffered from long-branch attraction, an error in which rapidly evolving lineages are incorrectly grouped together. Among the structure-only approaches, a distance-based method performed better than the tested character-based models. The distinction matters: a protein fold can preserve evolutionary information without our current statistical methods being particularly good at extracting it. The benchmark is specific to the degree of sequence divergence examined, not a verdict against structural phylogenetics at every evolutionary depth."
+    ],
+    "push": "A useful next test would simulate protein evolution under different structural constraints and systematically vary lineage-specific substitution rates. Can we identify a range of divergence where structural characters add reliable signal beyond sequences? Testing against known trees would help distinguish genuinely informative structural conservation from errors shared by both representations."
+  },
+  "people": [
+    {
+      "role": "First author",
+      "name": "Ana Serra Silva",
+      "bio": "Serra Silva is a research fellow at University College London, working across the groups of Ziheng Yang and Max Telford. She earned her PhD in Earth Sciences at the University of Bristol in 2022. Her work includes the statistical challenges of reconstructing ancient animal relationships and combining evidence from multiple genes.",
+      "links": [
+        {
+          "label": "UCL team",
+          "url": "https://www.ucl.ac.uk/life-sciences/yang-lab/team"
+        },
+        {
+          "label": "ORCID",
+          "url": "https://orcid.org/0000-0001-8020-3227"
+        }
+      ]
+    },
+    {
+      "role": "Last author",
+      "name": "Maximilian J. Telford",
+      "bio": "Telford holds the Jodrell Chair at University College London and helped establish its Centre for Life's Origins and Evolution. He trained in zoology at Oxford, completing both undergraduate and doctoral degrees there. His research seeks to resolve relationships among the major animal lineages and understand their early evolutionary history.",
+      "links": [
+        {
+          "label": "UCL",
+          "url": "https://www.ucl.ac.uk/life-sciences/cloe/people"
+        },
+        {
+          "label": "Professional biography",
+          "url": "https://janklowandnesbit.co.uk/authors/max-telford"
+        }
+      ]
+    }
+  ],
+  "slot2": {
+    "kind": "BEYOND",
+    "headline": "Breathing movements help maintain the lung's cellular identity",
+    "cite": "Shen et al., <em>Nature Cell Biology</em>, 11 Dec 2026. <a href=\"https://doi.org/10.1038/s41556-026-02149-7\">Paper</a>",
+    "body": "The tiny air sacs of the lung expand and relax with breathing, but those movements also provide information to the cells that line them. Shen and colleagues developed a reversible intervention that restricts respiratory movement on one side of the lung. They tracked changes in gene expression and found that reducing mechanical signaling in the flattened cells lining air sacs changed neighboring cells as well. In particular, capillary cells entered a persistent altered state through communication involving integrins and TGF-beta signaling. The work suggests that restoring the mechanical environment and restoring cellular identity are not necessarily the same problem.",
+    "url": "https://doi.org/10.1038/s41556-026-02149-7"
+  },
+  "slot3": {
+    "kind": "SCIENCE",
+    "headline": "An asteroid carries potential ingredients for primitive energy chemistry",
+    "cite": "Naraoka et al., <em>Nature Astronomy</em>, 11 Dec 2026. <a href=\"https://doi.org/10.1038/s41550-026-03037-8\">Paper</a>",
+    "body": "Samples collected from asteroid Bennu contain water-soluble chains of phosphate groups, including chains containing seven phosphorus atoms. Researchers identified the molecules using chromatography and high-resolution mass spectrometry. Their concentration in phosphate-rich material points toward chemical processing in ancient fluids on Bennu's parent body, potentially during evaporation. Phosphate chains are particularly interesting because modern organisms use related chemistry to transfer energy, including in ATP. The discovery does not establish that life or ATP existed on Bennu. Instead, it provides evidence that some ingredients for energy-transfer chemistry can arise outside living systems and survive in extraterrestrial rock.",
+    "url": "https://doi.org/10.1038/s41550-026-03037-8"
+  },
+  "tomorrow": "Classic and Beyond biology",
+  "producer": "ChatGPT",
+  "source_audit": [
+    {
+      "url": "https://academic.oup.com/gbe/advance-articles/",
+      "title": "Genome Biology and Evolution advance articles",
+      "used_for": "lead",
+      "evidence": "Publisher listing confirms title, author order, accepted manuscript publication date 11 Dec 2026 and DOI evag306."
+    },
+    {
+      "url": "https://www.lifescience.net/publications/2349881/protein-tertiary-structure-is-no-better-than-poorl/",
+      "title": "Protein tertiary structure is no better than poorly modelled amino acid sequences at resolving bilaterian relationships",
+      "used_for": "lead",
+      "evidence": "Read the published abstract as reproduced from PubMed (PMID 43171317); compared sequence, structure and combined data; long-branch attraction in both representations; distance-based structural analysis performed better than model-based structural analysis. Publisher full article not retrieved; abstract-level coverage only."
+    },
+    {
+      "url": "https://www.ucl.ac.uk/life-sciences/yang-lab/team",
+      "title": "Yang Lab: Team",
+      "used_for": "person_1",
+      "evidence": "Research fellow shared with Max Telford."
+    },
+    {
+      "url": "https://orcid.org/0000-0001-8020-3227",
+      "title": "Ana Serra Silva ORCID",
+      "used_for": "person_1",
+      "evidence": "Self-reported UCL appointment, Bristol PhD completed 2022 and phylogenetic publications."
+    },
+    {
+      "url": "https://www.ucl.ac.uk/life-sciences/cloe/people",
+      "title": "CLOE People",
+      "used_for": "person_2",
+      "evidence": "Current Jodrell Chair listed."
+    },
+    {
+      "url": "https://www.ucl.ac.uk/life-sciences/cloe/cloe-history",
+      "title": "CLOE History",
+      "used_for": "person_2",
+      "evidence": "Co-founder of CLOE."
+    },
+    {
+      "url": "https://janklowandnesbit.co.uk/authors/max-telford",
+      "title": "Max Telford",
+      "used_for": "person_2",
+      "evidence": "Oxford undergraduate and doctoral training, UCL chair, early animal evolution research."
+    },
+    {
+      "url": "https://www.nature.com/articles/s41556-026-02149-7",
+      "title": "Alveolar epithelium propagates mechanical signals that control homeostasis of the gas-exchange niche",
+      "used_for": "slot2",
+      "evidence": "Publisher abstract and citation metadata retrieved through indexed page; 11 Dec 2026, reversible bronchial ligation, AT1 signaling, persistent endothelial state, integrin/TGF-beta network. Main text not retrieved."
+    },
+    {
+      "url": "https://www.nature.com/articles/s41550-026-03037-8",
+      "title": "Polyphosphates in samples from asteroid Bennu",
+      "used_for": "slot3",
+      "evidence": "Publisher abstract and main text retrieved through indexed page; 11 Dec 2026, ion chromatography and high-resolution mass spectrometry, soluble polyphosphates through heptaphosphate, enrichment in mottled samples and inferred evaporitic chemistry."
+    }
+  ]
+}
