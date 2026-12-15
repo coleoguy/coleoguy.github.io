@@ -1,0 +1,128 @@
+{
+  "no": 60,
+  "date": "2026-12-15",
+  "weekday": "Tuesday",
+  "lead": {
+    "topic": "Population genetics: mutation bias, gene conversion and demographic history",
+    "headline": "Common variants can mislead us about genome evolution",
+    "deck": "Population bottlenecks can produce differences in DNA base composition among common variants without implying a change in the underlying mutation process.",
+    "authors": "Chandra S, Gao Z",
+    "journal": "Genome Biology and Evolution",
+    "pubdate": "12 Dec 2026",
+    "doi": "10.1093/gbe/evag310",
+    "url": "https://academic.oup.com/gbe/advance-article/doi/10.1093/gbe/evag310/9227244",
+    "paragraphs": [
+      "Imagine comparing the DNA of two populations, one of which recently underwent a sharp decline in size. Restrict the comparison to common variable sites and the population that experienced the bottleneck may appear to have lost guanine and cytosine (G and C). Is its genome evolving toward a different chemical composition? Chandra and Gao examined variation in humans, mice, maize and silkworms to test that interpretation. In humans, the direction of the difference flipped when they examined rare variants instead. Combining rare and common variants left almost no difference between populations. Adding rare variants also weakened the pattern in the other species.",
+      "Two opposing processes help explain this result. Mutations more often replace G or C with A or T than the reverse. Over longer periods, GC-biased gene conversion, a bias in DNA repair associated with recombination, favors transmission of G and C alleles. The history of population size changes the mixture of rare and common alleles we observe. Simulations incorporating these processes reproduced the empirical patterns. A comparison restricted to common variants can therefore tell us more about the history and sampling of genetic variation than about changes in the genome as a whole."
+    ],
+    "push": "Can independent estimates of recombination and mutation predict the size of this sampling effect in species with contrasting population histories? Compare frequency-matched variants across genomic regions with different recombination rates, then test demographic models against the complete frequency distribution. This would help distinguish genuine changes in mutation processes from the effects of filtering."
+  },
+  "people": [
+    {
+      "role": "First author",
+      "name": "Sheel Chandra",
+      "bio": "Chandra is a biology PhD student in the Gao lab at the University of Pennsylvania. At UC Berkeley she studied choanoflagellates with Nicole King, then worked with Peter Andolfatto at Columbia University on recombination in fruit flies. Her doctoral research examines how epigenetic modifications influence where mutations occur within and across genomes.",
+      "links": [
+        {
+          "label": "Gao lab team",
+          "url": "https://sites.google.com/view/gaolab/team"
+        }
+      ]
+    },
+    {
+      "role": "Last author",
+      "name": "Ziyue Gao",
+      "bio": "Gao is an assistant professor of genetics at the University of Pennsylvania. She earned her doctorate at the University of Chicago with Molly Przeworski and trained with Jonathan Pritchard at Stanford. Her group uses computational population genetics to study how mutations arise, how selection shapes human variation, and the evolution of complex traits.",
+      "links": [
+        {
+          "label": "Penn faculty profile",
+          "url": "https://genetics.med.upenn.edu/faculty-profile/9279533"
+        },
+        {
+          "label": "Lab team",
+          "url": "https://sites.google.com/view/gaolab/team"
+        }
+      ]
+    }
+  ],
+  "slot2": {
+    "kind": "CLASSIC",
+    "headline": "Even a beneficial mutation can vanish by chance",
+    "cite": "Fisher RA, <em>Proceedings of the Royal Society of Edinburgh</em>, 42, 321–341 (1922; Cambridge volume dated 1923). <a href=\"https://www.cambridge.org/core/journals/proceedings-of-the-royal-society-of-edinburgh/article/abs/xxion-the-dominance-ratio/2CDBE1D374EBE9B2774DF301BA98A584\">Paper</a>",
+    "doi": "10.1017/S0370164600023993",
+    "url": "https://www.cambridge.org/core/journals/proceedings-of-the-royal-society-of-edinburgh/article/abs/xxion-the-dominance-ratio/2CDBE1D374EBE9B2774DF301BA98A584",
+    "body": "Natural selection does not guarantee that a favorable new allele will survive its first few generations. In his landmark paper on dominance, Fisher used mathematical models of reproduction to show why chance dominates the early fate of a mutation. He also showed how superior fitness of heterozygotes can maintain genetic variation rather than eliminate it, and introduced a way to describe distributions of allele frequencies in finite populations. Although parts of the original mathematics needed correction, these ideas became central to population genetics. Later work refined the theory of genetic drift and the probability that new mutations become established."
+  },
+  "slot3": {
+    "kind": "SCIENCE",
+    "headline": "A stellar remnant feeds on a companion born too small to shine",
+    "cite": "Ramírez SH et al., <em>Nature Astronomy</em>, 11 Dec 2026. <a href=\"https://www.nature.com/articles/s41550-026-03028-9\">Paper</a>",
+    "doi": "10.1038/s41550-026-03028-9",
+    "url": "https://www.nature.com/articles/s41550-026-03028-9",
+    "body": "The binary system V3101 Cyg contains a white dwarf drawing matter from a brown dwarf, an object too light to sustain ordinary hydrogen fusion. Ultraviolet observations with Hubble and other measurements put the companion at about four percent of the Sun's mass. Such companions can form when an ordinary star loses material, but simulations of that pathway failed to match the system's cool temperatures and other properties. Models starting with a brown dwarf fit better. The system is the strongest candidate yet for this predicted alternative history, and offers a way to test how frequently such unusual binaries form."
+  },
+  "tomorrow": "Beyond EEB and Beyond biology",
+  "producer": "ChatGPT",
+  "source_audit": [
+    {
+      "url": "https://academic.oup.com/gbe/advance-article/doi/10.1093/gbe/evag310/9227244",
+      "title": "Interpreting GC content differences across populations at polymorphic sites",
+      "used_for": "lead",
+      "evidence": "Publisher accepted-manuscript abstract verifies title, author order, DOI, online date, four taxa, frequency-dependent reversal, and simulation conclusion. Published full PDF was not accessible in the browser text."
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43177807/",
+      "title": "Interpreting GC content differences across populations at polymorphic sites",
+      "used_for": "lead",
+      "evidence": "PubMed confirms published DOI and date, authors and abstract."
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13228235/",
+      "title": "Interpreting GC content differences across populations at polymorphic sites (May 2026 preprint)",
+      "used_for": "lead",
+      "evidence": "Read accessible earlier preprint results and methods for frequency filtering and demographic interpretation; lead claims restricted to conclusions confirmed in the published abstract."
+    },
+    {
+      "url": "https://sites.google.com/view/gaolab/team",
+      "title": "Gao Lab @ Penn - Team",
+      "used_for": "person_1",
+      "evidence": "Verified PhD student role, Berkeley training with Nicole King, Columbia research with Peter Andolfatto, and current research interest."
+    },
+    {
+      "url": "https://genetics.med.upenn.edu/faculty-profile/9279533",
+      "title": "Ziyue Gao, PhD - Penn Department of Genetics",
+      "used_for": "person_2",
+      "evidence": "Verified assistant professor role, University of Chicago doctorate, Stanford postdoctoral training with Jonathan Pritchard and research interests."
+    },
+    {
+      "url": "https://sites.google.com/view/gaolab/team",
+      "title": "Gao Lab @ Penn - Team",
+      "used_for": "person_2",
+      "evidence": "Verified PhD advisor Molly Przeworski."
+    },
+    {
+      "url": "https://www.cambridge.org/core/journals/proceedings-of-the-royal-society-of-edinburgh/article/abs/xxion-the-dominance-ratio/2CDBE1D374EBE9B2774DF301BA98A584",
+      "title": "On the Dominance Ratio",
+      "used_for": "slot2",
+      "evidence": "Publisher summary confirms chance loss of mutations and heterozygote advantage, volume pages and DOI; publisher dates volume 1923, while historical sources cite 1922."
+    },
+    {
+      "url": "https://digital.library.adelaide.edu.au/items/c7d92abc-8dea-4ee4-9072-956fcd795654",
+      "title": "024: On the Dominance Ratio",
+      "used_for": "slot2",
+      "evidence": "University archive lists original work as 1922, pages 321-341."
+    },
+    {
+      "url": "https://academic.oup.com/genetics/article/220/3/iyac006/6541947",
+      "title": "Fisher's historic 1922 paper On the dominance ratio",
+      "used_for": "slot2",
+      "evidence": "Historical review confirms innovations in mutation establishment, heterozygote advantage, allele-frequency distributions and later mathematical corrections."
+    },
+    {
+      "url": "https://www.nature.com/articles/s41550-026-03028-9",
+      "title": "V3101 Cyg as a cataclysmic variable born with a brown dwarf donor",
+      "used_for": "slot3",
+      "evidence": "Publisher indexed full article text confirms December 11 publication, Hubble ultraviolet measurements, companion mass, comparison of two evolutionary models and candidate status."
+    }
+  ]
+}
