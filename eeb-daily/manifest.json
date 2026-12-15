@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "latest": {
-    "no": 59,
-    "date": "2026-12-14"
+    "no": 60,
+    "date": "2026-12-15"
   },
   "issues": [
     {
@@ -1007,9 +1007,27 @@
       "slot3_headline": "An asteroid carries potential ingredients for primitive energy chemistry",
       "slot3_url": "https://doi.org/10.1038/s41550-026-03037-8",
       "history_subject": ""
+    },
+    {
+      "path": "eeb-daily/data/0060-2026-12-15.json",
+      "no": 60,
+      "date": "2026-12-15",
+      "slug": "2026-12-15",
+      "topic": "Population genetics: mutation bias, gene conversion and demographic history",
+      "lead_headline": "Common variants can mislead us about genome evolution",
+      "lead_doi": "10.1093/gbe/evag310",
+      "lead_url": "https://academic.oup.com/gbe/advance-article/doi/10.1093/gbe/evag310/9227244",
+      "slot2_kind": "CLASSIC",
+      "slot2_headline": "Even a beneficial mutation can vanish by chance",
+      "slot2_url": "https://www.cambridge.org/core/journals/proceedings-of-the-royal-society-of-edinburgh/article/abs/xxion-the-dominance-ratio/2CDBE1D374EBE9B2774DF301BA98A584",
+      "slot3_kind": "SCIENCE",
+      "slot3_headline": "A stellar remnant feeds on a companion born too small to shine",
+      "slot3_url": "https://www.nature.com/articles/s41550-026-03028-9",
+      "history_subject": ""
     }
   ],
   "used_urls": [
+    "https://academic.oup.com/gbe/advance-article/doi/10.1093/gbe/evag310/9227244",
     "https://doi.org/10.1016/0022-5193(64)90038-4",
     "https://doi.org/10.1016/j.cub.2026.08.053",
     "https://doi.org/10.1016/j.ympev.2026.108754",
@@ -1179,10 +1197,12 @@
     "https://people.wku.edu/charles.smith/wallace/S043.htm",
     "https://www.aip.org/fyi/nsf-acting-director-chief-of-staff-to-exit",
     "https://www.asbmb.org/asbmb-today/policy/101426/nsf-faces-funding-cuts-and-policy-changes",
+    "https://www.cambridge.org/core/journals/proceedings-of-the-royal-society-of-edinburgh/article/abs/xxion-the-dominance-ratio/2CDBE1D374EBE9B2774DF301BA98A584",
     "https://www.chuarchivestories.uk/stories/rosalind-franklin-and-her-work-on-virus-structures",
     "https://www.cshl.edu/personal-collections/barbara-mcclintock/",
     "https://www.esa.int/articles/about-us/directorates/science/euclid/euclid-lays-the-foundation-for-its-best-ever-3d-map-of-the-universe",
     "https://www.nature.com/articles/d41586-026-03316-4",
+    "https://www.nature.com/articles/s41550-026-03028-9",
     "https://www.nature.com/articles/s41586-026-10972-z",
     "https://www.nature.com/articles/s41586-026-11132-z",
     "https://www.quantamagazine.org/ai-proved-the-quasi-riemann-hypothesis-what-happens-now-20261019/",
@@ -1193,6 +1213,7 @@
     "10.1016/j.cub.2026.08.053",
     "10.1016/j.ympev.2026.108754",
     "10.1017/s0080456800012163",
+    "10.1017/s0370164600023993",
     "10.1038/217624a0",
     "10.1038/246015a0",
     "10.1038/246096a0",
@@ -1235,6 +1256,7 @@
     "10.1038/s41550-026-03012-3",
     "10.1038/s41550-026-03024-z",
     "10.1038/s41550-026-03025-y",
+    "10.1038/s41550-026-03028-9",
     "10.1038/s41550-026-03037-8",
     "10.1038/s41556-026-02101-9",
     "10.1038/s41556-026-02117-1",
@@ -1313,6 +1335,7 @@
     "10.1093/gbe/evag300",
     "10.1093/gbe/evag301",
     "10.1093/gbe/evag306",
+    "10.1093/gbe/evag310",
     "10.1093/genetics/16.2.97",
     "10.1093/genetics/28.6.491",
     "10.1093/genetics/78.2.737",
