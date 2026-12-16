@@ -1,0 +1,120 @@
+{
+  "no": 61,
+  "date": "2026-12-16",
+  "weekday": "Wednesday",
+  "lead": {
+    "topic": "Sex chromosome evolution and the evolution of gonadal gene regulation",
+    "headline": "Developing egg cells are hotspots of molecular evolution",
+    "deck": "A comparison of primate and other vertebrate gonads finds rapid molecular change in female germ cells entering meiosis.",
+    "authors": "Trost N, Fallahshahroudi A, Sarropoulos I, Mbengue N, Schneider C, Schmidt J, Wolff E, Drummer C, Frömel R, Lisgo S, Murat F, Sepp M, Cardoso-Moreira M, Behr R, Kaessmann H",
+    "journal": "Nature Genetics",
+    "pubdate": "14 Dec 2026",
+    "doi": "10.1038/s41588-026-02866-7",
+    "url": "https://doi.org/10.1038/s41588-026-02866-7",
+    "paragraphs": [
+      "The testes are often regarded as fertile ground for evolutionary novelty because many genes are expressed during sperm development. Trost and colleagues ask what happens on the other side of reproduction. They compare developing gonads in humans and marmosets with data from mice and chickens. By sequencing RNA from individual nuclei and measuring which stretches of DNA are accessible, they can examine changes in gene activity and its potential regulation separately in the cells that will make gametes and in the cells that support them. This distinction matters because the composition of an organ changes as it develops.",
+      "The authors find rapid evolution of male-specific regulatory DNA, especially on the X chromosome. Yet female germ cells undergoing meiosis, the specialized division that produces gametes, also stand out. The genes expressed and regulatory regions accessible in these cells show unusually low evolutionary conservation. These developing egg cells express relatively young genes and have open chromatin, a state in which DNA is accessible to the machinery that reads it. Similar patterns appear in mammals and chickens. This suggests that the molecular conditions associated with the emergence of new genes are not exclusive to sperm development. It does not demonstrate that every newly expressed sequence becomes a functional gene."
+    ],
+    "push": "Do these accessible sequences actually yield new functional genes more often in developing eggs than in other tissues? A comparative analysis could track newly expressed sequences across closely related species, then test whether their RNA or protein products affect fertility. Matching developmental stages would help separate sex differences from differences in the timing of meiosis."
+  },
+  "people": [
+    {
+      "role": "First author",
+      "name": "Nils Trost",
+      "bio": "Trost is a postdoctoral researcher in evolutionary and developmental genomics at Heidelberg University, where he completed his doctorate in 2025. His dissertation investigated how gene regulation changes across primate gonad development. He combines molecular data analysis with computational tool development and maintains research computing infrastructure in the Kaessmann group.",
+      "links": [
+        {
+          "label": "Research portfolio",
+          "url": "https://explanationmark.de/nils/"
+        },
+        {
+          "label": "Lab members",
+          "url": "https://home.kaessmannlab.org/members"
+        }
+      ]
+    },
+    {
+      "role": "Last author",
+      "name": "Henrik Kaessmann",
+      "bio": "Kaessmann is a professor at Heidelberg University's Center for Molecular Biology. He earned his doctorate working with Svante Pääbo and subsequently trained with Wen-Hsiung Li at the University of Chicago. His group studies the molecular origins and evolution of vertebrate organs, including how changes in gene expression contribute to their diversification.",
+      "links": [
+        {
+          "label": "Academic biography",
+          "url": "https://home.kaessmannlab.org/members/Henrik%2520Kaessmann"
+        },
+        {
+          "label": "University profile",
+          "url": "https://www.uni-heidelberg.de/en/newsroom/award-for-heidelberg-evolutionary-geneticist"
+        }
+      ]
+    }
+  ],
+  "slot2": {
+    "kind": "BEYOND",
+    "headline": "Cilia admit teams of motors more readily than lone travelers",
+    "cite": "Cai B et al., <em>Nature Structural & Molecular Biology</em> (2026). <a href=\"https://doi.org/10.1038/s41594-026-01969-3\">Paper</a>",
+    "body": "Cilia rely on molecular motors to carry components along internal microtubule tracks. Cai and colleagues used cryogenic electron tomography to reconstruct the architecture of these tracks at the entrance to mammalian motile cilia. They discovered an arrangement of proteins that leaves one track more accessible than its partner. In laboratory motility assays, a track-associated protein called MAP9 caused individual kinesin-2 motors to detach, but groups of motors attached to an artificial scaffold traveled through the same region. The experiments suggest how the cilium could favor assembled transport machinery over isolated motors without requiring a conventional physical door.",
+    "url": "https://doi.org/10.1038/s41594-026-01969-3",
+    "doi": "10.1038/s41594-026-01969-3"
+  },
+  "slot3": {
+    "kind": "SCIENCE",
+    "headline": "A buried layer of molten rock may help explain Mars's lost magnetic field",
+    "cite": "Li L et al., <em>Nature Communications</em> (2026). <a href=\"https://doi.org/10.1038/s41467-026-81146-8\">Paper</a>",
+    "body": "Mars once had a global magnetic field, generated by motion of electrically conductive material inside the planet. Seismic evidence from NASA's InSight mission points to molten rock surrounding the metallic core. Li and colleagues measured how efficiently candidate materials conduct heat under extreme pressures and temperatures, then incorporated those measurements into a model of planetary cooling. Their results suggest that the molten layer insulates the core, reducing the heat loss that could drive convection and sustain a magnetic field. Radioactive heating within the layer could instead help power rising hot material in the mantle. Both consequences are model predictions, not direct measurements inside Mars.",
+    "url": "https://doi.org/10.1038/s41467-026-81146-8",
+    "doi": "10.1038/s41467-026-81146-8"
+  },
+  "tomorrow": "Beyond EEB and Beyond biology",
+  "producer": "ChatGPT",
+  "source_audit": [
+    {
+      "url": "https://www.nature.com/articles/s41588-026-02866-7",
+      "title": "The evolution of gene regulatory programs controlling gonadal development in primates",
+      "used_for": "lead",
+      "evidence": "Publisher indexed abstract verified title, author order, online date 14 December 2026, species, sequencing modalities, rapid male regulatory evolution and female meiotic germ-cell findings. Direct article retrieval unavailable; indexed publisher text and excerpts were accessible."
+    },
+    {
+      "url": "https://www.nature.com/articles/s41588-026-02866-7.pdf#page=10",
+      "title": "The evolution of gene regulatory programs controlling gonadal development in primates, results and discussion",
+      "used_for": "lead",
+      "evidence": "Indexed publisher text from page 10 describes reduced sequence constraint, young expressed genes, permissive chromatin and comparisons with marmoset, mouse and chicken. Complete PDF not retrievable."
+    },
+    {
+      "url": "https://explanationmark.de/nils/",
+      "title": "Nils Trost Portfolio",
+      "used_for": "person_1",
+      "evidence": "Personal professional page identifies Heidelberg postdoctoral role, 2025 dissertation, computational work and thesis subject."
+    },
+    {
+      "url": "https://home.kaessmannlab.org/members",
+      "title": "Members of the Kaessmann Lab",
+      "used_for": "person_1",
+      "evidence": "Lab roster confirms postdoctoral position and research on gonad development, transcriptomics and epigenomics."
+    },
+    {
+      "url": "https://home.kaessmannlab.org/members/Henrik%2520Kaessmann",
+      "title": "Henrik Kaessmann, education and positions",
+      "used_for": "person_2",
+      "evidence": "Lab academic CV confirms Heidelberg professorship, doctoral mentor Svante Pääbo and Chicago postdoctoral mentor Wen-Hsiung Li."
+    },
+    {
+      "url": "https://www.uni-heidelberg.de/en/newsroom/award-for-heidelberg-evolutionary-geneticist",
+      "title": "Award for Heidelberg Evolutionary Geneticist",
+      "used_for": "person_2",
+      "evidence": "University announcement dated 27 May 2026 confirms institutional role and comparative research on vertebrate organ development and gene expression."
+    },
+    {
+      "url": "https://www.nature.com/articles/s41594-026-01969-3",
+      "title": "Structure of the mammalian transition zone microtubule doublet reveals a selective portal for motor entry into cilia",
+      "used_for": "slot2",
+      "evidence": "Publisher indexed full article text, including abstract, results and discussion, confirms 15 December 2026 publication, structural work and single- versus multimotor reconstitution assays. DOI resolver retrieval failed but DOI confirmed in publisher citation."
+    },
+    {
+      "url": "https://www.nature.com/articles/s41467-026-81146-8",
+      "title": "Martian molten silicate layer with low thermal conductivity reshapes core and mantle dynamics",
+      "used_for": "slot3",
+      "evidence": "Publisher indexed abstract and introduction confirm 15 December 2026 online publication as an early peer-reviewed version, high-pressure thermal conductivity measurements and modeled insulating and radiogenic heating effects. Direct retrieval unavailable."
+    }
+  ]
+}
