@@ -1,0 +1,106 @@
+{
+  "no": 64,
+  "date": "2026-12-19",
+  "weekday": "Saturday",
+  "lead": {
+    "topic": "Sex chromosome evolution and sex-biased gene function",
+    "headline": "Sex-biased expression offers clues to which genes cells need",
+    "deck": "Human cancer cell screens reveal a modest correspondence between sex differences in gene activity and the consequences of disrupting genes.",
+    "authors": "Rocca C, DeCasien AR",
+    "journal": "Molecular Biology and Evolution",
+    "pubdate": "16 Dec 2026",
+    "doi": "10.1093/molbev/msag326",
+    "url": "https://academic.oup.com/mbe/advance-article/doi/10.1093/molbev/msag326/9256129",
+    "paragraphs": [
+      "Evolutionary biologists often use differences in gene expression between males and females to nominate genes involved in sexual differentiation. But producing more RNA from a gene does not necessarily mean that losing the gene will be more damaging in that sex. Clarissa Rocca and Alex DeCasien investigated this distinction using hundreds of human cancer cell lines. They paired measurements of RNA abundance with CRISPR screens, in which individual genes are disrupted to measure how much cells depend on them. This provides a functional readout that is distinct from simply measuring how active a gene is.",
+      "The correspondence was detectable but limited. Genes preferentially expressed in cells of one sex tended to be disproportionately important to cells of that same sex, with stronger expression differences associated with stronger directional agreement. Expression and sex chromosome copy number nevertheless accounted for only modest amounts of variation in dependency. Exploratory statistical analyses identified a minority of genes for which expression might help connect sex to dependency, with some enrichment on the X chromosome. The analysis does not establish causation or measure reproductive success in whole organisms. Its value is to show that expression can guide functional investigations without substituting for them."
+    ],
+    "push": "Repeat the comparison in nontransformed cells with matched tissue origins, and experimentally vary expression of individual candidate genes while holding chromosome dosage constant. Do differences in dependency follow the manipulated expression levels? A parallel experiment in a sexually reproducing model organism could test whether cellular dependency predicts sex-specific fertility or survival."
+  },
+  "people": [
+    {
+      "role": "First author",
+      "name": "Clarissa Rocca",
+      "bio": "Rocca is a postdoctoral researcher in the Computational and Evolutionary Neurogenomics Unit at the National Institute on Aging. She earned her doctorate in neurogenetics at University College London's Institute of Neurology in 2025, studying disorders involving repeat expansions and other genetic changes. Her current work examines molecular mechanisms connecting sex and brain aging.",
+      "links": [
+        {
+          "label": "Lab biography",
+          "url": "https://coevolvinglab.mystrikingly.com/"
+        }
+      ]
+    },
+    {
+      "role": "Last author",
+      "name": "Alex R. DeCasien",
+      "bio": "DeCasien is a Stadtman Investigator at the National Institute on Aging. Following doctoral training at New York University and postdoctoral research at the National Institute of Mental Health, they established a group investigating how sex chromosomes, hormones and evolutionary history shape brain function. Their research combines comparative biology with computational genomics.",
+      "links": [
+        {
+          "label": "NIH profile",
+          "url": "https://irp.nih.gov/pi/alexandra-decasien"
+        }
+      ]
+    }
+  ],
+  "slot2": {
+    "kind": "CLASSIC",
+    "headline": "Mutation continually replenishes the genetic burden",
+    "cite": "Haldane JB, <em>The American Naturalist</em>, 1937. <a href=\"https://www.journals.uchicago.edu/doi/10.1086/280722\">The Effect of Variation of Fitness</a>.",
+    "doi": "10.1086/280722",
+    "url": "https://www.journals.uchicago.edu/doi/10.1086/280722",
+    "body": "Why do harmful alleles persist if natural selection removes them? Haldane treated the problem mathematically as a balance between the arrival of mutations and their selective elimination. At equilibrium, the reduction in average fitness caused by recurrent deleterious mutations is related to their rate of input, not simply to the severity of their effects. He distinguished this source of variation from the persistence of alleles whose heterozygotes outperform both homozygotes. The work helped establish the theory of genetic load, subsequently formalized by Muller, and remains a foundation for thinking about the fitness consequences of mutation."
+  },
+  "slot3": {
+    "kind": "SCIENCE",
+    "headline": "A nearly pristine galaxy preserves clues to the first stars",
+    "cite": "Bosman SEI, Davies FB, Welsh L et al., <em>Nature</em>, 16 Dec 2026. <a href=\"https://www.nature.com/articles/s41586-026-11349-y\">Original research</a>.",
+    "url": "https://www.nature.com/articles/s41586-026-11349-y",
+    "doi": "10.1038/s41586-026-11349-y",
+    "body": "A distant galaxy contains gas with a carbon abundance relative to hydrogen about 11,000 times lower than the Sun's. Astronomers detected its chemical signature in the light of a background quasar using a spectrograph at Gemini South. Carbon and oxygen help clouds lose heat and fragment during collapse. Their scarcity in this galaxy implies that star formation favored unusually massive stars. Observed as it existed roughly a billion years after the Big Bang, the galaxy offers a rare opportunity to study material enriched by early stellar generations. The stellar mass distribution is inferred from gas chemistry, not directly observed."
+  },
+  "tomorrow": "Beyond EEB and Beyond biology",
+  "producer": "ChatGPT",
+  "source_audit": [
+    {
+      "url": "https://academic.oup.com/mbe/advance-article/doi/10.1093/molbev/msag326/9256129",
+      "title": "Sex-biased gene expression predicts sex-biased functional dependency in human cancer cell lines",
+      "used_for": "lead",
+      "evidence": "Publisher accepted manuscript page confirms author order, DOI and online date of December 16; abstract reviewed, full manuscript not available in extracted page. Checked CRISPR screens, direction of association, modest explanatory power and exploratory mediation results."
+    },
+    {
+      "url": "https://coevolvinglab.mystrikingly.com/",
+      "title": "Computational and Evolutionary Neurogenomics Unit: People",
+      "used_for": "person_1",
+      "evidence": "Lab profile confirms postdoctoral role, institution, UCL neurogenetics PhD in 2025, doctoral research and current focus."
+    },
+    {
+      "url": "https://irp.nih.gov/pi/alexandra-decasien",
+      "title": "Alex R. DeCasien, Ph.D.",
+      "used_for": "person_2",
+      "evidence": "NIH profile confirms current title, NYU degrees, NIMH postdoctoral training and research interests."
+    },
+    {
+      "url": "https://www.journals.uchicago.edu/doi/10.1086/280722",
+      "title": "The Effect of Variation of Fitness",
+      "used_for": "slot2",
+      "evidence": "Publisher abstract and metadata checked for author, July 1937 publication, DOI, mutation-selection balance, heterozygote advantage and fitness loss; full text requires access."
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3276617/",
+      "title": "Rates and Fitness Consequences of New Mutations in Humans",
+      "used_for": "slot2",
+      "evidence": "Indexed review passage verifies historical connection between Haldane's equilibrium theory and Muller's later terminology; direct page presented a browser challenge."
+    },
+    {
+      "url": "https://www.nature.com/articles/s41586-026-11349-y",
+      "title": "Nearly pristine gas in a galaxy one billion years after the Big Bang",
+      "used_for": "slot3",
+      "evidence": "Publisher indexed abstract, metadata and extended data descriptions confirm December 16 online publication, DOI, carbon-to-hydrogen measurement, spectrograph and inference of massive stars; direct open unavailable, not a full-text review."
+    },
+    {
+      "url": "https://www.mpia.de/news/science/2026-12-pristine-galaxy",
+      "title": "Surprise find of pristine galaxy promises insights into first star formation",
+      "used_for": "slot3",
+      "evidence": "Research institution report dated December 16 corroborates lookback epoch, discovery context and limits on direct observation of star formation."
+    }
+  ]
+}
