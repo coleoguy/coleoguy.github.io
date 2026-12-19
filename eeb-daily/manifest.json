@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "latest": {
-    "no": 63,
-    "date": "2026-12-18"
+    "no": 64,
+    "date": "2026-12-19"
   },
   "issues": [
     {
@@ -1075,10 +1075,28 @@
       "slot3_headline": "Morgan made chromosome inheritance experimentally tangible",
       "slot3_url": "https://doi.org/10.3181/00379727-8-12",
       "history_subject": "Thomas Hunt Morgan"
+    },
+    {
+      "path": "eeb-daily/data/0064-2026-12-19.json",
+      "no": 64,
+      "date": "2026-12-19",
+      "slug": "2026-12-19",
+      "topic": "Sex chromosome evolution and sex-biased gene function",
+      "lead_headline": "Sex-biased expression offers clues to which genes cells need",
+      "lead_doi": "10.1093/molbev/msag326",
+      "lead_url": "https://academic.oup.com/mbe/advance-article/doi/10.1093/molbev/msag326/9256129",
+      "slot2_kind": "CLASSIC",
+      "slot2_headline": "Mutation continually replenishes the genetic burden",
+      "slot2_url": "https://www.journals.uchicago.edu/doi/10.1086/280722",
+      "slot3_kind": "SCIENCE",
+      "slot3_headline": "A nearly pristine galaxy preserves clues to the first stars",
+      "slot3_url": "https://www.nature.com/articles/s41586-026-11349-y",
+      "history_subject": ""
     }
   ],
   "used_urls": [
     "https://academic.oup.com/gbe/advance-article/doi/10.1093/gbe/evag310/9227244",
+    "https://academic.oup.com/mbe/advance-article/doi/10.1093/molbev/msag326/9256129",
     "https://doi.org/10.1016/0022-5193(64)90038-4",
     "https://doi.org/10.1016/j.cub.2026.08.053",
     "https://doi.org/10.1016/j.ympev.2026.108754",
@@ -1261,10 +1279,12 @@
     "https://www.chuarchivestories.uk/stories/rosalind-franklin-and-her-work-on-virus-structures",
     "https://www.cshl.edu/personal-collections/barbara-mcclintock/",
     "https://www.esa.int/articles/about-us/directorates/science/euclid/euclid-lays-the-foundation-for-its-best-ever-3d-map-of-the-universe",
+    "https://www.journals.uchicago.edu/doi/10.1086/280722",
     "https://www.nature.com/articles/d41586-026-03316-4",
     "https://www.nature.com/articles/s41550-026-03028-9",
     "https://www.nature.com/articles/s41586-026-10972-z",
     "https://www.nature.com/articles/s41586-026-11132-z",
+    "https://www.nature.com/articles/s41586-026-11349-y",
     "https://www.quantamagazine.org/ai-proved-the-quasi-riemann-hypothesis-what-happens-now-20261019/",
     "https://www.whitehouse.gov/releases/2026/10/remarks-by-director-michael-kratsios-at-the-science-a-new-golden-age-summit"
   ],
@@ -1360,6 +1380,7 @@
     "10.1038/s41586-026-11308-7",
     "10.1038/s41586-026-11310-z",
     "10.1038/s41586-026-11315-8",
+    "10.1038/s41586-026-11349-y",
     "10.1038/s41586-026-11364-z",
     "10.1038/s41586-026-11367-w",
     "10.1038/s41586-026-11381-y",
@@ -1389,6 +1410,7 @@
     "10.1073/pnas.2605030123",
     "10.1073/pnas.2614478123",
     "10.1073/pnas.2614706123",
+    "10.1086/280722",
     "10.1086/284325",
     "10.1093/evlett/qrag043",
     "10.1093/evolut/qpag204",
@@ -1421,6 +1443,7 @@
     "10.1093/molbev/msag301",
     "10.1093/molbev/msag303",
     "10.1093/molbev/msag320",
+    "10.1093/molbev/msag326",
     "10.1093/sysbio/syag079",
     "10.1098/rsos.260937",
     "10.1103/c84y-ggqs",
