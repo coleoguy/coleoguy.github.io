@@ -1,7 +1,7 @@
 {
   "name": "Blackmon Lab open data",
   "description": "Machine-readable snapshots of the data that powers coleoguy.github.io. Everything here is CC BY 4.0. See LICENSE for terms and README.md for the human-readable walkthrough.",
-  "updated_at": "2026-09-30",
+  "updated_at": "2026-12-20",
   "license": "CC BY 4.0",
   "license_file": "LICENSE",
   "contact": "blackmon@tamu.edu",
@@ -76,18 +76,18 @@
     },
     {
       "file": "karyotypes-coleoptera.csv",
-      "description": "Cytogenetic records for beetles (Coleoptera). Columns described in karyotypes-six-index.json.",
+      "description": "Beetle karyotypes with case-sensitive sex chromosome notation, broader system groups and cited sources.",
       "format": "csv",
-      "records": 4959,
-      "backs_page": "karyotypes/index.html",
-      "primary_publication": "Blackmon & Demuth 2015, Coleopterists Bulletin 69(1): 174-182, https://doi.org/10.1649/0010-065X-69.1.174",
+      "records": 5247,
+      "backs_page": "subpages/karyotype-data/coleoptera.html",
+      "primary_publication": "Blackmon & Demuth 2015, Coleopterists Bulletin 69(1): 174-175, https://doi.org/10.1649/0010-065X-69.1.174",
       "citation_file": "karyotypes-coleoptera-citations.csv"
     },
     {
       "file": "karyotypes-coleoptera-citations.csv",
-      "description": "Primary source citations for the Coleoptera karyotype records.",
+      "description": "Bibliography for the Coleoptera karyotype database.",
       "format": "csv",
-      "records": 251
+      "records": 352
     },
     {
       "file": "karyotypes-diptera.csv",

@@ -1,6 +1,6 @@
 # Data
 
-This directory holds the JSON and CSV data that backs coleoguy.github.io. The site fetches these files at runtime, so updating them updates the site without touching any HTML. The files are also the intended open-data export: everything here is CC BY 4.0 (see `LICENSE`) and the full manifest is in `index.json`.
+This directory holds the JSON and CSV data that backs coleoguy.github.io. Some pages fetch these files at runtime. The Coleoptera page embeds a matching copy for interactive use, so update its embedded records and bibliography with both CSVs. The files are also the intended open-data export: everything here is CC BY 4.0 (see `LICENSE`) and the full manifest is in `index.json`.
 
 If you are an agent or a script, start with `index.json`. It lists every file with a description, format, record count, the page it backs, and a primary publication when one exists.
 
@@ -28,13 +28,13 @@ If you are an agent or a script, start with `index.json`. It lists every file wi
 | `tau-database.json` | `tau_database.html` | 1,960 | re-export from `subpages/tau-data/results.csv` |
 | `epistasis-database.csv` + `epistasis-database.json` | `epistasis-database.html` | 1,606 | Burch et al. 2024, Evolution |
 | `epistasis-database-citations.csv` | — | 128 | primary sources for the 1,606 crosses |
-| `karyotypes-coleoptera.csv` | `karyotypes/index.html` | 4,959 | Blackmon & Demuth 2015 |
+| `karyotypes-coleoptera.csv` | `subpages/karyotype-data/coleoptera.html` | 5,247 | Blackmon & Demuth 2015 |
 | `karyotypes-diptera.csv` | `karyotypes/index.html` | 3,474 | Morelli, Blackmon & Hjelmen |
 | `karyotypes-amphibia.csv` | `karyotypes/index.html` | 2,124 | Perkins et al. 2019 |
 | `karyotypes-mammalia.csv` | `karyotypes/index.html` | 1,440 | Blackmon Lab, curated |
 | `karyotypes-drosophila.csv` | `karyotypes/index.html` | 1,247 | Morelli, Blackmon & Hjelmen |
 | `karyotypes-polyneoptera.csv` | `karyotypes/index.html` | 823 | Sylvester et al. 2020 |
-| `karyotypes-coleoptera-citations.csv` | — | 251 | primary sources for beetle records |
+| `karyotypes-coleoptera-citations.csv` | — | 352 | bibliography entries for beetle records |
 | `karyotypes-six-index.json` | — | — | manifest for the six clade CSVs |
 
 ### Manifest and licensing
@@ -141,7 +141,9 @@ Burch, B.D., Alexander, E.P., Fu, Y., and Blackmon, H. (2024). Information theor
 
 ## Six karyotype databases
 
-The files `karyotypes-coleoptera.csv`, `karyotypes-diptera.csv`, `karyotypes-amphibia.csv`, `karyotypes-mammalia.csv`, `karyotypes-drosophila.csv`, and `karyotypes-polyneoptera.csv` are the raw CSVs behind the clade cards on [coleoguy.github.io/karyotypes/](https://coleoguy.github.io/karyotypes/index.html). Each CSV has its own column set because the databases were built at different times for different projects; `karyotypes-six-index.json` lists them in one place with columns and primary publication for each. Coleoptera ships with a separate `karyotypes-coleoptera-citations.csv` file of primary sources.
+The files `karyotypes-coleoptera.csv`, `karyotypes-diptera.csv`, `karyotypes-amphibia.csv`, `karyotypes-mammalia.csv`, `karyotypes-drosophila.csv`, and `karyotypes-polyneoptera.csv` are the raw CSVs behind the clade cards on [coleoguy.github.io/karyotypes/](https://coleoguy.github.io/karyotypes/index.html). Each CSV has its own column set because the databases were built at different times for different projects; `karyotypes-six-index.json` lists them in one place with columns and primary publication for each. Coleoptera ships with a separate `karyotypes-coleoptera-citations.csv` bibliography.
+
+Coleoptera version 1.5 (20 December 2026) preserves the case and suffixes of `Sex.chromosome.system` and the full `Meioformula`. The separate field `Sex.Chromosome.System` groups systems for comparison. Import headers case-sensitively. The final two previously unnamed columns now hold `Record.ID` and `Caution`. IDs correspond to the curation copy, so there are gaps. Use IDs for cross-references in Notes. A blank detailed system indicates that no specific code was assigned. Check Notes and Caution before pooling records, as studies and cytotypes can share a species name.
 
 ## voice.md
 

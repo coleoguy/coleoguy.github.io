@@ -1,7 +1,7 @@
 {
   "name": "Six karyotype databases",
-  "description": "Lab-curated cytogenetic records for six clades. Each file is a flat CSV. Every record is traceable to a primary source.",
-  "updated_at": "2026-04-19",
+  "description": "Lab-curated cytogenetic records for six clades. Each file is a flat CSV with its own column names.",
+  "updated_at": "2026-12-20",
   "license": "CC BY 4.0",
   "contact": "blackmon@tamu.edu",
   "site_page": "https://coleoguy.github.io/karyotypes/index.html",
@@ -9,7 +9,7 @@
     {
       "clade": "Coleoptera",
       "file": "karyotypes-coleoptera.csv",
-      "records": 4959,
+      "records": 5247,
       "columns": [
         "Order",
         "Suborder",
@@ -25,11 +25,15 @@
         "Notes",
         "Citation",
         "Sex.Chromosome.System",
-        "",
-        ""
+        "Record.ID",
+        "Caution"
       ],
       "citation_file": "karyotypes-coleoptera-citations.csv",
-      "primary_publication": "Blackmon & Demuth 2015, Coleopterists Bulletin, https://doi.org/10.1649/0010-065X-69.1.174"
+      "primary_publication": "Blackmon & Demuth 2015, Coleopterists Bulletin, https://doi.org/10.1649/0010-065X-69.1.174",
+      "version": "1.5",
+      "updated_at": "2026-12-20",
+      "citations": 352,
+      "page": "https://coleoguy.github.io/subpages/karyotype-data/coleoptera.html"
     },
     {
       "clade": "Diptera",
