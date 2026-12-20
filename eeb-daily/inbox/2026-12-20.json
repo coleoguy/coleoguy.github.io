@@ -1,0 +1,104 @@
+{
+  "no": 65,
+  "date": "2026-12-20",
+  "weekday": "Sunday",
+  "lead": {
+    "topic": "Phylogenetic comparative methods and macroevolutionary rates: heterotachy in proteins",
+    "headline": "Protein sites change their evolutionary pace across lineages",
+    "deck": "A survey across the tree of life finds that many amino acid positions do not retain the same evolutionary rate.",
+    "authors": "Durak MR, Renaud E, Dutheil JY",
+    "journal": "Molecular Biology and Evolution",
+    "pubdate": "18 Dec 2026",
+    "doi": "10.1093/molbev/msag329",
+    "url": "https://academic.oup.com/mbe/advance-article/doi/10.1093/molbev/msag329/9260901",
+    "paragraphs": [
+      "Imagine a protein with a position that hardly ever changes in bacteria but evolves rapidly in a group of eukaryotes. This is an example of heterotachy, a change in the evolutionary rate of a particular sequence position over the history of a gene. Durak and colleagues surveyed thousands of families of corresponding proteins across organisms to ask how widespread this phenomenon is. They detected such changes at more than a quarter of the roughly 1.8 million amino acid positions analyzed. The proportion was generally higher among protein families with ancient evolutionary origins than among families restricted to younger groups.",
+      "The researchers also asked whether the physical location of an amino acid helps explain its changing rate. Buried positions behaved differently in archaea and eukaryotes, but the overall relationship between burial and rate changes was weak. Positions with changing rates seldom grouped together in three-dimensional protein structures. Perhaps most reassuringly for evolutionary biologists who infer relationships from protein sequences, these positions had little additional effect on tree reconstruction compared with random variation among sites in the authors' analyses. A common departure from a simplifying assumption of phylogenetic models need not translate into a large practical error in every tree."
+    ],
+    "push": "Do ancient protein families experience more changes in constraint simply because they have had longer to evolve, or because their functional histories are fundamentally different? Compare families at matched evolutionary depths and ask whether shifts concentrate near gene duplications, changes in interaction partners, or transitions into new cellular environments."
+  },
+  "people": [
+    {
+      "role": "First author",
+      "name": "Muhammed Raşit Durak",
+      "bio": "Durak is listed as a doctoral researcher in the Molecular Systems Evolution group at the Max Planck Institute for Evolutionary Biology in Plön, Germany. He is affiliated with the institute's theoretical biology department and graduate research school. His featured study examines how evolutionary constraints on proteins vary across lineages.",
+      "links": [
+        {
+          "label": "Institute profile",
+          "url": "https://www.evolbio.mpg.de/person/131725/16397"
+        }
+      ]
+    },
+    {
+      "role": "Last author",
+      "name": "Julien Y. Dutheil",
+      "bio": "Dutheil leads the Molecular Systems Evolution group in Plön and was appointed honorary professor at Kiel University in 2023. After studying biology in France and undertaking postdoctoral work in Aarhus, he joined CNRS in Montpellier. His group develops statistical approaches to molecular evolution, including the relationship between protein structure and sequence change.",
+      "links": [
+        {
+          "label": "Institute biography",
+          "url": "https://www.evolbio.mpg.de/3653796/julien-dutheil-appointed-as-honorary-professor-at-the-cau-kiel"
+        },
+        {
+          "label": "Research group",
+          "url": "https://www.evolbio.mpg.de/2996577/group_molsysevolution"
+        }
+      ]
+    }
+  ],
+  "slot2": {
+    "kind": "BEYOND",
+    "headline": "Engineered human cells can count to three",
+    "cite": "Chao et al., <a href=\"https://doi.org/10.1038/s41467-026-81117-z\"><em>Nature Communications</em></a>, 18 Dec 2026.",
+    "url": "https://doi.org/10.1038/s41467-026-81117-z",
+    "doi": "10.1038/s41467-026-81117-z",
+    "body": "A computer program can remember its current state and use that information to determine what happens next. Chao and colleagues explored whether human cells could do something similar using DNA as their memory. They evaluated several genetic programs that move through successive states, each associated with a different fluorescent signal. They also demonstrated that a sensor for a cancer-associated surface protein could be linked to their memory system in cultured cells. The work offers a way to distinguish cells with different histories, rather than merely measuring what they are experiencing now. It is a laboratory demonstration, not an established therapy."
+  },
+  "slot3": {
+    "kind": "SCIENCE",
+    "headline": "Earth's ocean glint offers a clue for finding distant oceans",
+    "cite": "Simon et al., <a href=\"https://www.nature.com/articles/s41586-026-11395-6\"><em>Nature</em></a>, 16 Dec 2026.",
+    "url": "https://www.nature.com/articles/s41586-026-11395-6",
+    "doi": "10.1038/s41586-026-11395-6",
+    "body": "Astronomers cannot generally see individual oceans or continents on planets around other stars. In 2025, NASA's OSIRIS-APEX spacecraft observed Earth from afar, providing a test of what an ocean-bearing planet might look like through a distant telescope. The researchers found that Earth's reflected spectrum becomes brighter toward longer infrared wavelengths at crescent-like viewing angles, in part because sunlight reflects off the ocean. Images taken at nearly the same time helped establish the source of the reflection. This provides a benchmark for future searches for surface liquids on exoplanets, although a glint alone would not establish the presence of life."
+  },
+  "tomorrow": "Beyond EEB and Beyond biology",
+  "producer": "ChatGPT",
+  "source_audit": [
+    {
+      "url": "https://academic.oup.com/mbe/advance-article/doi/10.1093/molbev/msag329/9260901",
+      "title": "The Shifting Tempo of Evolution: Mapping Site-Specific Rate Shifts Across the Tree of Life",
+      "used_for": "lead",
+      "evidence": "Publisher abstract and article metadata confirm all three authors, accepted manuscript status, DOI, 18 December 2026 publication, site count, prevalence, ancestry association, structural results and limited tree reconstruction effect. Full accepted manuscript was not accessible in the web retrieval; claims are limited to the abstract."
+    },
+    {
+      "url": "https://www.evolbio.mpg.de/person/131725/16397",
+      "title": "Muhammed Raşit Durak",
+      "used_for": "person_1",
+      "evidence": "Indexed institutional profile and group directory identify doctoral researcher status, theoretical biology, graduate research school and group. Direct opening failed; the institutional search excerpts and article affiliation agree. Earlier training not established."
+    },
+    {
+      "url": "https://www.evolbio.mpg.de/3653796/julien-dutheil-appointed-as-honorary-professor-at-the-cau-kiel",
+      "title": "Julien Dutheil appointed as honorary professor at the CAU Kiel",
+      "used_for": "person_2",
+      "evidence": "Read institutional announcement confirming honorary professorship, group leadership, French study, Aarhus postdoc and Montpellier CNRS appointment."
+    },
+    {
+      "url": "https://www.evolbio.mpg.de/2996577/group_molsysevolution",
+      "title": "Research Group Molecular Systems Evolution",
+      "used_for": "person_2",
+      "evidence": "Read group page confirming current group leadership and research on molecular structure and sequence evolution."
+    },
+    {
+      "url": "https://www.nature.com/articles/s41467-026-81117-z",
+      "title": "Simulating a for-loop in the human genome: Design and evaluation of recombinase genetic programs that count to three",
+      "used_for": "slot2",
+      "evidence": "Read publisher abstract and substantive introduction/results text; confirms December 18 online publication, fluorescent state reporters, cultured human cell experiments and cancer antigen sensor demonstration."
+    },
+    {
+      "url": "https://www.nature.com/articles/s41586-026-11395-6",
+      "title": "Spectral observations of Earth as a habitable exoplanet analogue",
+      "used_for": "slot3",
+      "evidence": "Publisher-indexed abstract, introduction, results and discussion retrieved by search; confirms December 16 publication, 2025 APEX observations, infrared reflectance behavior, image corroboration and limitations. Direct page open failed but substantive publisher text was returned."
+    }
+  ]
+}
