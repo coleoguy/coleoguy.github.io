@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "latest": {
-    "no": 64,
-    "date": "2026-12-19"
+    "no": 65,
+    "date": "2026-12-20"
   },
   "issues": [
     {
@@ -1092,11 +1092,29 @@
       "slot3_headline": "A nearly pristine galaxy preserves clues to the first stars",
       "slot3_url": "https://www.nature.com/articles/s41586-026-11349-y",
       "history_subject": ""
+    },
+    {
+      "path": "eeb-daily/data/0065-2026-12-20.json",
+      "no": 65,
+      "date": "2026-12-20",
+      "slug": "2026-12-20",
+      "topic": "Phylogenetic comparative methods and macroevolutionary rates: heterotachy in proteins",
+      "lead_headline": "Protein sites change their evolutionary pace across lineages",
+      "lead_doi": "10.1093/molbev/msag329",
+      "lead_url": "https://academic.oup.com/mbe/advance-article/doi/10.1093/molbev/msag329/9260901",
+      "slot2_kind": "BEYOND",
+      "slot2_headline": "Engineered human cells can count to three",
+      "slot2_url": "https://doi.org/10.1038/s41467-026-81117-z",
+      "slot3_kind": "SCIENCE",
+      "slot3_headline": "Earth's ocean glint offers a clue for finding distant oceans",
+      "slot3_url": "https://www.nature.com/articles/s41586-026-11395-6",
+      "history_subject": ""
     }
   ],
   "used_urls": [
     "https://academic.oup.com/gbe/advance-article/doi/10.1093/gbe/evag310/9227244",
     "https://academic.oup.com/mbe/advance-article/doi/10.1093/molbev/msag326/9256129",
+    "https://academic.oup.com/mbe/advance-article/doi/10.1093/molbev/msag329/9260901",
     "https://doi.org/10.1016/0022-5193(64)90038-4",
     "https://doi.org/10.1016/j.cub.2026.08.053",
     "https://doi.org/10.1016/j.ympev.2026.108754",
@@ -1137,6 +1155,7 @@
     "https://doi.org/10.1038/s41467-026-80203-6",
     "https://doi.org/10.1038/s41467-026-80253-w",
     "https://doi.org/10.1038/s41467-026-80304-2",
+    "https://doi.org/10.1038/s41467-026-81117-z",
     "https://doi.org/10.1038/s41467-026-81146-8",
     "https://doi.org/10.1038/s41477-026-02440-3",
     "https://doi.org/10.1038/s41534-026-01404-x",
@@ -1285,6 +1304,7 @@
     "https://www.nature.com/articles/s41586-026-10972-z",
     "https://www.nature.com/articles/s41586-026-11132-z",
     "https://www.nature.com/articles/s41586-026-11349-y",
+    "https://www.nature.com/articles/s41586-026-11395-6",
     "https://www.quantamagazine.org/ai-proved-the-quasi-riemann-hypothesis-what-happens-now-20261019/",
     "https://www.whitehouse.gov/releases/2026/10/remarks-by-director-michael-kratsios-at-the-science-a-new-golden-age-summit"
   ],
@@ -1330,6 +1350,7 @@
     "10.1038/s41467-026-80203-6",
     "10.1038/s41467-026-80253-w",
     "10.1038/s41467-026-80304-2",
+    "10.1038/s41467-026-81117-z",
     "10.1038/s41467-026-81146-8",
     "10.1038/s41477-026-02440-3",
     "10.1038/s41534-026-01404-x",
@@ -1385,6 +1406,7 @@
     "10.1038/s41586-026-11367-w",
     "10.1038/s41586-026-11381-y",
     "10.1038/s41586-026-11387-6",
+    "10.1038/s41586-026-11395-6",
     "10.1038/s41586-026-11400-y",
     "10.1038/s41586-026-11486-4",
     "10.1038/s41588-026-02829-y",
@@ -1444,6 +1466,7 @@
     "10.1093/molbev/msag303",
     "10.1093/molbev/msag320",
     "10.1093/molbev/msag326",
+    "10.1093/molbev/msag329",
     "10.1093/sysbio/syag079",
     "10.1098/rsos.260937",
     "10.1103/c84y-ggqs",
