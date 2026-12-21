@@ -1,0 +1,114 @@
+{
+  "no": 66,
+  "date": "2026-12-21",
+  "weekday": "Monday",
+  "lead": {
+    "topic": "Genetic architecture of morphological evolution",
+    "headline": "Fish stripes and spots evolve through changes in cell communication",
+    "deck": "Genome comparisons and crosses between species connect the evolution of danio color patterns to genes that help pigment cells interact.",
+    "authors": "Lu J, Podobnik M, Huang J, McCluskey BM, McCarthy SA, Wood J, Collins J, Torrance J, Sims Y, Gao D, Huang J, Liu J, Fang W, Huang P, Ma C, Parichy D, Irion U, Liu J, Howe K, Postlethwait JH",
+    "journal": "Nature Communications",
+    "pubdate": "20 Dec 2026",
+    "doi": "10.1038/s41467-026-81037-y",
+    "url": "https://doi.org/10.1038/s41467-026-81037-y",
+    "paragraphs": [
+      "The familiar horizontal stripes of zebrafish are not the only pattern available to a danio. Close relatives carry spots or vertical bars, and similar patterns have evolved independently. Lu and colleagues assembled genomes for four zebrafish strains and eleven species belonging to <em>Danio</em> and <em>Danionella</em>. Their evolutionary analyses found signals of past exchange of DNA between species and persistence of ancestral genetic variation. The results support an ancient hybrid origin for zebrafish. The researchers also inferred that horizontal stripes were ancestral, with other arrangements arising later.",
+      "The most revealing experiments ask whether a gene from one species can substitute for the corresponding gene in another. In these interspecies complementation tests, researchers crossed zebrafish carrying a nonfunctional copy of a pigment-pattern gene with relatives and compared the offspring with control hybrids. The study identified differences involving <em>igsf11</em>, which encodes a cell adhesion protein, and <em>gja5b</em>, which encodes a component of channels connecting neighboring cells. These results point to the interactions among pigment cells as an important target of evolution. Comparisons of gene sequences and expression also suggest that changes to both proteins and their regulation contributed to pattern diversification."
+    ],
+    "push": "Can the same genetic changes produce spots in independently evolved lineages? Introduce candidate alleles from two spotted species into a common zebrafish genetic background, then compare their effects alone and in combination. Measuring pigment cell behavior during development could distinguish changes in cell communication from effects on pigment cell abundance."
+  },
+  "people": [
+    {
+      "role": "First author",
+      "name": "Jianguo Lu",
+      "bio": "Lu is a professor at Sun Yat-sen University in Zhuhai, China, where he leads a marine ecological genomics group. He completed his doctorate at Auburn University in 2012 and joined Sun Yat-sen University in 2017. His research spans aquatic species evolution, the genetics of traits and genomic resources for aquatic organisms.",
+      "links": [
+        {
+          "label": "University profile",
+          "url": "https://marine.sysu.edu.cn/teacher/1018"
+        }
+      ]
+    },
+    {
+      "role": "Last author",
+      "name": "John H. Postlethwait",
+      "bio": "Postlethwait is a professor emeritus at the University of Oregon. He earned his doctorate at Case Western Reserve University. His laboratory pioneered research on the ancient genome duplication shared by teleost fishes and helped develop explanations for how duplicated genes acquire or partition functions. He also studies Antarctic fishes and zebrafish development.",
+      "links": [
+        {
+          "label": "University profile",
+          "url": "https://cas.uoregon.edu/directory/profiles/all/jpostle"
+        },
+        {
+          "label": "Institute of Neuroscience",
+          "url": "https://ion.uoregon.edu/research/faculty-page/261"
+        }
+      ]
+    }
+  ],
+  "slot2": {
+    "kind": "BEYOND",
+    "headline": "A bacterial protein ties DNA to the cell membrane",
+    "cite": "Schäper et al., <em>Nature Microbiology</em>, 18 Dec 2026. <a href=\"https://doi.org/10.1038/s41564-026-02559-1\">Paper</a>",
+    "body": "A dividing bacterium must deliver a copy of its genome to each daughter cell. In the spherical bacterium <em>Staphylococcus aureus</em>, Schäper and colleagues identified RicO, a protein that binds DNA near the site where chromosome replication begins and also attaches to the cell membrane. Removing RicO disrupted chromosome positioning and weakened local contacts between stretches of DNA. When researchers also removed the activity of a separate chromosome-organizing complex, almost half the cells lacked a chromosome. The work shows how a physical connection to the membrane and other chromosome-organizing machinery cooperate to keep bacterial genomes properly inherited.",
+    "url": "https://doi.org/10.1038/s41564-026-02559-1"
+  },
+  "slot3": {
+    "kind": "SCIENCE",
+    "headline": "Tiny cavities couple light to electrons in graphene",
+    "cite": "Zhang et al., <em>Science</em>, 17 Dec 2026. <a href=\"https://doi.org/10.1126/science.aej8867\">Paper</a>",
+    "body": "Physicists have built microscopic electromagnetic resonators from superconducting layers and incorporated graphene, a sheet of carbon one atom thick. At temperatures close to absolute zero, the team used a superconducting circuit to measure the response of the devices to low-frequency light. Collective oscillations of electrons in graphene interacted strongly with electromagnetic resonances in the cavities. The researchers observed characteristic changes in the frequencies of the coupled oscillations, revealing that the two could no longer be treated independently. The platform offers a way to test whether controlling the electromagnetic surroundings of a material can alter its properties, rather than merely measure them.",
+    "url": "https://doi.org/10.1126/science.aej8867"
+  },
+  "tomorrow": "Classic and Beyond biology",
+  "producer": "ChatGPT",
+  "source_audit": [
+    {
+      "url": "https://www.nature.com/articles/s41467-026-81037-y",
+      "title": "Genome sequencing and interspecies complementation tests uncover genetic bases of pigment pattern diversity in Danio fishes",
+      "used_for": "lead",
+      "evidence": "Publisher indexed abstract and metadata confirm online publication on 20 December 2026, DOI, author affiliations, three equal first authors, genome sampling, ancestry results and functional divergence of igsf11 and gja5b. Direct full accepted manuscript retrieval failed."
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12632866/",
+      "title": "Genomic and genetic insights into speciation and pigment pattern diversification in Danio fishes",
+      "used_for": "lead",
+      "evidence": "Full earlier preprint (18 October 2025) confirms ordered authors and details of interspecies complementation tests in hybrids. Main conclusions cross-checked against the accepted article abstract; earlier manuscript is not the final version."
+    },
+    {
+      "url": "https://marine.sysu.edu.cn/teacher/1018",
+      "title": "Jianguo Lu, School of Marine Sciences, Sun Yat-sen University",
+      "used_for": "person_1",
+      "evidence": "Institutional profile verifies professorship, group leadership, Auburn doctorate in 2012, appointment in 2017 and research focus."
+    },
+    {
+      "url": "https://cas.uoregon.edu/directory/profiles/all/jpostle",
+      "title": "John Postlethwait, College of Arts and Sciences",
+      "used_for": "person_2",
+      "evidence": "University directory verifies professor emeritus status and research interests."
+    },
+    {
+      "url": "https://ion.uoregon.edu/research/faculty-page/261",
+      "title": "John Postlethwait, Institute of Neuroscience faculty page",
+      "used_for": "person_2",
+      "evidence": "Verifies doctoral institution and research on teleost genome duplication, duplicated gene function, Antarctic fishes and zebrafish."
+    },
+    {
+      "url": "https://www.nature.com/articles/s41564-026-02559-1",
+      "title": "RicO promotes chromosome segregation by anchoring replication origins to the membrane in Staphylococcus aureus",
+      "used_for": "slot2",
+      "evidence": "Publisher page, abstract and main text confirm 18 December 2026 publication, DNA and membrane binding, altered chromosome contacts and combined-loss segregation phenotype."
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.00473",
+      "title": "Strongly coupled ultracompressed self-cavity plasmon polaritons at millikelvin temperatures",
+      "used_for": "slot3",
+      "evidence": "Author preprint posted 30 September 2026, accessible manuscript and abstract verify graphene cavity architecture, superconducting spectroscopy and avoided crossings. Direct Science article retrieval failed."
+    },
+    {
+      "url": "https://news.cornell.edu/stories/2026/12/tiny-cavities-trap-light-probe-graphenes-electromagnetic-response",
+      "title": "Tiny cavities trap light to probe graphene's electromagnetic response",
+      "used_for": "slot3",
+      "evidence": "Research institution announcement on 17 December 2026 confirms same-day Science publication, co-lead authors and experimental approach. Published DOI 10.1126/science.aej8867 confirmed by bibliographic metadata and institutional paper link."
+    }
+  ]
+}
