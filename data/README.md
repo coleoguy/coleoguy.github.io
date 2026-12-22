@@ -34,7 +34,7 @@ If you are an agent or a script, start with `index.json`. It lists every file wi
 | `karyotypes-mammalia.csv` | `karyotypes/index.html` | 1,440 | Blackmon Lab, curated |
 | `karyotypes-drosophila.csv` | `karyotypes/index.html` | 1,247 | Morelli, Blackmon & Hjelmen |
 | `karyotypes-polyneoptera.csv` | `karyotypes/index.html` | 823 | Sylvester et al. 2020 |
-| `karyotypes-coleoptera-citations.csv` | — | 424 | bibliography entries for beetle records |
+| `karyotypes-coleoptera-citations.csv` | — | 462 | bibliography entries for beetle records |
 | `karyotypes-six-index.json` | — | — | manifest for the six clade CSVs |
 
 ### Manifest and licensing
