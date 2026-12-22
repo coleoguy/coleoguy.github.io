@@ -1,0 +1,153 @@
+/* The controls share the lab's paper, ink and accent theme. */
+#beetle-plots {
+  --kp-face: var(--paper-raised);
+  --kp-accent: var(--accent);
+  container-type: inline-size;
+  color: var(--ink);
+  line-height: 1.4;
+  min-width: 0;
+  scroll-margin-top: 90px;
+}
+:root[data-theme="dark"] #beetle-plots { --kp-accent: #f19b9c; }
+#beetle-plots [hidden] { display: none !important; }
+#beetle-plots :is(label, button, summary, input, select) {
+  box-sizing: border-box;
+  font: 13px/1.35 var(--font-text);
+  color: var(--ink);
+}
+#beetle-plots :is(button, summary) {
+  display: inline-flex;
+  gap: 7px;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 7px 10px;
+  border-radius: 6px;
+  border: 1px solid transparent;
+  background: transparent;
+  list-style: none;
+}
+#beetle-plots summary::-webkit-details-marker { display: none; }
+#beetle-plots :is(button, summary):hover { background: var(--accent-dim); color: var(--kp-accent); }
+#beetle-plots :focus-visible { outline: 2px solid var(--kp-accent); outline-offset: 2px; }
+#beetle-plots :is(button:disabled, select:disabled) { opacity: .52; cursor: default; }
+#beetle-plots :is(input:not([type=checkbox]), select) {
+  margin: 0;
+  background: var(--kp-face);
+  width: 100%;
+  min-width: 0;
+  border: 1px solid var(--rule-strong);
+  padding: 7px 8px;
+  border-radius: 6px;
+  min-height: 35px;
+}
+#beetle-plots input[type=checkbox] { accent-color: var(--accent); margin: 0; width: 14px; height: 14px; }
+#beetle-plots .kp-types {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  padding: 4px;
+  gap: 3px;
+  border: 1px solid var(--rule);
+  border-radius: 10px;
+  background: var(--paper-sunk);
+  margin-bottom: 16px;
+}
+#beetle-plots .kp-types button { flex-direction: column; gap: 3px; padding: 9px 0 6px; color: var(--ink-dim); }
+#beetle-plots .kp-types button[aria-pressed=true] {
+  color: var(--kp-accent);
+  font-weight: 700;
+  background: var(--kp-face);
+  border-color: var(--rule-strong);
+  box-shadow: 0 1px 3px #31171412;
+}
+#beetle-plots .kp-types svg { width: 34px; height: 23px; }
+#beetle-plots .kp-controls, #beetle-plots .kp-grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 10px; }
+
+#beetle-plots .kp-grid { grid-template-columns: repeat(4,minmax(0,1fr)); }
+#beetle-plots .kp-grid:has(#kp-threshold[hidden]) label:has(#kp-title) { grid-column: span 2; }
+#beetle-plots :is(.kp-controls,.kp-grid) label { min-width: 0; display: flex; flex-direction: column; justify-content: end; gap: 5px; }
+#beetle-plots :is(.kp-controls,.kp-grid) label span, #beetle-plots .kp-picker-title {
+  color: var(--ink-dim);
+  font: 10.5px/1.4 var(--font-mono);
+  text-transform: uppercase;
+  letter-spacing: .06em;
+}
+#beetle-plots .kp-toolbar, #beetle-plots .kp-checks, #beetle-plots .kp-actions, #beetle-plots .kp-head {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+#beetle-plots .kp-toolbar { margin: 11px 0; gap: 6px; }
+#beetle-plots .kp-toolbar button, #beetle-plots #kp-wide { color: var(--kp-accent); border-color: var(--rule); }
+#beetle-plots .kp-toolbar [aria-expanded=true] { border-color: var(--kp-accent); background: var(--accent-dim); }
+#beetle-plots .kp-toolbar button:focus-visible { outline-offset: 0; }
+#beetle-plots #kp-reset, #beetle-plots #kp-clear { margin-left: auto; border-color: transparent; color: var(--ink-dim); }
+#beetle-plots .kp-checks { margin: 14px 0 8px; gap: 9px 18px; }
+#beetle-plots .kp-checks label, #beetle-plots .kp-values label { display: flex; align-items: center; gap: 7px; cursor: pointer; }
+#kp-options, #kp-picker, #kp-inspect, #kp-summary, .kp-figure {
+  border: 1px solid var(--rule);
+  background: var(--kp-face);
+  border-radius: 10px;
+  padding: 16px;
+  margin: 0 0 12px;
+}
+#beetle-plots .kp-tip, #beetle-plots #kp-limits, #beetle-plots #kp-status { color: var(--ink-dim); font-size: 13px; line-height: 1.45; margin: 10px 0 0; }
+#beetle-plots #kp-limits:empty { display:none; }
+#beetle-plots #kp-limits { color: var(--kp-accent); margin: 6px 0 0; }
+.kp-pickers { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,230px),1fr)); gap: 18px; }
+#beetle-plots .kp-picker-head { display: flex; flex-wrap: wrap; gap: 5px; align-items: center; margin-bottom: 6px; }
+#beetle-plots .kp-picker-title { flex: 1; }
+#beetle-plots .kp-picker-head select { width: auto; min-height: 30px; padding: 4px; }
+#beetle-plots .kp-values { max-height: 166px; overflow-y: auto; margin-top: 5px; }
+#beetle-plots .kp-values label { padding: 5px; border-radius: 4px; }
+#beetle-plots .kp-values label:hover { background: var(--paper-sunk); }
+#beetle-plots .kp-values label:has(:checked) { background: var(--accent-dim); color: var(--kp-accent); }
+#beetle-plots .kp-values label small { margin-left: auto; color: var(--ink-faint); font: 11px var(--font-mono); }
+#beetle-plots .kp-choice { font: 12px var(--font-mono); margin: 8px 0 0; overflow-wrap: anywhere; }
+#beetle-plots .kp-head { align-items: flex-start; justify-content: space-between; }
+#beetle-plots .kp-heading { flex: 1 1 220px; min-width: 0; }
+#beetle-plots #kp-heading { margin: 0; border: 0; padding: 0; font: 600 21px/1.2 var(--font-text); letter-spacing: -.025em; overflow-wrap: anywhere; }
+#kp-n { font: 11.5px/1.6 var(--font-mono); margin-top: 5px; color: var(--ink-dim); }
+#kp-download { position: relative; padding: 0; border: none; margin: 0; }
+#beetle-plots #kp-download summary { font-weight: 600; color: white; background: var(--accent); }
+#kp-download summary::after { content: "⌄"; line-height: .8; margin-bottom: 4px; }
+#kp-download > div {
+  position: absolute; z-index: 1005; right: 0; top: calc(100% + 6px);
+  width: 194px; background: var(--kp-face); border: 1px solid var(--rule-strong);
+  border-radius: 9px; padding: 6px; box-shadow: 0 4px 20px #30160920;
+}
+#beetle-plots #kp-download button { width: 100%; justify-content: flex-start; padding: 9px; }
+#beetle-plots #kp-wide { height: 33px; width: 33px; padding: 6px; }
+#kp-scroll, .kp-overflow { max-width: 100%; overflow: auto; }
+#kp-scroll { margin: 7px -5px 0; max-width: calc(100% + 10px); }
+#plotly-chart { min-height: 240px; }
+#beetle-plots .kp-empty { margin: 0; padding: 85px 14px; text-align: center; color: var(--ink-dim); }
+#beetle-plots .kp-overflow { max-height: 340px; }
+#beetle-plots table { width: 100%; border-collapse: collapse; color: var(--ink); font: 12px var(--font-mono); }
+#beetle-plots th, #beetle-plots td { padding: 7px 9px; text-align: left; border-bottom: 1px solid var(--rule); white-space: nowrap; }
+#beetle-plots th { position: sticky; top: 0; background: var(--paper-sunk); color: var(--ink-dim); font-weight: 500; }
+#beetle-plots #kp-summary { padding: 4px; }
+#beetle-plots #kp-summary summary { width: 100%; justify-content: space-between; color: var(--kp-accent); padding: 10px; }
+#kp-summary summary::after { content: '+'; }
+#kp-summary[open] summary::after { content: '−'; }
+#kp-inspect .kp-toolbar { margin: 0 0 8px; }
+#kp-cohort { margin-right: auto; overflow-wrap: anywhere; }
+#beetle-plots.kp-wide {
+  position: fixed; inset: 0; z-index: 10020; padding: 20px max(18px, calc((100vw - 1440px)/2));
+  overflow: auto; background: var(--paper);
+}
+body:has(#beetle-plots.kp-wide) { overflow: hidden; }
+@container (max-width: 565px) {
+  #beetle-plots .kp-types { grid-template-columns: repeat(3,minmax(0,1fr)); }
+  #beetle-plots .kp-types button { flex-direction: row; gap: 5px; font-size: 12px; padding: 8px 0; }
+  #beetle-plots .kp-types svg { width: 20px; height: 17px; }
+  #beetle-plots .kp-controls, #beetle-plots .kp-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  #beetle-plots .kp-controls:has(#kp-bin-wrap[hidden]) label:nth-child(3), #beetle-plots .kp-controls:has(#plot-x:disabled) label:nth-child(4) { grid-column: 1/-1; }
+  #beetle-plots .kp-toolbar button { font-size: 12px; gap: 4px; padding: 6px; }
+  #beetle-plots .kp-figure, #kp-options, #kp-picker, #kp-inspect { padding: 12px; }
+  #beetle-plots .kp-figure .kp-heading { flex-basis: 100%; }
+  #beetle-plots #kp-download > div { right: auto; left: -40px; }
+  #beetle-plots .kp-grid:has(#kp-threshold[hidden]) label:has(#kp-title) { grid-column: auto; }
+}
+
