@@ -28,13 +28,13 @@ If you are an agent or a script, start with `index.json`. It lists every file wi
 | `tau-database.json` | `tau_database.html` | 1,960 | re-export from `subpages/tau-data/results.csv` |
 | `epistasis-database.csv` + `epistasis-database.json` | `epistasis-database.html` | 1,606 | Burch et al. 2024, Evolution |
 | `epistasis-database-citations.csv` | — | 128 | primary sources for the 1,606 crosses |
-| `karyotypes-coleoptera.csv` | `subpages/karyotype-data/coleoptera.html` | 5,468 | Blackmon & Demuth 2015 |
+| `karyotypes-coleoptera.csv` | `subpages/karyotype-data/coleoptera.html` | 5,513 | Blackmon & Demuth 2015 |
 | `karyotypes-diptera.csv` | `karyotypes/index.html` | 3,474 | Morelli, Blackmon & Hjelmen |
 | `karyotypes-amphibia.csv` | `karyotypes/index.html` | 2,124 | Perkins et al. 2019 |
 | `karyotypes-mammalia.csv` | `karyotypes/index.html` | 1,440 | Blackmon Lab, curated |
 | `karyotypes-drosophila.csv` | `karyotypes/index.html` | 1,247 | Morelli, Blackmon & Hjelmen |
 | `karyotypes-polyneoptera.csv` | `karyotypes/index.html` | 823 | Sylvester et al. 2020 |
-| `karyotypes-coleoptera-citations.csv` | — | 480 | bibliography entries for beetle records |
+| `karyotypes-coleoptera-citations.csv` | — | 507 | bibliography entries for beetle records |
 | `karyotypes-six-index.json` | — | — | manifest for the six clade CSVs |
 
 ### Manifest and licensing
