@@ -34,7 +34,7 @@ If you are an agent or a script, start with `index.json`. It lists every file wi
 | `karyotypes-mammalia.csv` | `karyotypes/index.html` | 1,440 | Blackmon Lab, curated |
 | `karyotypes-drosophila.csv` | `karyotypes/index.html` | 1,247 | Morelli, Blackmon & Hjelmen |
 | `karyotypes-polyneoptera.csv` | `karyotypes/index.html` | 823 | Sylvester et al. 2020 |
-| `karyotypes-coleoptera-citations.csv` | — | 535 | bibliography entries for beetle records |
+| `karyotypes-coleoptera-citations.csv` | — | 616 | bibliography entries for beetle records |
 | `karyotypes-six-index.json` | — | — | manifest for the six clade CSVs |
 
 ### Manifest and licensing
@@ -143,7 +143,19 @@ Burch, B.D., Alexander, E.P., Fu, Y., and Blackmon, H. (2024). Information theor
 
 The files `karyotypes-coleoptera.csv`, `karyotypes-diptera.csv`, `karyotypes-amphibia.csv`, `karyotypes-mammalia.csv`, `karyotypes-drosophila.csv`, and `karyotypes-polyneoptera.csv` are the raw CSVs behind the clade cards on [coleoguy.github.io/karyotypes/](https://coleoguy.github.io/karyotypes/index.html). Each CSV has its own column set because the databases were built at different times for different projects; `karyotypes-six-index.json` lists them in one place with columns and primary publication for each. Coleoptera ships with a separate `karyotypes-coleoptera-citations.csv` bibliography.
 
-Coleoptera version 1.6 (22 December 2026) adds 354 records, removes 87 (82 of them repeats of a study already listed), and corrects counts, citations and species names against the source papers. Corrected records say so in Notes. The file preserves the case and suffixes of `Sex.chromosome.system` and the full `Meioformula`. The separate field `Sex.Chromosome.System` groups systems for comparison. Import headers case-sensitively. The two previously unnamed columns now hold `Record.ID` and `Caution`. The new last column, `Count.check`, says how each count was compared with the cited source: whether the printed page or only the abstract was read, whether the number applies to a group of species or is quoted from earlier work, which counts are known only from a later paper that repeats them, and which sources are not on file. IDs correspond to the curation copy, so there are gaps. Use IDs for cross-references in Notes. A blank detailed system indicates that no specific code was assigned. Check Notes and Caution before pooling records, as studies and cytotypes can share a species name.
+Coleoptera version 1.6 (22 December 2026) adds 354 records, removes 87 (82 of them repeats of a study already listed), and corrects counts, citations and species names against the source papers. Corrected records say so in Notes. The file preserves the case and suffixes of `Sex.chromosome.system` and the full `Meioformula`. The separate field `Sex.Chromosome.System` groups systems for comparison. Import headers case-sensitively. The two previously unnamed columns now hold `Record.ID` and `Caution`. The new last column, `Count.check`, says how each count was compared with the cited source: whether the printed page or only the abstract was read, whether the number applies to a group of species or is quoted from earlier work, which counts are known only from a later paper that repeats them, and which sources are not on file. Record IDs are permanent, so there are gaps. Use IDs for cross-references in Notes. A blank detailed system indicates that no specific code was assigned. Check Notes and Caution before pooling records, as studies and cytotypes can share a species name.
+
+Eleven columns follow `Count.check`. The printed `Family`, `Genus` and `species` never change; the accepted name sits beside them.
+
+| Column | Meaning |
+|---|---|
+| `Accepted.name`, `Accepted.family`, `Accepted.subfamily`, `COL.ID` | Match to the Catalogue of Life eXtended Release 26.2 (13 February 2026, https://doi.org/10.48580/dgwnl). A record matched only to a genus carries the genus name. |
+| `COL.match` | Level (species, subspecies, genus, none) and confidence of the match. `needs a specialist` marks names whose catalogue synonymy conflicts with the cytological literature; no accepted name is given for them. |
+| `Reproductive.evidence` | Whether `Reproductive.mode` is stated in the paper, inferred from the sexes studied, taken from a review, or assumed. |
+| `B.evidence` | Whether B chromosomes were present, stated absent, not mentioned, or not checked. A blank `B.chromosomes` is not evidence of absence. |
+| `Locality`, `Sex.studied`, `Tissue`, `Sample.size` | Collection details as given in the original paper. Blank for records known only from a review, or when the paper does not say. |
+
+In December 2026, 809 records that cited a review were re-cited to the original paper after two independent readings agreed; Notes name the review.
 
 ## voice.md
 
