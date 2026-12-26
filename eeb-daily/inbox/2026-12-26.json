@@ -1,0 +1,109 @@
+{
+  "no": 67,
+  "date": "2026-12-26",
+  "weekday": "Saturday",
+  "lead": {
+    "topic": "Chromosome number and karyotype evolution: ancient genome duplication and osmoregulation",
+    "headline": "Ancient genome duplications helped diversify vertebrate salt transporters",
+    "deck": "Sea lamprey genes and hormone responses illuminate the origins of the machinery that lets vertebrates cope with different salinities.",
+    "authors": "Gong N, Norstog JL, Regish AM, McCormick SD, Sheridan MA",
+    "journal": "Molecular Biology and Evolution",
+    "pubdate": "23 Dec 2026",
+    "doi": "10.1093/molbev/msag311",
+    "url": "https://academic.oup.com/mbe/advance-article/doi/10.1093/molbev/msag311/9279817",
+    "paragraphs": [
+      "Moving from the ocean into fresh water poses a basic physiological problem: an animal must keep salts in its body despite the dilute water around it. Sea lampreys encounter both environments during their lives. Because lampreys belong to a vertebrate lineage that diverged before the origin of jaws, their genomes offer a window into the early history of salt and water regulation. Gong and colleagues combined comparisons of genomes, evolutionary trees of transporter genes, and experiments on lamprey physiology to reconstruct the ancestry of several families of proteins that move ions across membranes.",
+      "The researchers inferred that several lamprey transporter copies originated during ancient genome multiplication in the jawless vertebrate lineage or through local gene duplication. Two copies of a different transporter appear to trace back to a genome duplication that preceded the divergence of jawless and jawed vertebrates. Experiments also showed that changing salinity altered the abundance of transporter messenger RNAs in ways that depended on the tissue. Prolactin-like hormone generally promoted expression responses associated with freshwater acclimation, whereas growth hormone had more limited effects. The results suggest that the roots of hormonal regulation of salt balance extend deep into vertebrate history, although the precise gene copies differ between lineages."
+    ],
+    "push": "Did the ancestral duplicates already differ in their sensitivity to hormones, or did that specialization emerge independently after the vertebrate lineages separated? Comparative experiments in hagfish, lampreys and early-diverging jawed fishes could pair measurements of transporter activity with expression profiles and test whether similar regulatory responses are truly homologous."
+  },
+  "people": [
+    {
+      "role": "First author",
+      "name": "Ningping Gong",
+      "bio": "Gong studies the evolution and physiology of fish hormones. The University of Gothenburg's Fish Endocrinology Laboratory lists Gong as a postdoctoral researcher at Texas Tech University, with interests in growth hormone, prolactin and leptin. Previous work includes identifying a prolactin-like hormone in lampreys and investigating its role in salt balance.",
+      "links": [
+        {
+          "label": "Fish Endocrinology Laboratory",
+          "url": "https://www.gu.se/index.php/en/research/fish-endocrinology-laboratory-fel-group"
+        },
+        {
+          "label": "Earlier lamprey study",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36161944/"
+        }
+      ]
+    },
+    {
+      "role": "Last author",
+      "name": "Mark A. Sheridan",
+      "bio": "Sheridan is a professor of biological sciences and graduate school dean at Texas Tech University. He earned his doctorate in zoology at the University of California, Berkeley. His comparative endocrinology research examines how hormones and environmental conditions regulate vertebrate growth and metabolism, including the functional consequences of gene duplication.",
+      "links": [
+        {
+          "label": "Faculty profile",
+          "url": "https://www.depts.ttu.edu/biology/people/Faculty/Sheridan/index.php"
+        }
+      ]
+    }
+  ],
+  "slot2": {
+    "kind": "CLASSIC",
+    "headline": "Population subdivision gives evolution more routes to explore",
+    "cite": "Wright S, <em>Proceedings of the Sixth International Congress of Genetics</em> (1932). <a href=\"https://www.blackwellpublishing.com/ridley/classictexts/wright.pdf\">Read the paper</a>.",
+    "body": "Sewall Wright pictured evolution as movement across a landscape in which different gene combinations have different fitnesses. In this theoretical paper, he used diagrams and population genetic arguments to propose that small, partly isolated populations could drift toward combinations that a large population near a local fitness maximum might never encounter. Migration could then spread successful combinations. This proposal became known as the shifting balance theory. Its general importance remains debated, but its central questions about the interplay of drift, selection, gene interactions and migration still shape research on adaptation in structured populations.",
+    "url": "https://www.blackwellpublishing.com/ridley/classictexts/wright.pdf"
+  },
+  "slot3": {
+    "kind": "SCIENCE",
+    "headline": "Entangled molecules sharpen measurements of magnetic fields",
+    "cite": "Holland CM et al., <em>Nature</em> (23 Dec 2026). <a href=\"https://www.nature.com/articles/s41586-026-11481-9\">Read the paper</a>.",
+    "body": "Researchers used tightly focused laser beams to trap individual calcium fluoride molecules and induce interactions between their rotational states. Those interactions produced spin squeezing, a form of quantum correlation that reduces uncertainty in a chosen collective measurement. The authors demonstrated a measurement sensitivity gain of 2.2 decibels before correction for measurement imperfections. They also transferred the correlated states into molecular states with weaker interactions, preserving the advantage for up to 100 milliseconds. The experiment illustrates how molecules, whose internal structure offers many ways to interact with electromagnetic fields, could become more precise quantum sensors.",
+    "url": "https://www.nature.com/articles/s41586-026-11481-9",
+    "doi": "10.1038/s41586-026-11481-9"
+  },
+  "tomorrow": "Beyond EEB and Beyond biology",
+  "producer": "ChatGPT",
+  "source_audit": [
+    {
+      "url": "https://academic.oup.com/mbe/advance-article/doi/10.1093/molbev/msag311/9279817",
+      "title": "Early evolution of salinity adaptation in vertebrates and its hormonal control in anadromous sea lamprey",
+      "used_for": "lead",
+      "evidence": "Publisher accepted-manuscript abstract checked for author order, DOI, online publication on 23 December 2026, duplication inferences and hormone-expression findings. Full manuscript PDF could not be retrieved; summary limited to abstract-supported findings."
+    },
+    {
+      "url": "https://www.gu.se/index.php/en/research/fish-endocrinology-laboratory-fel-group",
+      "title": "Fish Endocrinology Laboratory (FEL-group)",
+      "used_for": "person_1",
+      "evidence": "Institutional group page identifies Texas Tech postdoctoral role and comparative hormone research."
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36161944/",
+      "title": "Discovery of prolactin-like in lamprey: Role in osmoregulation and new insight into the evolution of the growth hormone/prolactin family",
+      "used_for": "person_1",
+      "evidence": "Verified first authorship and prior lamprey prolactin work in NLM metadata."
+    },
+    {
+      "url": "https://www.depts.ttu.edu/biology/people/Faculty/Sheridan/index.php",
+      "title": "Mark A. Sheridan | Faculty | TTU Biology",
+      "used_for": "person_2",
+      "evidence": "Verified professor and dean roles, Berkeley doctorate and research on hormones, environment and duplicated genes."
+    },
+    {
+      "url": "https://www.blackwellpublishing.com/ridley/classictexts/wright.pdf",
+      "title": "The roles of mutation, inbreeding, crossbreeding and selection in evolution",
+      "used_for": "slot2",
+      "evidence": "Read original paper scan including page 8 discussion of subdivision, drift, crossbreeding and differential spread; publisher archive identifies 1932 congress citation."
+    },
+    {
+      "url": "https://www.nature.com/articles/s41586-026-11481-9",
+      "title": "Creating spin-squeezed states of molecules trapped in optical tweezers",
+      "used_for": "slot3",
+      "evidence": "Publisher-indexed abstract and citation confirm 23 December 2026 publication, calcium fluoride tweezers, uncorrected gain and 100 ms storage. Direct page retrieval failed; abstract cross-checked against arXiv:2606.02500."
+    },
+    {
+      "url": "https://arxiv.org/abs/2606.02500",
+      "title": "Creating and Probing Spin-Squeezed States of Molecules",
+      "used_for": "slot3",
+      "evidence": "Earlier preprint abstract confirms measurement gain and storage; journal date verified separately."
+    }
+  ]
+}
