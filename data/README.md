@@ -28,13 +28,13 @@ If you are an agent or a script, start with `index.json`. It lists every file wi
 | `tau-database.json` | `tau_database.html` | 1,960 | re-export from `subpages/tau-data/results.csv` |
 | `epistasis-database.csv` + `epistasis-database.json` | `epistasis-database.html` | 1,606 | Burch et al. 2024, Evolution |
 | `epistasis-database-citations.csv` | — | 128 | primary sources for the 1,606 crosses |
-| `karyotypes-coleoptera.csv` | `subpages/karyotype-data/coleoptera.html` | 5,514 | Blackmon & Demuth 2015 |
+| `karyotypes-coleoptera.csv` | `subpages/karyotype-data/coleoptera.html` | 5,471 | Blackmon & Demuth 2015 |
 | `karyotypes-diptera.csv` | `karyotypes/index.html` | 3,474 | Morelli, Blackmon & Hjelmen |
 | `karyotypes-amphibia.csv` | `karyotypes/index.html` | 2,124 | Perkins et al. 2019 |
 | `karyotypes-mammalia.csv` | `karyotypes/index.html` | 1,440 | Blackmon Lab, curated |
 | `karyotypes-drosophila.csv` | `karyotypes/index.html` | 1,247 | Morelli, Blackmon & Hjelmen |
 | `karyotypes-polyneoptera.csv` | `karyotypes/index.html` | 823 | Sylvester et al. 2020 |
-| `karyotypes-coleoptera-citations.csv` | — | 616 | bibliography entries for beetle records |
+| `karyotypes-coleoptera-citations.csv` | — | 615 | bibliography entries for beetle records |
 | `karyotypes-six-index.json` | — | — | manifest for the six clade CSVs |
 
 ### Manifest and licensing
@@ -143,9 +143,9 @@ Burch, B.D., Alexander, E.P., Fu, Y., and Blackmon, H. (2024). Information theor
 
 The files `karyotypes-coleoptera.csv`, `karyotypes-diptera.csv`, `karyotypes-amphibia.csv`, `karyotypes-mammalia.csv`, `karyotypes-drosophila.csv`, and `karyotypes-polyneoptera.csv` are the raw CSVs behind the clade cards on [coleoguy.github.io/karyotypes/](https://coleoguy.github.io/karyotypes/index.html). Each CSV has its own column set because the databases were built at different times for different projects; `karyotypes-six-index.json` lists them in one place with columns and primary publication for each. Coleoptera ships with a separate `karyotypes-coleoptera-citations.csv` bibliography.
 
-Coleoptera version 1.6 (22 December 2026) adds 354 records, removes 87 (82 of them repeats of a study already listed), and corrects counts, citations and species names against the source papers. Corrected records say so in Notes. The file preserves the case and suffixes of `Sex.chromosome.system` and the full `Meioformula`. The separate field `Sex.Chromosome.System` groups systems for comparison. Import headers case-sensitively. The two previously unnamed columns now hold `Record.ID` and `Caution`. The new last column, `Count.check`, says how each count was compared with the cited source: whether the printed page or only the abstract was read, whether the number applies to a group of species or is quoted from earlier work, which counts are known only from a later paper that repeats them, and which sources are not on file. Record IDs are permanent, so there are gaps. Use IDs for cross-references in Notes. A blank detailed system indicates that no specific code was assigned. Check Notes and Caution before pooling records, as studies and cytotypes can share a species name.
+Coleoptera version 1.6 (22 December 2026) adds 354 records, removes 130 (121 of them repeats of a study already listed), and corrects counts, citations and species names against the source papers. Corrected records say so in Notes. The file preserves the case and suffixes of `Sex.chromosome.system` and the full `Meioformula`. The separate field `Sex.Chromosome.System` groups systems for comparison. Import headers case-sensitively. The two previously unnamed columns now hold `Record.ID` and `Caution`. The new last column, `Count.check`, says how each count was compared with the cited source: whether the printed page or only the abstract was read, whether the number applies to a group of species or is quoted from earlier work, which counts are known only from a later paper that repeats them, and which sources are not on file. Record IDs are permanent, so there are gaps. Use IDs for cross-references in Notes. A blank detailed system indicates that no specific code was assigned. Check Notes and Caution before pooling records, as studies and cytotypes can share a species name.
 
-Eleven columns follow `Count.check`. The printed `Family`, `Genus` and `species` never change; the accepted name sits beside them.
+Eleven columns follow `Count.check`. They keep the accepted name beside the name in the source. `species` changes only to match the source's spelling, or when a later author corrected the identification; Notes give the earlier name. `Family` follows current classification for 12 groups (for example, Scolytidae records are under Curculionidae), and Notes give the family used in v1.5. Where a source prints a range, `Diploid.number` holds the author's stated count and `Meioformula` holds the range.
 
 | Column | Meaning |
 |---|---|
