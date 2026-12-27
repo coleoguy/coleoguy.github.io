@@ -1,0 +1,114 @@
+{
+  "no": 68,
+  "date": "2026-12-27",
+  "weekday": "Sunday",
+  "lead": {
+    "topic": "Evolutionary ecology of mutualism and parasite resistance",
+    "headline": "Beneficial bacteria help shape the genetic basis of plant defense",
+    "deck": "Variation among nitrogen-fixing bacteria changes how their legume hosts respond to parasitic worms.",
+    "authors": "Buxton-Martin A, Wood C",
+    "journal": "Evolution",
+    "pubdate": "24 Dec 2026",
+    "doi": "10.1093/evolut/qpag214",
+    "url": "https://academic.oup.com/evolut/advance-article/doi/10.1093/evolut/qpag214/9285662",
+    "paragraphs": [
+      "A plant's ability to resist a parasite is not necessarily a property of its own genome alone. Legumes house rhizobia, bacteria that supply usable nitrogen in exchange for resources from the plant. Buxton-Martin and Wood asked whether differences among these beneficial microbes also contribute to variation in defense against a third organism. They exposed combinations of 17 genotypes of the legume <em>Medicago truncatula</em> and ten strains of <em>Sinorhizobium meliloti</em> to root-knot nematodes, using a design that allowed them to estimate contributions from the two partners.",
+      "Bacterial genetic differences contributed to variation in parasite virulence, while the particular pairing of plant and bacterial genotypes mattered for resistance and for how well the mutualism withstood infection. Resistance concerns the ability to limit infection; tolerance concerns the ability to withstand its consequences. The bacterial strains did not explain variation in tolerance in this experiment. Differences in root growth accounted for part of their association with resistance. For evolutionary biologists, the distinction is important: variation in a defensive trait can reside partly in another species, and the effect of that variation can depend on which host genome it encounters."
+    ],
+    "push": "Does selection on plant resistance change the frequencies of bacterial strains in natural populations? A follow-up could track both partners across generations in replicated populations with and without nematodes, testing whether the associations observed in the greenhouse persist when plants recruit bacteria from a mixed pool."
+  },
+  "people": [
+    {
+      "role": "First author",
+      "name": "Addison Buxton-Martin",
+      "bio": "Buxton-Martin is a visiting assistant professor in the School of Liberal Arts and Sciences at SUNY Delhi. Their research at the University of Pennsylvania examined how genetic differences among beneficial microbes influence interactions between plants and parasites, including changes in gene expression and infection-related traits.",
+      "links": [
+        {
+          "label": "SUNY Delhi directory",
+          "url": "https://directory.delhi.edu/"
+        },
+        {
+          "label": "Related research",
+          "url": "https://besjournals.onlinelibrary.wiley.com/doi/10.1111/1365-2435.70143"
+        }
+      ]
+    },
+    {
+      "role": "Last author",
+      "name": "Corlett Wood",
+      "bio": "Wood is an assistant professor of biology at the University of Pennsylvania. Her group investigates the genetics and ecology of interactions among species, particularly the consequences of simultaneously associating with helpful and harmful microbes. The lab combines field studies, greenhouse experiments and genomics to investigate these relationships.",
+      "links": [
+        {
+          "label": "Penn profile",
+          "url": "https://curf.upenn.edu/profile/corlett-wood"
+        },
+        {
+          "label": "Wood Lab",
+          "url": "https://www.the-wood-lab.com/people"
+        }
+      ]
+    }
+  ],
+  "slot2": {
+    "kind": "BEYOND",
+    "headline": "Two proteins help start the machinery that copies DNA",
+    "cite": "Terui et al., <a href=\"https://www.nature.com/articles/s41467-026-80804-1\"><em>Nature Communications</em>, 2026</a>",
+    "body": "DNA replication requires a helicase, a molecular motor that opens the double helix. Terui and colleagues used biochemical experiments and imaging of individual molecules to investigate how this motor begins working in animals. They found that Mcm10 and RecQL4 assist the activation process together, with Mcm10 recruiting RecQL4 to the inactive machinery. RecQL4 can also reach the machinery through another route when Mcm10 is absent. Neither protein remains part of the working replication complex. Their overlapping functions help explain why disrupting one component need not completely stop the initiation of DNA copying.",
+    "url": "https://www.nature.com/articles/s41467-026-80804-1",
+    "doi": "10.1038/s41467-026-80804-1"
+  },
+  "slot3": {
+    "kind": "SCIENCE",
+    "headline": "A robot changes its body to suit its surroundings",
+    "cite": "Chen et al., <a href=\"https://www.nature.com/articles/s41467-026-80844-7\"><em>Nature Communications</em>, 2026</a>",
+    "body": "Most robots are engineered around a fixed physical structure. Chen and colleagues built a system that can instead reorganize its mechanical connections into different configurations. Their approach combines a reconfigurable linkage with software that interprets the surroundings, reasons about geometry and selects changes to the robot's body. They demonstrated physical reconfiguration and tested the system indoors and outdoors. The analogy with biological metamorphosis is intriguing, although the robot changes through engineered mechanisms rather than development. Search and rescue is one possible application: a machine could alter its form as the terrain changes.",
+    "url": "https://www.nature.com/articles/s41467-026-80844-7",
+    "doi": "10.1038/s41467-026-80844-7"
+  },
+  "tomorrow": "Beyond EEB and Beyond biology",
+  "producer": "ChatGPT",
+  "source_audit": [
+    {
+      "url": "https://academic.oup.com/evolut/advance-article/doi/10.1093/evolut/qpag214/9285662",
+      "title": "Mutualistic rhizobia harbor genetic variation for traits related to parasite infection",
+      "used_for": "lead",
+      "evidence": "Publisher accepted-manuscript abstract verified online date, DOI, author order, 10 bacterial strains and 17 plant genotypes, parasite species and trait-specific results. Final accepted PDF not accessible; summary limited to published abstract."
+    },
+    {
+      "url": "https://directory.delhi.edu/",
+      "title": "SUNY Delhi Directory",
+      "used_for": "person_1",
+      "evidence": "Directory lists Addison D. Buxton-Martin as visiting assistant professor in the School of Liberal Arts and Sciences."
+    },
+    {
+      "url": "https://besjournals.onlinelibrary.wiley.com/doi/10.1111/1365-2435.70143",
+      "title": "Variation in a microbial mutualist has transcriptional and phenotypic consequences for host–parasite interactions",
+      "used_for": "person_1",
+      "evidence": "Publisher lists Addison D. Buxton-Martin at Penn and verifies earlier research on gene expression and host-parasite interactions. Training details omitted."
+    },
+    {
+      "url": "https://curf.upenn.edu/profile/corlett-wood",
+      "title": "Corlett Wood | Penn CURF",
+      "used_for": "person_2",
+      "evidence": "Institutional profile confirms assistant professor of biology and research on plant-microbe interactions."
+    },
+    {
+      "url": "https://www.the-wood-lab.com/people",
+      "title": "People & Values | Wood Lab",
+      "used_for": "person_2",
+      "evidence": "Lab page confirms role and field, greenhouse and genomic approaches."
+    },
+    {
+      "url": "https://www.nature.com/articles/s41467-026-80804-1",
+      "title": "Mcm10 and RecQL4 activate the eukaryotic replicative helicase CMG in metazoa",
+      "used_for": "slot2",
+      "evidence": "Publisher abstract and metadata verify 24 December online publication, DOI, assays and partially redundant activation roles. Abstract-level review."
+    },
+    {
+      "url": "https://www.nature.com/articles/s41467-026-80844-7",
+      "title": "Metamorphous adaptability in robotic systems through intelligent structural evolvement",
+      "used_for": "slot3",
+      "evidence": "Publisher abstract and metadata verify 23 December online publication, DOI, physical reconfiguration, indoor and outdoor tests and proposed applications. Abstract-level review."
+    }
+  ]
+}
