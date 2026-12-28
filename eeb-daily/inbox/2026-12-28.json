@@ -1,0 +1,124 @@
+{
+  "no": 69,
+  "date": "2026-12-28",
+  "weekday": "Monday",
+  "lead": {
+    "topic": "Phylogenetic comparative methods: interspecies differential gene expression",
+    "headline": "Gene expression comparisons need to account for shared ancestry",
+    "deck": "A new R tool combines evolutionary models with statistical techniques developed for thousands of simultaneous gene expression tests.",
+    "authors": "Gallopin M, Daunesse M, Lespinet O, Liehrmann A, Bastide P",
+    "journal": "Molecular Biology and Evolution",
+    "pubdate": "23 Dec 2026",
+    "doi": "10.1093/molbev/msag331",
+    "url": "https://doi.org/10.1093/molbev/msag331",
+    "paragraphs": [
+      "Suppose two closely related rodents express a gene more strongly than two other rodents. That pattern might reflect an evolutionary change associated with a trait, but it could also arise because the first two rodents inherited similar expression levels from a common ancestor. Standard tests of differential expression, which ask whether a gene's activity differs between groups, can mistake shared evolutionary history for independent evidence. The problem is especially difficult with RNA sequencing data: researchers typically measure thousands of genes, each with relatively few observations. Estimating a separate, complicated evolutionary model for every gene can produce very uncertain results.",
+      "Gallopin and colleagues developed phyloDE to address these problems together. Their approach models correlations among species using a phylogeny and stabilizes statistical estimates by borrowing information across genes. In simulations based on expression measurements from four rodent species, the method kept false discoveries under control across the tested conditions while retaining useful power to detect differences. In a reanalysis of the rodent data, it identified more differentially expressed genes with corresponding changes in nearby regulatory regions than the evolutionary model EVE did. The result provides a practical bridge between comparative biology and high-dimensional expression analysis. The software is implemented in R."
+    ],
+    "push": "An informative benchmark would simulate expression on much larger trees with repeated, independent changes in a focal trait. Vary the number of individuals sampled per species and the degree to which genes differ in their evolutionary dynamics. Which allocation of sequencing effort, more species or more individuals per species, gives the most reliable discoveries?"
+  },
+  "people": [
+    {
+      "role": "First author",
+      "name": "Mélina Gallopin",
+      "bio": "Gallopin teaches biology students as an assistant professor and conducts research in molecular bioinformatics at I2BC, Université Paris-Saclay. She completed her doctorate in mathematics in 2015 at Paris-Saclay, working with the Orsay mathematics laboratory and INRA's animal genetics department. Her teaching spans biostatistics, experimental design and statistical analysis of RNA sequencing.",
+      "links": [
+        {
+          "label": "Professional biography",
+          "url": "https://melina-gallopin.fr/en/index.html"
+        },
+        {
+          "label": "I2BC research group",
+          "url": "https://www.i2bc.paris-saclay.fr/equipe-molecular-bio-informatics/"
+        }
+      ]
+    },
+    {
+      "role": "Last author",
+      "name": "Paul Bastide",
+      "bio": "Bastide is a CNRS researcher at MAP5, Université Paris Cité, developing statistical methods for evolutionary biology. His doctoral research modeled adaptive shifts along evolutionary trees under Stéphane Robin and Mahendra Mariadassou. He subsequently worked on evolutionary and computational virology at KU Leuven with Philippe Lemey and Marc Suchard.",
+      "links": [
+        {
+          "label": "Professional website",
+          "url": "https://pbastide.github.io/"
+        },
+        {
+          "label": "CV",
+          "url": "https://pbastide.github.io/CV.html"
+        }
+      ]
+    }
+  ],
+  "slot2": {
+    "kind": "BEYOND",
+    "headline": "One peripheral nerve carries separable signals from multiple organs",
+    "cite": "Carnicer-Lombarte et al., <a href=\"https://doi.org/10.1126/science.aee0655\"><em>Science</em>, 24 Dec 2026</a>.",
+    "body": "A nerve is a bundle of many communication channels, not a single electrical wire. Carnicer-Lombarte and colleagues built a flexible electrode array around the pudendal nerve in rats, allowing them to distinguish activity from different parts of the bundle. Stimulation at different positions could preferentially affect the bladder or rectum. Recordings from moving rats also contained enough information to distinguish behaviors associated with pelvic organs using machine learning. In animals with chronic spinal cord injuries, the researchers demonstrated feedback-controlled bladder function. The work is an animal proof of concept, not an established human therapy.",
+    "url": "https://doi.org/10.1126/science.aee0655"
+  },
+  "slot3": {
+    "kind": "SCIENCE",
+    "headline": "Aluminum refinery waste becomes a source of rare earth elements",
+    "cite": "Li et al., <a href=\"https://doi.org/10.1126/science.aeh3926\"><em>Science</em>, 24 Dec 2026</a>.",
+    "body": "Extracting aluminum from bauxite leaves a mineral-rich industrial residue called red mud. Li and colleagues examined waste derived from Jamaican bauxite to learn where potentially valuable elements reside after processing. They found that different mineral phases house different elements, with heavy rare earth elements concentrated in perovskite. Instead of treating the waste as one uniform material, they designed successive extraction steps around these distinct reservoirs. Their laboratory demonstration recovered more than 70 percent of the rare earths in the tested residue. Scaling the procedure and adapting it to other refineries will require further work.",
+    "url": "https://doi.org/10.1126/science.aeh3926"
+  },
+  "tomorrow": "Classic and Beyond biology",
+  "producer": "ChatGPT",
+  "source_audit": [
+    {
+      "url": "https://academic.oup.com/mbe/advance-article/doi/10.1093/molbev/msag331/9279821",
+      "title": "Interspecies Differential Gene Expression Analysis with Regularized Phylogenetic Linear Models",
+      "used_for": "lead",
+      "evidence": "Publisher metadata and abstract verify five authors in order, DOI, online publication on 23 December, rodent simulation and empirical comparisons with EVE. Published full PDF was not accessible; the earlier preprint methods supplement the abstract. Feature selected after widening the initial three-day search."
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.64898/2026.06.30.734542v1.full",
+      "title": "Interspecies Differential Gene Expression Analysis with Regularized Phylogenetic Linear Models (earlier preprint)",
+      "used_for": "lead",
+      "evidence": "Indexed full-text methods and results describe phylogenetic regression, parameter regularization and moderated tests across genes. Direct open failed; accessible indexed text was reviewed. The paper date refers to the later peer-reviewed accepted manuscript."
+    },
+    {
+      "url": "https://melina-gallopin.fr/en/index.html",
+      "title": "Mélina Gallopin",
+      "used_for": "person_1",
+      "evidence": "Professional biography verifies assistant professor role, mathematics doctorate in 2015 and training at Orsay and INRA."
+    },
+    {
+      "url": "https://melina-gallopin.fr/teaching.html",
+      "title": "Mélina Gallopin: teaching",
+      "used_for": "person_1",
+      "evidence": "Teaching page confirms biostatistics, experimental design and RNA sequencing analysis."
+    },
+    {
+      "url": "https://www.i2bc.paris-saclay.fr/equipe-molecular-bio-informatics/",
+      "title": "Molecular Bioinformatics research group, I2BC",
+      "used_for": "person_1",
+      "evidence": "Institutional group page confirms researcher affiliation."
+    },
+    {
+      "url": "https://pbastide.github.io/",
+      "title": "Paul Bastide: About",
+      "used_for": "person_2",
+      "evidence": "Current professional page confirms CNRS researcher role at MAP5, Université Paris Cité, and statistical evolutionary biology research."
+    },
+    {
+      "url": "https://pbastide.github.io/CV.html",
+      "title": "Paul Bastide: CV",
+      "used_for": "person_2",
+      "evidence": "CV verifies doctoral research and supervisors and KU Leuven postdoctoral training; spelling of Mahendra Mariadassou checked against linked professional CV."
+    },
+    {
+      "url": "https://spj.science.org/doi/epdf/10.1126/science.aee0655",
+      "title": "High-resolution nerve bioelectronics for monitoring and control of pelvic organ function",
+      "used_for": "slot2",
+      "evidence": "Publisher indexed structured abstract and publication history confirm 24 December issue, flexible electrode cuff, selectively evoked bladder and rectal pressure, behavior decoding and animal spinal cord injury proof of concept. Full text not reviewed."
+    },
+    {
+      "url": "https://spj.science.org/doi/10.1126/science.aeh3926",
+      "title": "Bayer process redistribution of rare earths in red mud unlocks selective mineral extraction",
+      "used_for": "slot3",
+      "evidence": "Publisher indexed abstract and editor summary verify 24 December issue, Jamaican bauxite residue, mineral mapping, heavy rare earth retention in perovskite, bench-scale recovery and greater than 70 percent rare earth recovery. Full text not reviewed."
+    }
+  ]
+}
