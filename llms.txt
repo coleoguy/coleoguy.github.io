@@ -82,7 +82,15 @@ Department of Biology, Texas A&M University, College Station, TX 77843
 
 ## Interactive Tools & Databases
 
-The lab hosts several client-side interactive tools directly on this site (no server required):
+The lab hosts several client-side tools directly on this site (no server required) and maintains external research databases:
+
+### ColeoAtlas — Beetle Genome Atlas
+URL: https://coleoatlas.coleoguy.chatgpt.site/
+A public, daily-updated database hosted by the Blackmon Lab. Current NCBI genome assemblies and taxonomy, independent assembly and publication discovery, and recent Europe PMC research are available in interactive and server-rendered views. GenBank and paired RefSeq records count once; unresolved evidence is identified separately.
+Species and assembly index: https://coleoatlas.coleoguy.chatgpt.site/catalog
+Machine-readable catalog: https://coleoatlas.coleoguy.chatgpt.site/api/catalog
+Current counts and source timestamps: https://coleoatlas.coleoguy.chatgpt.site/api/catalog?summary=1
+LLM guide: https://coleoatlas.coleoguy.chatgpt.site/llms.txt
 
 ### Population Genetics Simulator
 URL: https://coleoguy.github.io/subpages/popgen-sim.html
