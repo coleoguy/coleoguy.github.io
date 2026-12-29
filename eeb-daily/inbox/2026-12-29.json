@@ -1,0 +1,124 @@
+{
+  "no": 70,
+  "date": "2026-12-29",
+  "weekday": "Tuesday",
+  "lead": {
+    "topic": "Population genomics: sex-biased dispersal and gene flow",
+    "headline": "Male killer whales connect distant gene pools",
+    "deck": "A comparison of maternal, paternal and biparental genetic records suggests that geographically differentiated killer whale populations are not completely isolated.",
+    "authors": "Sarigol F, Welch AJ, Reisinger R, Elwen S, Tixier P, Guinet C, Lauriano G, de Bruyn PJN, Hoelzel AR",
+    "journal": "Genome Biology and Evolution",
+    "pubdate": "28 Dec 2026",
+    "doi": "10.1093/gbe/evag315",
+    "url": "https://doi.org/10.1093/gbe/evag315",
+    "paragraphs": [
+      "Killer whales occur across the world's oceans, but a species that can travel enormous distances need not be genetically homogeneous. Regional populations can differ conspicuously in their phenotype, raising questions about how independently their evolutionary histories unfold. Sarigol and colleagues compared three kinds of genetic evidence from geographically dispersed whales: mitochondrial genomes, inherited through mothers; Y chromosomes, inherited through fathers; and autosomes, inherited from both parents. These markers offer complementary views of population history. The authors found evidence of genetic mixing between lineages despite regional differentiation, and relatively low genetic diversity overall.",
+      "The particularly revealing observations involve two pairs of males that associate over long periods. Genetic evidence suggests that the two members of each pair share a mother, but that their fathers came from different, geographically distant populations. This points to successful reproduction across considerable distances through the paternal line, rather than simply the ability of whales to travel. The autosomal results still distinguish populations geographically, while suggesting that mixing occurs across a wide range, probably infrequently. The findings illustrate how population structure can persist alongside occasional exchange: a visible difference between groups does not automatically imply that their gene pools have become entirely separate."
+    ],
+    "push": "Can rare male-mediated gene flow prevent the accumulation of reproductive barriers while local ecological differences persist? A useful next step would compare demographic models with different rates of male and female migration, then test their predictions using independently sampled populations and long-term pedigree data. Genetic exchange alone cannot settle taxonomic boundaries."
+  },
+  "people": [
+    {
+      "role": "First author",
+      "name": "Fatih Sarigol",
+      "bio": "Sarigol is affiliated with the University of Vienna's Department of Neuroscience and Developmental Biology. His public research profile lists a master's degree from LMU Munich and bioinformatics research at Max Perutz Labs. His published work includes computational approaches to chromosome organization, genome comparisons across animals and the population genomics of marine mammals.",
+      "links": [
+        {
+          "label": "University directory",
+          "url": "https://ufind.univie.ac.at/en/person.html?id=110283"
+        },
+        {
+          "label": "ORCID publications",
+          "url": "https://orcid.org/0000-0002-5842-6114"
+        },
+        {
+          "label": "Professional research profile",
+          "url": "https://www.researchgate.net/profile/Fatih-Sarigol"
+        }
+      ]
+    },
+    {
+      "role": "Last author",
+      "name": "A Rus Hoelzel",
+      "bio": "Hoelzel is emeritus professor in Durham University's Department of Biosciences. His Molecular Ecology Group uses ancient and contemporary DNA to understand population history, behavior and the genetic consequences of environmental change. His research spans whales, dolphins and seals, and he founded the journals Conservation Genetics and Conservation Genetics Resources.",
+      "links": [
+        {
+          "label": "Durham University",
+          "url": "https://www.durham.ac.uk/staff/a-r-hoelzel/"
+        }
+      ]
+    }
+  ],
+  "slot2": {
+    "kind": "CLASSIC",
+    "headline": "Evolution finds paths through protein sequence space",
+    "cite": "Maynard Smith J, <em>Nature</em> (1970), <a href=\"https://doi.org/10.1038/225563a0\">paper</a>.",
+    "url": "https://doi.org/10.1038/225563a0",
+    "body": "Even short proteins have far more possible sequences than evolution could ever sample exhaustively. John Maynard Smith addressed this apparent paradox with a word puzzle: transform one valid word into another by changing a single letter per step, keeping every intermediate meaningful. Proteins can evolve similarly if sequences that function are connected by individual amino acid changes. Selection can then explore a network rather than start from scratch with every mutation. The letter proposed a conceptual model, not an experimental test. Later protein fitness landscape experiments made the accessibility of such paths a measurable question."
+  },
+  "slot3": {
+    "kind": "SCIENCE",
+    "headline": "A sliding molecular architecture helps solid batteries move lithium",
+    "cite": "Lv R, Luo C, Sun W et al., <em>Nature Nanotechnology</em> (24 Dec 2026), <a href=\"https://doi.org/10.1038/s41565-026-02351-6\">paper</a>.",
+    "url": "https://doi.org/10.1038/s41565-026-02351-6",
+    "body": "Solid polymer electrolytes face a trade-off: making their chains more mobile can help lithium ions travel, but can also weaken the material. A new design interlocks molecular rings with polymer chains to create local environments that assist ion movement while maintaining mechanical strength. In laboratory testing, a lithium metal coin cell retained about 80 percent of its initial discharge capacity after 500 cycles at 30 degrees Celsius. The team also assembled a multilayer pouch cell. The work offers a way to pursue both ion transport and structural stability, although these laboratory results do not establish commercial battery lifetime."
+  },
+  "tomorrow": "Beyond EEB and Beyond biology",
+  "producer": "ChatGPT",
+  "source_audit": [
+    {
+      "url": "https://academic.oup.com/GBE/advance-articles",
+      "title": "Advance articles | Genome Biology and Evolution",
+      "used_for": "lead",
+      "evidence": "Publisher listing confirmed article title, accepted-manuscript status, author order, DOI and 28 December online date. Direct DOI and full-text retrieval failed."
+    },
+    {
+      "url": "https://www.lifescience.net/publications/2374692/admixture-and-sex-biased-genetic-dispersal-over-a-/",
+      "title": "Admixture and sex-biased genetic dispersal over a broad geographic range and the evolution of killer whale diversity",
+      "used_for": "lead",
+      "evidence": "Read the authors' abstract reproduced from PubMed, PMID 43244556. Verified three genomic marker classes, low diversity, two likely maternal half-brother pairs and paternal geographic origins, plus autosomal geographic structure and inferred admixture. Direct PubMed and Europe PMC retrieval failed; summary is abstract-only."
+    },
+    {
+      "url": "https://ufind.univie.ac.at/en/person.html?id=110283",
+      "title": "u:find - Fatih Sarigöl",
+      "used_for": "person_1",
+      "evidence": "University directory confirms MSc and departmental affiliation."
+    },
+    {
+      "url": "https://orcid.org/0000-0002-5842-6114",
+      "title": "Fatih Sarigol ORCID record",
+      "used_for": "person_1",
+      "evidence": "Publication record corroborates comparative genomics and chromosome research."
+    },
+    {
+      "url": "https://www.researchgate.net/profile/Fatih-Sarigol",
+      "title": "Fatih Sarigol professional research profile",
+      "used_for": "person_1",
+      "evidence": "Public self-reported MSc at LMU Munich, previous Max Perutz Labs bioinformatics research and marine mammal publication history; no unverified advisor information used."
+    },
+    {
+      "url": "https://www.durham.ac.uk/staff/a-r-hoelzel/",
+      "title": "Rus Hoelzel - Durham University",
+      "used_for": "person_2",
+      "evidence": "Verified emeritus title, department, molecular ecology research program, marine mammal publications and founding editorships."
+    },
+    {
+      "url": "https://www.nature.com/articles/225563a0",
+      "title": "Natural Selection and the Concept of a Protein Space",
+      "used_for": "slot2",
+      "evidence": "Original 1970 Nature citation and opening argument confirmed; full letter not accessible here."
+    },
+    {
+      "url": "https://academic.oup.com/genetics/article/214/4/749/5930519",
+      "title": "A Reflection on 50 Years of John Maynard Smith's Protein Space",
+      "used_for": "slot2",
+      "evidence": "Read scholarly retrospective reproducing the original letter's word-game analogy and connected functional sequence argument."
+    },
+    {
+      "url": "https://www.nature.com/articles/s41565-026-02351-6",
+      "title": "Local vehicular transport in sliding-lock polymer electrolytes enables high-energy lithium metal batteries",
+      "used_for": "slot3",
+      "evidence": "Publisher search extract provided abstract, figure descriptions, author list, DOI and 24 December 2026 version-of-record date; checked architecture, transport mechanism, coin-cell retention and pouch-cell demonstration. Direct full-page retrieval failed."
+    }
+  ]
+}
