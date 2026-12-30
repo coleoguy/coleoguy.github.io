@@ -1,0 +1,110 @@
+{
+  "no": 71,
+  "date": "2026-12-30",
+  "weekday": "Wednesday",
+  "lead": {
+    "topic": "Chromosome number and karyotype evolution: genome rearrangements in parasitic nematodes",
+    "headline": "Beetle sequencing uncovers a radically rearranged worm genome",
+    "deck": "DNA from an insect parasite, recovered by accident, reveals extensive changes in chromosome organization.",
+    "authors": "De Jesus Campusano Y, Lagunas-Robles G, Stevens L, Ragsdale EJ, Bracewell RR",
+    "journal": "Genome Biology and Evolution",
+    "pubdate": "29 Dec 2026",
+    "doi": "10.1093/gbe/evag322",
+    "url": "https://doi.org/10.1093/gbe/evag322",
+    "paragraphs": [
+      "When researchers sequence a wild animal, they may also sequence the organisms living inside it. A team investigating the mountain pine beetle, <em>Dendroctonus ponderosae</em>, discovered enough DNA from its parasitic nematode, <em>Contortylenchus reversus</em>, to reconstruct two worm genomes. The principal assembly spans 79.4 million DNA bases, organized into nine linkage groups, with more than 11,000 predicted protein-coding genes. Comparing this assembly with those of related nematodes revealed extensive differences in synteny, the arrangement of corresponding genes along chromosomes. Gene order has changed so extensively that these parasites may represent an unusually dynamic system for studying chromosome evolution.",
+      "The discovery also gave the researchers a new way to interrogate previously collected beetle DNA. They reanalyzed genomic data from 705 beetles across 35 sites and found substantial geographical variation in estimated parasite prevalence. Genetic differences among parasite populations broadly tracked those among their hosts, although the worms carried substantially less nucleotide diversity. That concordance is consistent with a shared history, but does not by itself establish that the two species diversified together. The larger lesson is that sequence reads normally treated as contamination can become valuable biological data, revealing entire genomes from organisms that are otherwise difficult to collect."
+    ],
+    "push": "Assemble chromosome-scale genomes from additional insect-parasitic nematodes and their free-living relatives. Map rearrangements onto a species tree to test whether chromosome restructuring accelerates after transitions to parasitism. Sampling several independent transitions would help distinguish an effect of parasitic life history from a high rearrangement rate inherited from a common ancestor."
+  },
+  "people": [
+    {
+      "role": "First author",
+      "name": "Yahir De Jesus Campusano",
+      "bio": "Campusano earned a master's degree in bioinformatics in the Bracewell lab at Indiana University, where the lab lists him as a graduate researcher from 2023 to 2025. His work on nematode genomes combines sequence assembly, chromosome comparisons and population genomics. The new article lists his affiliation with Indiana University's Luddy School.",
+      "links": [
+        {
+          "label": "Bracewell lab alumni",
+          "url": "https://www.ryanbracewell.com/people.html"
+        }
+      ]
+    },
+    {
+      "role": "Last author",
+      "name": "Ryan R. Bracewell",
+      "bio": "Bracewell is an assistant professor of biology at Indiana University Bloomington. He earned his doctorate at the University of Montana in the Six and Good labs and conducted postdoctoral research in the Bachtrog lab at UC Berkeley. His group investigates speciation, chromosome evolution and symbioses, including relationships between bark beetles and fungi.",
+      "links": [
+        {
+          "label": "Faculty profile",
+          "url": "https://biology.indiana.edu/about/faculty/bracewell-ryan.html"
+        },
+        {
+          "label": "Lab and training",
+          "url": "https://www.ryanbracewell.com/people.html"
+        }
+      ]
+    }
+  ],
+  "slot2": {
+    "kind": "BEYOND",
+    "headline": "A tissue map learned in humans can help annotate mouse tissues",
+    "cite": "Do VH et al., <em>Bioinformatics</em>, 28 Dec 2026 (<a href=\"https://doi.org/10.1093/bioinformatics/btag954\">paper</a>)",
+    "body": "Spatial transcriptomics records which genes are active and where their activity occurs within a tissue. Do and colleagues developed stGPTNet to identify tissue regions using a model that combines learned representations of gene expression with information about spatial neighbors. Rather than clustering every sample from scratch, the approach uses previously annotated examples. The authors report improved identification of tissue regions in several settings, including when relatively few labels are available. They also adapted representations learned from human cells to mouse tissues. The prospect is reusable tissue annotation across experiments, although performance in more distantly related organisms remains an open question.",
+    "url": "https://doi.org/10.1093/bioinformatics/btag954",
+    "doi": "10.1093/bioinformatics/btag954"
+  },
+  "slot3": {
+    "kind": "SCIENCE",
+    "headline": "An electrical switch rewrites how a wave doubles its frequency",
+    "cite": "Li H et al., <em>National Science Review</em>, 28 Dec 2026 (<a href=\"https://doi.org/10.1093/nsr/nwag791\">paper</a>)",
+    "body": "A nonlinear electromagnetic device can generate waves at twice the frequency of the input. The catch is that a fixed device generally has fixed conversion properties. Li and colleagues built a programmable artificial surface that changes how electromagnetic waves interact by adjusting its electrical capacitance across space. Their prototype switches between three operating modes on microsecond timescales, favoring either conversion efficiency, a broader range of operating frequencies, or a compromise between the two. The broadest mode reached a bandwidth of 1.56 gigahertz. Such electrically reconfigurable structures could eventually allow one device to perform several signal-processing functions instead of requiring separate hardware.",
+    "url": "https://doi.org/10.1093/nsr/nwag791",
+    "doi": "10.1093/nsr/nwag791"
+  },
+  "tomorrow": "Beyond EEB and Beyond biology",
+  "producer": "ChatGPT",
+  "source_audit": [
+    {
+      "url": "https://academic.oup.com/gbe/advance-article/doi/10.1093/gbe/evag322/9289640",
+      "title": "Hidden in the genomic bycatch: recovering parasite genomes and population structure from host sequencing datasets",
+      "used_for": "lead",
+      "evidence": "Publisher accepted-manuscript abstract checked for author order, DOI, online date, two assemblies, genome size, nine linkage groups, gene count, rearrangements, 705 beetles across 35 sites, and relative diversity. Full accepted manuscript not accessible in the retrieved HTML."
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.64898/2026.08.07.743562v1",
+      "title": "Hidden in the genomic bycatch: insights into genome reorganization and population structure of the parasitic nematode Contortylenchus reversus.",
+      "used_for": "lead",
+      "evidence": "Earlier preprint abstract corroborates assembly and synteny findings; sample counts differ, so published abstract numbers take precedence."
+    },
+    {
+      "url": "https://www.ryanbracewell.com/people.html",
+      "title": "Bracewell Lab People",
+      "used_for": "person_1",
+      "evidence": "Alumni entry verifies name, master's training and 2023-2025 dates. Current employment not verified; article affiliation is distinguished from current position."
+    },
+    {
+      "url": "https://biology.indiana.edu/about/faculty/bracewell-ryan.html",
+      "title": "Ryan Bracewell: Indiana University faculty profile",
+      "used_for": "person_2",
+      "evidence": "Verifies assistant professor role, doctorate, Berkeley postdoctoral training and research interests."
+    },
+    {
+      "url": "https://www.ryanbracewell.com/people.html",
+      "title": "Bracewell Lab People",
+      "used_for": "person_2",
+      "evidence": "Verifies doctoral and postdoctoral lab lineages."
+    },
+    {
+      "url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag954/9288131",
+      "title": "stGPTNet: fine-tuning foundation models enables transferable domains in spatial transcriptomics",
+      "used_for": "slot2",
+      "evidence": "Publisher abstract verifies online date, DOI, supervised spatial annotation, graph modeling, limited-label and human-to-mouse transfer results; abstract only."
+    },
+    {
+      "url": "https://academic.oup.com/nsr/advance-article/doi/10.1093/nsr/nwag791/9286784",
+      "title": "All-electrically programmable nonlinear spoof plasmonics",
+      "used_for": "slot3",
+      "evidence": "Publisher abstract verifies publication date, DOI, capacitance gradients, microsecond switching, three modes and bandwidth; abstract only."
+    }
+  ]
+}
