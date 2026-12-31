@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "latest": {
-    "no": 71,
-    "date": "2026-12-30"
+    "no": 72,
+    "date": "2026-12-31"
   },
   "issues": [
     {
@@ -1211,15 +1211,34 @@
       "slot3_headline": "An electrical switch rewrites how a wave doubles its frequency",
       "slot3_url": "https://doi.org/10.1093/nsr/nwag791",
       "history_subject": ""
+    },
+    {
+      "path": "eeb-daily/data/0072-2026-12-31.json",
+      "no": 72,
+      "date": "2026-12-31",
+      "slug": "2026-12-31",
+      "topic": "Evolution of sex-specific gene regulation and reproductive development",
+      "lead_headline": "A DNA sequence can switch sperm genes on and other genes off",
+      "lead_doi": "10.1093/genetics/iyag385",
+      "lead_url": "https://academic.oup.com/genetics/advance-article/doi/10.1093/genetics/iyag385/9301831",
+      "slot2_kind": "BEYOND",
+      "slot2_headline": "RNA abundance tells only part of the protein story",
+      "slot2_url": "https://doi.org/10.1016/j.cell.2026.12.001",
+      "slot3_kind": "SCIENCE",
+      "slot3_headline": "A young planet may be feeding hydrogen to its star",
+      "slot3_url": "https://www.nature.com/articles/s41550-026-03038-7",
+      "history_subject": ""
     }
   ],
   "used_urls": [
     "https://academic.oup.com/evolut/advance-article/doi/10.1093/evolut/qpag214/9285662",
     "https://academic.oup.com/gbe/advance-article/doi/10.1093/gbe/evag310/9227244",
+    "https://academic.oup.com/genetics/advance-article/doi/10.1093/genetics/iyag385/9301831",
     "https://academic.oup.com/mbe/advance-article/doi/10.1093/molbev/msag311/9279817",
     "https://academic.oup.com/mbe/advance-article/doi/10.1093/molbev/msag326/9256129",
     "https://academic.oup.com/mbe/advance-article/doi/10.1093/molbev/msag329/9260901",
     "https://doi.org/10.1016/0022-5193(64)90038-4",
+    "https://doi.org/10.1016/j.cell.2026.12.001",
     "https://doi.org/10.1016/j.cub.2026.08.053",
     "https://doi.org/10.1016/j.ympev.2026.108754",
     "https://doi.org/10.1017/S0080456800012163",
@@ -1420,6 +1439,7 @@
     "https://www.nature.com/articles/s41467-026-80804-1",
     "https://www.nature.com/articles/s41467-026-80844-7",
     "https://www.nature.com/articles/s41550-026-03028-9",
+    "https://www.nature.com/articles/s41550-026-03038-7",
     "https://www.nature.com/articles/s41586-026-10972-z",
     "https://www.nature.com/articles/s41586-026-11132-z",
     "https://www.nature.com/articles/s41586-026-11349-y",
@@ -1430,6 +1450,7 @@
   ],
   "used_dois": [
     "10.1016/0022-5193(64)90038-4",
+    "10.1016/j.cell.2026.12.001",
     "10.1016/j.cub.2026.08.053",
     "10.1016/j.ympev.2026.108754",
     "10.1017/s0080456800012163",
@@ -1586,6 +1607,7 @@
     "10.1093/genetics/iyag311",
     "10.1093/genetics/iyag321",
     "10.1093/genetics/iyag346",
+    "10.1093/genetics/iyag385",
     "10.1093/jeb/voag135",
     "10.1093/jeb/voag140",
     "10.1093/jhered/esag094",
