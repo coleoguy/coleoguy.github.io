@@ -1,0 +1,104 @@
+{
+  "no": 72,
+  "date": "2026-12-31",
+  "weekday": "Thursday",
+  "lead": {
+    "topic": "Evolution of sex-specific gene regulation and reproductive development",
+    "headline": "A DNA sequence can switch sperm genes on and other genes off",
+    "deck": "Nematode sperm competition genes reveal regulatory DNA whose activity depends on the cell in which it operates.",
+    "authors": "Turdiev A, Thomas CG, Haag ES",
+    "journal": "Genetics",
+    "pubdate": "30 Dec 2026",
+    "doi": "10.1093/genetics/iyag385",
+    "url": "https://academic.oup.com/genetics/advance-article/doi/10.1093/genetics/iyag385/9301831",
+    "paragraphs": [
+      "When a species evolves self-fertilization, what happens to the genetic machinery that once helped males compete for mates? Three independent self-fertile lineages of <em>Caenorhabditis</em> nematodes have lost a family of sperm genes called <em>mss</em>. Yet experiments restoring these genes show that the cellular machinery needed to express them has survived. Turdiev and colleagues exploited this distinction to investigate the DNA instructions that determine where sperm genes are active. In the outcrossing species <em>C. remanei</em>, they identified a nearly palindromic sequence, meaning that its two halves are close to reverse complements, upstream of all four copies of the gene family.",
+      "The researchers tested regulatory DNA from one of those genes in <em>C. elegans</em> using a reporter, a construct that makes gene activity observable. The palindrome increased sperm-specific expression, acting additively with two other regulatory sequences. But when placed in a reporter normally active in neurons, the palindrome suppressed expression instead. The same stretch of DNA can therefore have opposing effects in different cellular environments. The authors propose that this dual activity helps produce sharply distinct active and inactive states, rather than merely boosting transcription wherever the regulatory sequence is present. The result offers a molecular entry point into the evolution of sex-limited gene expression."
+    ],
+    "push": "Identify the proteins that recognize this motif in sperm-producing cells and neurons, then test whether their binding and expression differ across independently self-fertile species. Comparing intact regulatory networks after repeated losses of their original target genes could reveal which components persist because they also regulate other aspects of reproduction."
+  },
+  "people": [
+    {
+      "role": "First author",
+      "name": "Asan Turdiev",
+      "bio": "Turdiev defended his dissertation at the University of Maryland in August 2026 under Eric Haag. His doctoral research examined reproductive cell development and mating-system evolution, including how proteins reach the surface of nematode sperm. In December, the university reported that he was seeking postdoctoral research on the evolution of species boundaries.",
+      "links": [
+        {
+          "label": "University biography",
+          "url": "https://biology.umd.edu/news/turdiev-twins-successfully-defend-biological-sciences-phd-dissertations"
+        }
+      ]
+    },
+    {
+      "role": "Last author",
+      "name": "Eric S. Haag",
+      "bio": "Haag is a professor of biology and director of the Biological Sciences Graduate Program at the University of Maryland. He earned his doctorate at Indiana University and completed postdoctoral research at the University of Wisconsin. His lab uses nematodes to investigate the evolutionary origins and consequences of self-fertile hermaphroditism.",
+      "links": [
+        {
+          "label": "Faculty profile",
+          "url": "https://biology.umd.edu/people/eric-haag"
+        }
+      ]
+    }
+  ],
+  "slot2": {
+    "kind": "BEYOND",
+    "headline": "RNA abundance tells only part of the protein story",
+    "cite": "Fang et al., <em>Cell</em>, 28 December 2026. <a href=\"https://doi.org/10.1016/j.cell.2026.12.001\">Paper</a>",
+    "body": "Measuring RNA is often easier than measuring proteins, but the two are not interchangeable. Fang and colleagues used mass spectrometry to quantify more than 10,000 proteins across 720 human tissue specimens. Within individual tissue types, variation among people in RNA abundance was only weakly correlated with variation in the corresponding proteins. Genetic variants near a protein's encoding gene tended to have more transferable associations across tissues than distant variants detected in blood plasma. Differences associated with sex were also strongly tissue dependent. The resulting atlas gives researchers another way to connect genetic variation to cellular function.",
+    "url": "https://doi.org/10.1016/j.cell.2026.12.001"
+  },
+  "slot3": {
+    "kind": "SCIENCE",
+    "headline": "A young planet may be feeding hydrogen to its star",
+    "cite": "Dos Santos et al., <em>Nature Astronomy</em>, 24 December 2026. <a href=\"https://www.nature.com/articles/s41550-026-03038-7\">Paper</a>",
+    "body": "Planetary atmospheres can escape into space, especially around young stars. Using the Hubble Space Telescope, astronomers examined ultraviolet light from the star hosting the roughly 45-million-year-old planet DS Tucanae Ab. Hydrogen absorbed starlight before and after the planet passed in front of its star. The wavelengths of the absorption imply gas moving toward the star at speeds of 100 to 400 kilometers per second. The team interprets the signal as escaped planetary hydrogen shaped by the star's magnetized wind. If that interpretation is correct, atmospheric escape can reveal otherwise difficult-to-measure properties of a stellar magnetic field.",
+    "url": "https://www.nature.com/articles/s41550-026-03038-7"
+  },
+  "tomorrow": "Beyond EEB and History",
+  "producer": "ChatGPT",
+  "source_audit": [
+    {
+      "url": "https://academic.oup.com/genetics/advance-article/doi/10.1093/genetics/iyag385/9301831",
+      "title": "Using sperm competition genes in Caenorhabditis nematodes to identify novel cis-regulatory sequences that mediate gene expression bistability",
+      "used_for": "lead",
+      "evidence": "Publisher accepted-manuscript page confirms author order, DOI, 30 December online publication and abstract results for mss loss, restoration, reporter activity and neuron silencing. Full manuscript is access restricted; summary based on abstract."
+    },
+    {
+      "url": "https://biology.umd.edu/news/turdiev-twins-successfully-defend-biological-sciences-phd-dissertations",
+      "title": "Turdiev Twins Successfully Defend Biological Sciences Ph.D. Dissertations",
+      "used_for": "person_1",
+      "evidence": "University of Maryland Biology's 16 December news article verifies Haag mentorship, August defense, dissertation topic and ongoing postdoctoral search. Current employment beyond this account not established."
+    },
+    {
+      "url": "https://www.haaglab.org/",
+      "title": "Haag Lab Home",
+      "used_for": "person_1",
+      "evidence": "Lab announcement confirms August 18 dissertation defense."
+    },
+    {
+      "url": "https://biology.umd.edu/people/eric-haag",
+      "title": "Eric Haag | Department of Biology | University of Maryland",
+      "used_for": "person_2",
+      "evidence": "Institutional profile confirms professor and graduate director roles, doctoral and postdoctoral institutions, and nematode mating-system research."
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S0092867426014583",
+      "title": "A multi-tissue map reveals shared and context-dependent associations with human protein abundance",
+      "used_for": "slot2",
+      "evidence": "Publisher open-access proof confirms online date, DOI, 720 specimens, mass-spectrometry methods, protein counts, weak within-tissue RNA-protein correlation and tissue dependence of sex and genetic associations."
+    },
+    {
+      "url": "https://www.nature.com/articles/s41550-026-03038-7",
+      "title": "Magnetic star–planet interaction in the young exoplanet system DS Tucanae Ab",
+      "used_for": "slot3",
+      "evidence": "Indexed publisher abstract confirms 24 December publication, Hubble observations, absorption timing, inferred velocity and proposed magnetic interpretation. Direct page retrieval failed; publisher abstract corroborated by author preprint."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.37208",
+      "title": "Magnetic star-planet interaction in the young exoplanet system DS Tucanae Ab",
+      "used_for": "slot3",
+      "evidence": "Author preprint dated 22 December corroborates the observation and interpretation; the journal version was published 24 December."
+    }
+  ]
+}
