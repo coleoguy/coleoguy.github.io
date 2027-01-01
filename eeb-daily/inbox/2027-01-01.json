@@ -1,0 +1,114 @@
+{
+  "no": 73,
+  "date": "2027-01-01",
+  "weekday": "Friday",
+  "lead": {
+    "topic": "Population genomics: genealogical inference of adaptive introgression",
+    "headline": "Dogs inherited a starch-digestion advantage from another canid lineage",
+    "deck": "Reconstructing genetic family trees across dogs and wolves uncovers a possible ancient donor of the DNA on which starch-digesting gene copies arose.",
+    "authors": "Rees J, Sherman M, Teofilov D, Colomer i Vilaplana A, Myers SR, Bergström A, Speidel L",
+    "journal": "Molecular Biology and Evolution",
+    "pubdate": "29 Dec 2026",
+    "doi": "10.1093/molbev/msag335",
+    "url": "https://doi.org/10.1093/molbev/msag335",
+    "paragraphs": [
+      "Dog domestication was not simply a process in which wolves acquired new mutations and adapted to human company. The ancestry of individual stretches of DNA can differ markedly from the history of the species carrying them. Rees, Sherman (joint first authors) and colleagues reconstructed local genetic family trees from whole genomes of domestic dogs, grey wolves and a coyote. The trees contain evidence of episodes of elevated mutation rates in dogs, as well as selection against harmful variants near genes. Shorter times to shared ancestry near recombination hotspots may also reflect biased gene conversion, in which one DNA sequence is preferentially copied over another during recombination.",
+      "The authors developed TwigScan to detect population differentiation over different periods of evolutionary history. One striking result concerns <em>AMY2B</em>, which encodes a starch-digesting enzyme. The surrounding DNA appears to derive from a deeply divergent, unidentified canid lineage. Extra copies of the gene appear restricted to that inherited segment, which became more common roughly seven to eight millennia ago, around the time human diets increasingly relied on starch. This temporal association is consistent with dietary adaptation, but does not by itself establish the selective agent."
+    ],
+    "push": "Could ancestral DNA have made subsequent gene duplication more likely, rather than merely providing a background on which beneficial copies arose? Compare the local sequence architecture of introgressed and nonintrogressed chromosomes, then use ancient dog genomes to estimate the trajectories of the ancestral segment and copy number separately."
+  },
+  "people": [
+    {
+      "role": "First author",
+      "name": "Jasmin Rees",
+      "bio": "Rees is listed as a postdoctoral researcher in Jochen Wolf's group at LMU Munich, studying population genetics, genealogies and hybridization. She completed her doctorate at University College London in 2023 with Sergi Castellano and Aida Andrés and undertook postdoctoral research with Sarah Tishkoff at the University of Pennsylvania.",
+      "links": [
+        {
+          "label": "LMU Wolf Lab",
+          "url": "https://www.bio.lmu.de/en/research/research-fields/evolutionary-biology/wolf-lab/group-members/"
+        },
+        {
+          "label": "Penn training profile",
+          "url": "https://www.med.upenn.edu/tishkoff/Lab/ReesJ/reesj.html"
+        }
+      ]
+    },
+    {
+      "role": "Last author",
+      "name": "Leo Speidel",
+      "bio": "Speidel leads a mathematical genomics research unit at RIKEN in Japan. He completed doctoral and postdoctoral training with Simon Myers at Oxford, followed by a Wellcome fellowship at UCL and the Francis Crick Institute. He develops statistical approaches to reconstruct genealogies and infer selection and population history from genomic data.",
+      "links": [
+        {
+          "label": "RIKEN research unit",
+          "url": "https://www.riken.jp/en/research/labs/ithems/fms/math-genom-riken-ecl/"
+        },
+        {
+          "label": "Lab training history",
+          "url": "https://speidellab.github.io/team/"
+        }
+      ]
+    }
+  ],
+  "slot2": {
+    "kind": "BEYOND",
+    "headline": "Transferring DNA exposes bacteria to oxidative damage",
+    "cite": "García-Villada et al., <em>Genetics</em>, 30 Dec 2026. <a href=\"https://doi.org/10.1093/genetics/iyag382\">Paper</a>.",
+    "url": "https://doi.org/10.1093/genetics/iyag382",
+    "doi": "10.1093/genetics/iyag382",
+    "body": "DNA is especially vulnerable when its two strands separate. García-Villada and colleagues used bacterial conjugation, a process that transfers DNA between cells, to build an assay for mutations in single-stranded DNA. In <em>Escherichia coli</em>, an alkylating chemical produced mutations about one hundred times more frequently in single-stranded than double-stranded DNA. Hydrogen peroxide and potassium bromate also damaged the conjugating DNA, leaving different patterns of mutations. The assay offers a way to detect damage that could otherwise escape measurement. It is a useful reminder that the physical state of a DNA molecule influences its susceptibility to chemical insults."
+  },
+  "slot3": {
+    "kind": "HISTORY",
+    "headline": "Dobzhansky brought population genetics out into the wild",
+    "cite": "Ayala and Fitch, <em>PNAS</em>, 1997. <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC33678/\">Historical review</a>.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC33678/",
+    "history_subject": "Theodosius Dobzhansky",
+    "body": "Before his work with fruit flies, Theodosius Dobzhansky (1900–1975) studied ladybird beetles. He joined Thomas Hunt Morgan's group at Columbia in 1927 and subsequently moved with Morgan to Caltech. His work brought together the study of genetic variation in wild populations and experiments in the laboratory. In 1937 he published <em>Genetics and the Origin of Species</em>, explaining how Mendelian inheritance could support Darwinian evolution and connecting mathematical population genetics to the problem of species formation. The book helped establish the modern evolutionary synthesis. Its lasting lesson is methodological as much as theoretical: the mathematics of evolution becomes especially powerful when confronted with variation in actual populations."
+  },
+  "tomorrow": "Classic and Beyond biology",
+  "producer": "ChatGPT",
+  "source_audit": [
+    {
+      "url": "https://academic.oup.com/mbe/advance-article/doi/10.1093/molbev/msag335/9289653",
+      "title": "Joint dog and wolf genealogies reveal the evolution of the canine genome",
+      "used_for": "lead",
+      "evidence": "Publisher abstract and author notes confirm order, equal first authorship, DOI, online date, genealogy approach, mutation-rate pulses, TwigScan, AMY2B inference and approximate timing. Accepted manuscript assessed at abstract level only."
+    },
+    {
+      "url": "https://www.bio.lmu.de/en/research/research-fields/evolutionary-biology/wolf-lab/group-members/",
+      "title": "Wolf Lab Group Members",
+      "used_for": "person_1",
+      "evidence": "Lists Rees as postdoc and specifies population genetics, genealogy and hybridization."
+    },
+    {
+      "url": "https://www.med.upenn.edu/tishkoff/Lab/ReesJ/reesj.html",
+      "title": "Tishkoff Lab: Jasmin Rees",
+      "used_for": "person_1",
+      "evidence": "Verifies UCL PhD date and advisers and Penn postdoctoral adviser. Penn profile still lists present status; newer LMU listing indicates a move."
+    },
+    {
+      "url": "https://speidellab.github.io/team/",
+      "title": "Speidel Lab: Members",
+      "used_for": "person_2",
+      "evidence": "Verifies Oxford DPhil and postdoc in Myers group, subsequent fellowship and RIKEN appointment."
+    },
+    {
+      "url": "https://www.riken.jp/en/research/labs/ithems/fms/math-genom-riken-ecl/",
+      "title": "Mathematical Genomics RIKEN ECL Research Unit",
+      "used_for": "person_2",
+      "evidence": "Confirms unit leadership and research focus on statistical genealogy methods."
+    },
+    {
+      "url": "https://academic.oup.com/genetics/advance-article-abstract/doi/10.1093/genetics/iyag382/9301821",
+      "title": "Redox stress boosts mutagenesis and generates distinct molecular footprints during conjugation in E. coli",
+      "used_for": "slot2",
+      "evidence": "Publisher abstract verifies date, DOI, first author, conjugation assay, approximately hundredfold contrast for an alkylating agent and distinct redox-agent mutation spectra. Abstract only."
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC33678/",
+      "title": "Genetics and the origin of species: An introduction",
+      "used_for": "slot3",
+      "evidence": "Historical review confirms early beetle research, Columbia and Caltech appointments, lifespan, 1937 book and role in evolutionary synthesis."
+    }
+  ]
+}
