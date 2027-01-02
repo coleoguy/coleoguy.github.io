@@ -1,0 +1,128 @@
+{
+  "no": 74,
+  "date": "2027-01-02",
+  "weekday": "Saturday",
+  "lead": {
+    "topic": "Epistasis and genetic architecture",
+    "headline": "The same resistance mutation can help or hurt different bacteria",
+    "deck": "The fitness effects of drug resistance depend on both genetic background and temperature, even when the drug is absent.",
+    "authors": "Williams AH, Gooi I, Boggan M, Liu Z, Letten AD, Engelstädter J",
+    "journal": "G3 Genes|Genomes|Genetics",
+    "pubdate": "29 Dec 2026",
+    "doi": "10.1093/g3journal/jkag352",
+    "url": "https://doi.org/10.1093/g3journal/jkag352",
+    "paragraphs": [
+      "When different bacterial species acquire resistance to the same antibiotic through similar genetic changes, it is tempting to expect those changes to impose similar costs. Alicia Williams and colleagues tested that assumption for mutations conferring resistance to rifampicin. They compared three species, <em>Escherichia coli</em>, <em>Acinetobacter baylyi</em> and <em>Lactiplantibacillus plantarum</em>, at two temperatures without antibiotics. They measured both how rapidly the bacteria grew and the maximum yield of their cultures. That distinction matters because rapid growth does not necessarily mean producing more cells by the end of an experiment.",
+      "Statistical models indicated that both growth measures depended on interactions between mutations, species and temperature. A change that improved growth in one species could impair it in another, an example of sign epistasis: the direction of a genetic effect depends on the rest of the genome. Temperature could also reverse the direction of a mutation's effect. Three resistance mutations made <em>A. baylyi</em> particularly sensitive to heat. The broader lesson is that identifying a resistance allele does not tell us whether natural selection will favor it after treatment ends. Predictions require information about its host genome and environment."
+    ],
+    "push": "An obvious next experiment is to test the same mutations in several independently isolated strains within each species. Does variation within species approach the variation between species? Competition assays across fluctuating temperatures could then establish whether the growth measurements predict changes in allele frequency under more realistic environmental conditions."
+  },
+  "people": [
+    {
+      "role": "First author",
+      "name": "Alicia H. Williams",
+      "bio": "Williams is listed among the Engelstädter lab's alumni at the University of Queensland, where she was an honours student and laboratory assistant. Her microbiology training led to research on how nutrient availability changes the costs of resistance in bacteria. She has also contributed to work on density-dependent bacterial growth.",
+      "links": [
+        {
+          "label": "Lab alumni",
+          "url": "https://engelstaedterlab.org/people/"
+        },
+        {
+          "label": "Research profile",
+          "url": "https://engelstaedterlab.org/people/williams_alicia/index.html"
+        },
+        {
+          "label": "Bacterial growth study",
+          "url": "https://doi.org/10.1371/journal.pbio.3003898"
+        }
+      ]
+    },
+    {
+      "role": "Last author",
+      "name": "Jan Engelstädter",
+      "bio": "Engelstädter is an associate professor at the University of Queensland studying bacterial evolution, resistance and recombination. He earned his PhD at University College London with Greg Hurst, studying Wolbachia, and subsequently worked with David Haig at Harvard and Sebastian Bonhoeffer at ETH Zurich. His research combines theory and experiments.",
+      "links": [
+        {
+          "label": "University profile",
+          "url": "https://environment.uq.edu.au/profile/21911/jan-engelstaedter"
+        },
+        {
+          "label": "Lab biography",
+          "url": "https://engelstaedterlab.org/people/engelstaedter-jan/index.html"
+        }
+      ]
+    }
+  ],
+  "slot2": {
+    "kind": "CLASSIC",
+    "headline": "Hybrid sterility follows the sex chromosomes",
+    "cite": "J. B. S. Haldane, <em>Journal of Genetics</em> (1922), <a href=\"https://doi.org/10.1007/BF02983075\">original paper</a>.",
+    "body": "Haldane compiled observations from animal crosses and recognized a remarkable asymmetry: when hybrids of one sex were missing, uncommon or infertile, the affected sex was the one with unlike sex chromosomes. That means males in XY systems, but females in ZW systems. The pattern, now called Haldane's rule, made sex chromosomes central to understanding how reproductive barriers evolve. It was an empirical generalization, not a universal mechanistic explanation. Subsequent experimental and theoretical studies have implicated recessive incompatibilities exposed in hybrids with only one X or Z chromosome, as well as rapid evolution of male sterility factors.",
+    "url": "https://doi.org/10.1007/BF02983075"
+  },
+  "slot3": {
+    "kind": "SCIENCE",
+    "headline": "Electrical currents could warm brown dwarf atmospheres from above",
+    "cite": "J. D. Nichols and D. S. Kubanek, <em>Monthly Notices of the Royal Astronomical Society</em>, 30 Dec 2026, <a href=\"https://doi.org/10.1093/mnras/stag2485\">paper</a>.",
+    "body": "Brown dwarfs are objects too small to sustain ordinary hydrogen fusion like stars. Two of them exhibit atmospheric temperature inversions, regions where temperature rises with altitude. Nichols and Kubanek calculated the heat released by electrical currents linking their magnetic environments to their ionized atmospheres. The model predicts energy fluxes consistent with the heating needed to explain the inversions and places the strongest relevant currents near the observed inversion pressures. For one dwarf, predicted radio emission also agrees with observations. This is a theoretical explanation, not a direct measurement of the currents, but it connects two independent observational clues.",
+    "url": "https://doi.org/10.1093/mnras/stag2485"
+  },
+  "tomorrow": "Beyond EEB and Beyond biology",
+  "producer": "ChatGPT",
+  "source_audit": [
+    {
+      "url": "https://academic.oup.com/g3journal/advance-article/doi/10.1093/g3journal/jkag352/9295818",
+      "title": "Strong genotype-by-genotype and genotype-by-environment interactions exhibited by antimicrobial resistance mutations in the absence of drugs",
+      "used_for": "lead",
+      "evidence": "Publisher confirms author order, DOI, online publication on 29 December, three species, two temperatures, two growth metrics, sign epistasis and heat sensitivity. Accepted manuscript abstract only; full text not retrievable."
+    },
+    {
+      "url": "https://engelstaedterlab.org/people/",
+      "title": "People, Engelstädter Lab",
+      "used_for": "person_1",
+      "evidence": "Current lab roster places Alicia Williams in alumni with honours student and lab assistant roles; current employment not verified."
+    },
+    {
+      "url": "https://engelstaedterlab.org/people/williams_alicia/index.html",
+      "title": "Alicia Williams",
+      "used_for": "person_1",
+      "evidence": "Indexed lab profile describes microbiology degree and honours research on resistance fitness costs under differing resource conditions; direct page retrieval failed."
+    },
+    {
+      "url": "https://journals.plos.org/plosbiology/article?id=10.1371%2Fjournal.pbio.3003898",
+      "title": "Growth-density inversion in Escherichia coli reveals superlinear, not sublinear, density dependence",
+      "used_for": "person_1",
+      "evidence": "Publisher author list and affiliation confirm Williams's contribution to the bacterial growth study."
+    },
+    {
+      "url": "https://engelstaedterlab.org/people/engelstaedter-jan/index.html",
+      "title": "Jan Engelstädter",
+      "used_for": "person_2",
+      "evidence": "Lab biography confirms position, research themes, PhD mentor and both postdoctoral mentors."
+    },
+    {
+      "url": "https://environment.uq.edu.au/profile/21911/jan-engelstaedter",
+      "title": "Associate Professor Jan Engelstaedter",
+      "used_for": "person_2",
+      "evidence": "University profile corroborates appointment and research interests."
+    },
+    {
+      "url": "https://link.springer.com/article/10.1007/BF02983075",
+      "title": "Sex ratio and unisexual sterility in hybrid animals",
+      "used_for": "slot2",
+      "evidence": "Publisher confirms Haldane's 1922 citation, DOI and original rule; summary and reference list accessible."
+    },
+    {
+      "url": "https://www.nature.com/articles/hdy2010170",
+      "title": "Haldane's rule in the 21st century",
+      "used_for": "slot2",
+      "evidence": "Review abstract confirms later support for dominance and faster-male explanations and independent examples."
+    },
+    {
+      "url": "https://academic.oup.com/mnras/advance-article/doi/10.1093/mnras/stag2485/9303123",
+      "title": "Joule heating as the origin of brown dwarf thermal inversions",
+      "used_for": "slot3",
+      "evidence": "Accepted manuscript abstract confirms authors, DOI, 30 December online publication, modeled heating and inversion pressure agreement, and predicted radio flux agreement; abstract only."
+    }
+  ]
+}
